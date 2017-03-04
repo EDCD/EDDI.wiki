@@ -17,6 +17,9 @@ This command well tell you how many of a given material are currently in your in
 ###Material required report
 This command well tell you how many more of a given material are required for you to reach your desired level as set in the Material monitor interface.
 
+###Material use report
+This command well tell you which engineering blueprints make use of a given material.
+
 ###Materials discard report
 This command will tell you how many of each material can be discarded whilst staying above your maximum levels as set in the Material Monitor interface.  If none of your materials are above your maximum levels it will tell you how many of each material can be discarded whilst staying above your desired levels as set in the Material Monitor interface.  If none of your materials are above your desired levels it will tell you how many of each material can be discarded whilst staying above your minimum levels as set in the Material Monitor interface.
 
@@ -35,6 +38,9 @@ This command triggers the "Material required report" as described in the speech 
 
 ###How many <material> can i discard?
 This command triggers the "Material discard report" as described in the speech responder section above.
+
+###What use is <material>?
+This command triggers the "Material use report" as described in the speech responder section above.
 
 ###Which materials do I need?
 This command triggers the "Materials required report" as described in the speech responder section above.
