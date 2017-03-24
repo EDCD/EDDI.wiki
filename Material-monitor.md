@@ -14,6 +14,9 @@ This command well tell you how many of a given material can be discarded whilst 
 ###Material inventory report
 This command well tell you how many of a given material are currently in your inventory.
 
+###Material location report
+This command well tell you where you can obtain a given material.
+
 ###Material required report
 This command well tell you how many more of a given material are required for you to reach your desired level as set in the Material monitor interface.
 
@@ -41,6 +44,9 @@ This command triggers the "Material discard report" as described in the speech r
 
 ###What use is <material>?
 This command triggers the "Material use report" as described in the speech responder section above.
+
+###Where can I obtain <material>?
+This command triggers the "Material location report" as described in the speech responder section above.
 
 ###Which materials do I need?
 This command triggers the "Materials required report" as described in the speech responder section above.
