@@ -12,8 +12,10 @@ The material monitor configuration is available in an EDDI tab.  It provides the
 
 The Galnet monitor puts news items in to one of the following categories:
 
+  - Conflict Report
   - Democracy Report
   - Economic Report
+  - Expansion Report
   - Health Report
   - Security Report
   - Community Goal
@@ -49,11 +51,17 @@ This command triggers the "Galnet unread news" as described in the speech respon
 ### Read the latest community goal [news;]
 This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Community Goal".
 
+### Read the latest conflict [news;report]
+This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Conflict Report".
+
 ### Read the latest democracy [news;report]
 This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Democracy Report".
 
 ### Read the latest economy [news;report]
 This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Economic Report".
+
+### Read the expansion conflict [news;report]
+This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Expansion Report".
 
 ### Read the latest health [news;report]
 This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Health Report".
