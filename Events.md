@@ -1,5 +1,3 @@
-# Events
-
 EDDI generates a large number of events, triggered from changes in-game as well as from a number of external sources (e.g. Galnet RSS feed).  A brief description of all available events is below, along with a link to more detailed information about each event:
 
 ## [Body scanned](Body-scanned-event)
