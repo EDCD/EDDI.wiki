@@ -23,12 +23,12 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI docked distancefromstar} The distance of this station from the star (light seconds)
-  * {TXT:EDDI docked economy} The economy of the station at which the commander has docked
-  * {TXT:EDDI docked faction} The faction controlling the station at which the commander has docked
-  * {TXT:EDDI docked factionstate} The state of the faction controlling the station at which the commander has docked
-  * {TXT:EDDI docked government} The government of the station at which the commander has docked
-  * {TXT:EDDI docked model} The model of the station at which the commander has docked (Orbis, Coriolis, etc)
-  * {TXT:EDDI docked station} The station at which the commander has docked
-  * {TXT:EDDI docked system} The system at which the commander has docked
+  * `{DEC:EDDI docked distancefromstar}` The distance of this station from the star (light seconds)
+  * `{TXT:EDDI docked economy}` The economy of the station at which the commander has docked
+  * `{TXT:EDDI docked faction}` The faction controlling the station at which the commander has docked
+  * `{TXT:EDDI docked factionstate}` The state of the faction controlling the station at which the commander has docked
+  * `{TXT:EDDI docked government}` The government of the station at which the commander has docked
+  * `{TXT:EDDI docked model}` The model of the station at which the commander has docked (Orbis, Coriolis, etc)
+  * `{TXT:EDDI docked station}` The station at which the commander has docked
+  * `{TXT:EDDI docked system}` The system at which the commander has docked
 

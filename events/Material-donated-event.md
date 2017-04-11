@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI material donated amount} The amount of the donated material
-  * {TXT:EDDI material donated name} The name of the donated material
+  * `{INT:EDDI material donated amount}` The amount of the donated material
+  * `{TXT:EDDI material donated name}` The name of the donated material
 

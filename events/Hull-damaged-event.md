@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI hull damaged health} The percentage health of the hull
-  * {BOOL:EDDI hull damaged piloted} True if the vehicle receiving damage is piloted by the player
-  * {TXT:EDDI hull damaged vehicle} The vehicle that has been damaged (Ship, SRV, Fighter)
+  * `{DEC:EDDI hull damaged health}` The percentage health of the hull
+  * `{BOOL:EDDI hull damaged piloted}` True if the vehicle receiving damage is piloted by the player
+  * `{TXT:EDDI hull damaged vehicle}` The vehicle that has been damaged (Ship, SRV, Fighter)
 

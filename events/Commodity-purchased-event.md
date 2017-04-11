@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI commodity purchased amount} The amount of the purchased commodity
-  * {TXT:EDDI commodity purchased commodity} The name of the purchased commodity
-  * {DEC:EDDI commodity purchased price} The price paid per unit of the purchased commodity
+  * `{INT:EDDI commodity purchased amount}` The amount of the purchased commodity
+  * `{TXT:EDDI commodity purchased commodity}` The name of the purchased commodity
+  * `{DEC:EDDI commodity purchased price}` The price paid per unit of the purchased commodity
 

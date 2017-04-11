@@ -15,8 +15,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI material threshold amount} The current amount of the material
-  * {TXT:EDDI material threshold change} The change to the inventory (Increase/Reduction)
-  * {TXT:EDDI material threshold level} The level that has been triggered (Minimum/Desired/Maximum)
-  * {INT:EDDI material threshold limit} The amount of the limit that has been passed
+  * `{INT:EDDI material threshold amount}` The current amount of the material
+  * `{TXT:EDDI material threshold change}` The change to the inventory (Increase/Reduction)
+  * `{TXT:EDDI material threshold level}` The level that has been triggered (Minimum/Desired/Maximum)
+  * `{INT:EDDI material threshold limit}` The amount of the limit that has been passed
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI engineer progressed engineer} The name of the engineer with whom you have progressed
-  * {INT:EDDI engineer progressed rank} The rank of your relationship with the engineer
+  * `{TXT:EDDI engineer progressed engineer}` The name of the engineer with whom you have progressed
+  * `{INT:EDDI engineer progressed rank}` The rank of your relationship with the engineer
 

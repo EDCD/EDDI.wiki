@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI power commodity obtained amount} The amount of the commodity the commander is obtaining
-  * {TXT:EDDI power commodity obtained commodity} The commodity the commander is obtaining
-  * {TXT:EDDI power commodity obtained power} The name of the power for which the commander is obtaining the commodity
+  * `{INT:EDDI power commodity obtained amount}` The amount of the commodity the commander is obtaining
+  * `{TXT:EDDI power commodity obtained commodity}` The commodity the commander is obtaining
+  * `{TXT:EDDI power commodity obtained power}` The name of the power for which the commander is obtaining the commodity
 

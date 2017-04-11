@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI power salary claimed amount} The salary claimed
-  * {TXT:EDDI power salary claimed power} The name of the power for which the commander is claiming salary
+  * `{INT:EDDI power salary claimed amount}` The salary claimed
+  * `{TXT:EDDI power salary claimed power}` The name of the power for which the commander is claiming salary
 

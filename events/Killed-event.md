@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI killed rating} The combat rating of the player killed
-  * {TXT:EDDI killed victim} The name of the player killed
+  * `{TXT:EDDI killed rating}` The combat rating of the player killed
+  * `{TXT:EDDI killed victim}` The name of the player killed
 

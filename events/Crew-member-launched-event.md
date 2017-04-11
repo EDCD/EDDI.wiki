@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI crew member launched crew} The name of the crew member who launched
+  * `{TXT:EDDI crew member launched crew}` The name of the crew member who launched
 

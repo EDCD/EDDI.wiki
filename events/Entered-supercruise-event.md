@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI entered supercruise system} The system at which the commander has entered supercruise
+  * `{TXT:EDDI entered supercruise system}` The system at which the commander has entered supercruise
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI crew member role changed crew} The name of the crew member who changed their role
-  * {TXT:EDDI crew member role changed role} The new role of the crew member
+  * `{TXT:EDDI crew member role changed crew}` The name of the crew member who changed their role
+  * `{TXT:EDDI crew member role changed role}` The new role of the crew member
 

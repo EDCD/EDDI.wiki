@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI file header build} The build of the game
-  * {TXT:EDDI file header version} The version of the game
+  * `{TXT:EDDI file header build}` The build of the game
+  * `{TXT:EDDI file header version}` The version of the game
 

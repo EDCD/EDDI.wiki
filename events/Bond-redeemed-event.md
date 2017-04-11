@@ -9,5 +9,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI bond redeemed amount} The amount rewarded (after any broker fees)
+  * `{DEC:EDDI bond redeemed amount}` The amount rewarded (after any broker fees)
 

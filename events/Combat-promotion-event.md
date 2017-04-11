@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI combat promotion rating} The commander's new combat rating
+  * `{TXT:EDDI combat promotion rating}` The commander's new combat rating
 

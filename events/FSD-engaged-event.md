@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI fsd engaged stellarclass} The class of the destination primary star (only if type is Hyperspace)
-  * {TXT:EDDI fsd engaged system} The destination system (only if type is Hyperspace)
-  * {TXT:EDDI fsd engaged target} The target frame (Supercruise/Hyperspace)
+  * `{TXT:EDDI fsd engaged stellarclass}` The class of the destination primary star (only if type is Hyperspace)
+  * `{TXT:EDDI fsd engaged system}` The destination system (only if type is Hyperspace)
+  * `{TXT:EDDI fsd engaged target}` The target frame (Supercruise/Hyperspace)
 

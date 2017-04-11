@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI npc interdiction commenced by} Who the interdiction is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+  * `{TXT:EDDI npc interdiction commenced by}` Who the interdiction is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 

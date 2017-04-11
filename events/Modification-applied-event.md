@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI modification applied blueprint} The blueprint of the modification being applied
-  * {TXT:EDDI modification applied engineer} The name of the engineer applying the modification
-  * {INT:EDDI modification applied level} The level of the modification being applied
+  * `{TXT:EDDI modification applied blueprint}` The blueprint of the modification being applied
+  * `{TXT:EDDI modification applied engineer}` The name of the engineer applying the modification
+  * `{INT:EDDI modification applied level}` The level of the modification being applied
 

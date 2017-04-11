@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI power preparation vote cast amount} The number of votes cast for the system
-  * {TXT:EDDI power preparation vote cast power} The name of the power for which the commander is voting
-  * {TXT:EDDI power preparation vote cast system} The name of the system for which the commander voted (might be missing due to journal bug)
+  * `{INT:EDDI power preparation vote cast amount}` The number of votes cast for the system
+  * `{TXT:EDDI power preparation vote cast power}` The name of the power for which the commander is voting
+  * `{TXT:EDDI power preparation vote cast system}` The name of the system for which the commander voted (might be missing due to journal bug)
 

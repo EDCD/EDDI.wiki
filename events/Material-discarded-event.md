@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI material discarded amount} The amount of the discarded material
-  * {TXT:EDDI material discarded name} The name of the discarded material
+  * `{INT:EDDI material discarded amount}` The amount of the discarded material
+  * `{TXT:EDDI material discarded name}` The name of the discarded material
 

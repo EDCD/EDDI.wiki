@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI material discovered name} The name of the discovered material
+  * `{TXT:EDDI material discovered name}` The name of the discovered material
 

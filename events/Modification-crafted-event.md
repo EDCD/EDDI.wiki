@@ -15,7 +15,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI modification crafted blueprint} The blueprint being crafted
-  * {TXT:EDDI modification crafted engineer} The name of the engineer crafting the modification
-  * {INT:EDDI modification crafted level} The level of the blueprint being crafted
+  * `{TXT:EDDI modification crafted blueprint}` The blueprint being crafted
+  * `{TXT:EDDI modification crafted engineer}` The name of the engineer crafting the modification
+  * `{INT:EDDI modification crafted level}` The level of the blueprint being crafted
 

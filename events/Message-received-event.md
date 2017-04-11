@@ -13,8 +13,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI message received channel} The channel in which the message came (direct, local, wing)
-  * {TXT:EDDI message received from} The name of the pilot who sent the message
-  * {TXT:EDDI message received message} The message
-  * {BOOL:EDDI message received player} True if the sender is a player
+  * `{TXT:EDDI message received channel}` The channel in which the message came (direct, local, wing)
+  * `{TXT:EDDI message received from}` The name of the pilot who sent the message
+  * `{TXT:EDDI message received message}` The message
+  * `{BOOL:EDDI message received player}` True if the sender is a player
 

@@ -15,9 +15,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI screenshot body} The name of the nearest body to where the screenshot was taken
-  * {TXT:EDDI screenshot filename} The name of the file where the screenshot has been saved
-  * {INT:EDDI screenshot height} The height in pixels of the screenshot
-  * {TXT:EDDI screenshot system} The name of the system where the screenshot was taken
-  * {INT:EDDI screenshot width} The width in pixels of the screenshot
+  * `{TXT:EDDI screenshot body}` The name of the nearest body to where the screenshot was taken
+  * `{TXT:EDDI screenshot filename}` The name of the file where the screenshot has been saved
+  * `{INT:EDDI screenshot height}` The height in pixels of the screenshot
+  * `{TXT:EDDI screenshot system}` The name of the system where the screenshot was taken
+  * `{INT:EDDI screenshot width}` The width in pixels of the screenshot
 

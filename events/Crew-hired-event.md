@@ -13,8 +13,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI crew hired combatrating} The combat rating of the crewmember being hired
-  * {TXT:EDDI crew hired faction} The faction of the crewmember being hired
-  * {TXT:EDDI crew hired name} The name of the crewmember being hired
-  * {DEC:EDDI crew hired price} The price of the crewmember being hired
+  * `{TXT:EDDI crew hired combatrating}` The combat rating of the crewmember being hired
+  * `{TXT:EDDI crew hired faction}` The faction of the crewmember being hired
+  * `{TXT:EDDI crew hired name}` The name of the crewmember being hired
+  * `{DEC:EDDI crew hired price}` The price of the crewmember being hired
 

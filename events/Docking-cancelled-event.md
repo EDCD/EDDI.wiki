@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI docking cancelled station} The station at which the commander has cancelled docking
+  * `{TXT:EDDI docking cancelled station}` The station at which the commander has cancelled docking
 

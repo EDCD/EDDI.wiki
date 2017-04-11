@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI power joined power} The name of the power that the commander has joined
+  * `{TXT:EDDI power joined power}` The name of the power that the commander has joined
 

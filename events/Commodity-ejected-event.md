@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {BOOL:EDDI commodity ejected abandoned} If the cargo has been abandoned
-  * {INT:EDDI commodity ejected amount} The amount of cargo ejected
-  * {TXT:EDDI commodity ejected commodity} The name of the commodity ejected
+  * `{BOOL:EDDI commodity ejected abandoned}` If the cargo has been abandoned
+  * `{INT:EDDI commodity ejected amount}` The amount of cargo ejected
+  * `{TXT:EDDI commodity ejected commodity}` The name of the commodity ejected
 

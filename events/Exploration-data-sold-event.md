@@ -13,6 +13,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI exploration data sold bonus} The bonus for first discovereds
-  * {DEC:EDDI exploration data sold reward} The reward for selling the exploration data
+  * `{DEC:EDDI exploration data sold bonus}` The bonus for first discovereds
+  * `{DEC:EDDI exploration data sold reward}` The reward for selling the exploration data
 

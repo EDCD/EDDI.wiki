@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI commodity collected commodity} The name of the commodity collected
-  * {BOOL:EDDI commodity collected stolen} If the cargo is stolen
+  * `{TXT:EDDI commodity collected commodity}` The name of the commodity collected
+  * `{BOOL:EDDI commodity collected stolen}` If the cargo is stolen
 

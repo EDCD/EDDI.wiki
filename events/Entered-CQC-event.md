@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI entered cqc commander} The commander's name
+  * `{TXT:EDDI entered cqc commander}` The commander's name
 

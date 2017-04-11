@@ -13,8 +13,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI system state changed match} The name of the pattern that this event matched
-  * {TXT:EDDI system state changed newstate} The new state of the system
-  * {TXT:EDDI system state changed oldstate} The old state of the system
-  * {TXT:EDDI system state changed system} The name of the system
+  * `{TXT:EDDI system state changed match}` The name of the pattern that this event matched
+  * `{TXT:EDDI system state changed newstate}` The new state of the system
+  * `{TXT:EDDI system state changed oldstate}` The old state of the system
+  * `{TXT:EDDI system state changed system}` The name of the system
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI srv launched loadout} The SRV's loadout
-  * {BOOL:EDDI srv launched playercontrolled} True if the SRV is controlled by the player
+  * `{TXT:EDDI srv launched loadout}` The SRV's loadout
+  * `{BOOL:EDDI srv launched playercontrolled}` True if the SRV is controlled by the player
 

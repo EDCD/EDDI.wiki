@@ -19,9 +19,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI ship loadout paintjob} The paintjob of the ship
-  * {TXT:EDDI ship loadout ship} The ship
-  * {INT:EDDI ship loadout shipid} The ID of the ship
-  * {TXT:EDDI ship loadout shipident} The identification string of the ship
-  * {TXT:EDDI ship loadout shipname} The name of the ship
+  * `{TXT:EDDI ship loadout paintjob}` The paintjob of the ship
+  * `{TXT:EDDI ship loadout ship}` The ship
+  * `{INT:EDDI ship loadout shipid}` The ID of the ship
+  * `{TXT:EDDI ship loadout shipident}` The identification string of the ship
+  * `{TXT:EDDI ship loadout shipname}` The name of the ship
 

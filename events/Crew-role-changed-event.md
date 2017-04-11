@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI crew role changed role} The crew role you have been assigned (gunner, fighter, idle)
+  * `{TXT:EDDI crew role changed role}` The crew role you have been assigned (gunner, fighter, idle)
 

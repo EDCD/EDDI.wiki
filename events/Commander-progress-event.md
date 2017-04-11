@@ -17,10 +17,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI commander progress combat} The percentage progress of the commander's combat rating
-  * {DEC:EDDI commander progress cqc} The percentage progress of the commander's CQC rating
-  * {DEC:EDDI commander progress empire} The percentage progress of the commander's empire rating
-  * {DEC:EDDI commander progress exploration} The percentage progress of the commander's exploration rating
-  * {DEC:EDDI commander progress federation} The percentage progress of the commander's federation rating
-  * {DEC:EDDI commander progress trade} The percentage progress of the commander's trade rating
+  * `{DEC:EDDI commander progress combat}` The percentage progress of the commander's combat rating
+  * `{DEC:EDDI commander progress cqc}` The percentage progress of the commander's CQC rating
+  * `{DEC:EDDI commander progress empire}` The percentage progress of the commander's empire rating
+  * `{DEC:EDDI commander progress exploration}` The percentage progress of the commander's exploration rating
+  * `{DEC:EDDI commander progress federation}` The percentage progress of the commander's federation rating
+  * `{DEC:EDDI commander progress trade}` The percentage progress of the commander's trade rating
 

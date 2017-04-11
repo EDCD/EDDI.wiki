@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI liftoff latitude} The latitude from where the ship has lifted off
-  * {DEC:EDDI liftoff longitude} The longitude from where the ship has lifted off
-  * {BOOL:EDDI liftoff playercontrolled} True if the ship is controlled by the player
+  * `{DEC:EDDI liftoff latitude}` The latitude from where the ship has lifted off
+  * `{DEC:EDDI liftoff longitude}` The longitude from where the ship has lifted off
+  * `{BOOL:EDDI liftoff playercontrolled}` True if the ship is controlled by the player
 

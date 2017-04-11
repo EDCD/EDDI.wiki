@@ -9,5 +9,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI power voucher received power} The name of the power against which this commander is turning in the vouchers
+  * `{TXT:EDDI power voucher received power}` The name of the power against which this commander is turning in the vouchers
 

@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI ship repurchased price} The price of repurchasing your ship
+  * `{DEC:EDDI ship repurchased price}` The price of repurchasing your ship
 

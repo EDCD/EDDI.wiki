@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI crew fired name} The name of the crewmember being fired
+  * `{TXT:EDDI crew fired name}` The name of the crewmember being fired
 

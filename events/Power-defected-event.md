@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI power defected frompower} The name of the power that the commander has defected from
-  * {TXT:EDDI power defected topower} The name of the power that the commander has defected to
+  * `{TXT:EDDI power defected frompower}` The name of the power that the commander has defected from
+  * `{TXT:EDDI power defected topower}` The name of the power that the commander has defected to
 

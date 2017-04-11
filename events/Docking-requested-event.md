@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI docking requested station} The station at which the commander has requested docking
+  * `{TXT:EDDI docking requested station}` The station at which the commander has requested docking
 

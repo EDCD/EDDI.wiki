@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI docking granted landingpad} The landing apd at which the commander has been granted docking
-  * {TXT:EDDI docking granted station} The station at which the commander has been granted docking
+  * `{INT:EDDI docking granted landingpad}` The landing apd at which the commander has been granted docking
+  * `{TXT:EDDI docking granted station}` The station at which the commander has been granted docking
 

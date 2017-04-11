@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI npc cargo scan commenced by} Who the cargo scan is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+  * `{TXT:EDDI npc cargo scan commenced by}` Who the cargo scan is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI exploration data purchased price} The price of the purchase
-  * {TXT:EDDI exploration data purchased system} The system for which the exploration data was purchased
+  * `{DEC:EDDI exploration data purchased price}` The price of the purchase
+  * `{TXT:EDDI exploration data purchased system}` The system for which the exploration data was purchased
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI fighter launched loadout} The fighter's loadout
-  * {BOOL:EDDI fighter launched playercontrolled} True if the fighter is controlled by the player
+  * `{TXT:EDDI fighter launched loadout}` The fighter's loadout
+  * `{BOOL:EDDI fighter launched playercontrolled}` True if the fighter is controlled by the player
 

@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI ship delivered ship} The ship that was delivered
-  * {INT:EDDI ship delivered shipid} The ID of the ship that was delivered
+  * `{TXT:EDDI ship delivered ship}` The ship that was delivered
+  * `{INT:EDDI ship delivered shipid}` The ID of the ship that was delivered
 

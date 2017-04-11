@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI ship repaired item} The item repaired, if repairing a specific item
-  * {DEC:EDDI ship repaired price} The price of the repair
+  * `{TXT:EDDI ship repaired item}` The item repaired, if repairing a specific item
+  * `{DEC:EDDI ship repaired price}` The price of the repair
 

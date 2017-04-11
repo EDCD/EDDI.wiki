@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI entered signal source source} The type of the signal source
-  * {INT:EDDI entered signal source threat} The threat level of the signal source (0-4)
+  * `{TXT:EDDI entered signal source source}` The type of the signal source
+  * `{INT:EDDI entered signal source threat}` The threat level of the signal source (0-4)
 

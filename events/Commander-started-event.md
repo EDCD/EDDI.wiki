@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI commander started name} The name of the new commander
-  * {TXT:EDDI commander started package} The starting package of the new commander
+  * `{TXT:EDDI commander started name}` The name of the new commander
+  * `{TXT:EDDI commander started package}` The starting package of the new commander
 

@@ -13,8 +13,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {DEC:EDDI ship refuelled amount} The amount of fuel obtained
-  * {DEC:EDDI ship refuelled price} The price of refuelling (only available if the source is Market)
-  * {TXT:EDDI ship refuelled source} The source of the fuel (Market or Scoop)
-  * {DEC:EDDI ship refuelled total} The new fuel level (only available if the source is Scoop)
+  * `{DEC:EDDI ship refuelled amount}` The amount of fuel obtained
+  * `{DEC:EDDI ship refuelled price}` The price of refuelling (only available if the source is Market)
+  * `{TXT:EDDI ship refuelled source}` The source of the fuel (Market or Scoop)
+  * `{DEC:EDDI ship refuelled total}` The new fuel level (only available if the source is Scoop)
 

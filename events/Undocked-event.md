@@ -7,5 +7,5 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {TXT:EDDI undocked station} The station from which the commander has undocked
+  * `{TXT:EDDI undocked station}` The station from which the commander has undocked
 

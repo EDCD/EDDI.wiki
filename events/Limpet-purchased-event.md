@@ -9,6 +9,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * {INT:EDDI limpet purchased amount} The amount of limpets purchased
-  * {DEC:EDDI limpet purchased price} The price paid per limpet
+  * `{INT:EDDI limpet purchased amount}` The amount of limpets purchased
+  * `{DEC:EDDI limpet purchased price}` The price paid per limpet
 
