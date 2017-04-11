@@ -1,9 +1,14 @@
 Triggered when your ship is granted docking permission at a station or outpost.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `station` The station at which the commander has been granted docking
 
   * `landingpad` The landing apd at which the commander has been granted docking
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {INT:EDDI docking granted landingpad} The landing apd at which the commander has been granted docking
+  * {TXT:EDDI docking granted station} The station at which the commander has been granted docking
 

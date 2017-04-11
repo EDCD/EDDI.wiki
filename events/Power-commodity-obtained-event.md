@@ -1,5 +1,5 @@
 Triggered when a commander obtains a commodity from a power.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `power` The name of the power for which the commander is obtaining the commodity
@@ -8,4 +8,10 @@ Information about this event is available under the `event` object.
 
   * `amount` The amount of the commodity the commander is obtaining
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {INT:EDDI power commodity obtained amount} The amount of the commodity the commander is obtaining
+  * {TXT:EDDI power commodity obtained commodity} The commodity the commander is obtaining
+  * {TXT:EDDI power commodity obtained power} The name of the power for which the commander is obtaining the commodity
 

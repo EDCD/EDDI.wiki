@@ -1,5 +1,5 @@
 Triggered when your ship touches down on a planet's surface.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `longitude` The longitude from where the ship has touched down
@@ -8,4 +8,10 @@ Information about this event is available under the `event` object.
 
   * `playercontrolled` True if the ship is controlled by the player
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {DEC:EDDI touchdown latitude} The latitude from where the ship has touched down
+  * {DEC:EDDI touchdown longitude} The longitude from where the ship has touched down
+  * {BOOL:EDDI touchdown playercontrolled} True if the ship is controlled by the player
 

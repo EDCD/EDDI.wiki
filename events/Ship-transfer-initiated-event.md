@@ -1,5 +1,5 @@
 Triggered when you initiate a ship transfer.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `shipid` The ID of the ship that is being transferred
@@ -12,4 +12,12 @@ Information about this event is available under the `event` object.
 
   * `price` The price of transferring the ship
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {DEC:EDDI ship transfer initiated distance} The distance that the transferred ship needs to travel, in light years
+  * {DEC:EDDI ship transfer initiated price} The price of transferring the ship
+  * {TXT:EDDI ship transfer initiated ship} The ship that is being transferred
+  * {INT:EDDI ship transfer initiated shipid} The ID of the ship that is being transferred
+  * {TXT:EDDI ship transfer initiated system} The system from which the ship is being transferred
 

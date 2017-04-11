@@ -1,5 +1,5 @@
 Triggered when you hire crew.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `name` The name of the crewmember being hired
@@ -10,4 +10,11 @@ Information about this event is available under the `event` object.
 
   * `combatrating` The combat rating of the crewmember being hired
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI crew hired combatrating} The combat rating of the crewmember being hired
+  * {TXT:EDDI crew hired faction} The faction of the crewmember being hired
+  * {TXT:EDDI crew hired name} The name of the crewmember being hired
+  * {DEC:EDDI crew hired price} The price of the crewmember being hired
 

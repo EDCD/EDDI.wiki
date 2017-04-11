@@ -1,5 +1,5 @@
 Triggered when you craft a modification to a module.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `engineer` The name of the engineer crafting the modification
@@ -12,4 +12,10 @@ Information about this event is available under the `event` object.
 
   * `commodities` The commodities and quantities used in the crafting (CommodityAmount object)
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI modification crafted blueprint} The blueprint being crafted
+  * {TXT:EDDI modification crafted engineer} The name of the engineer crafting the modification
+  * {INT:EDDI modification crafted level} The level of the blueprint being crafted
 

@@ -1,5 +1,5 @@
 Triggered when you are awarded a bounty.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `target` The name of the pilot or ship you destroyed (if applicable)
@@ -12,4 +12,11 @@ Information about this event is available under the `event` object.
 
   * `shared` True if the rewards have been shared with wing-mates
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI bounty awarded faction} The name of the faction whose ship you destroyed
+  * {DEC:EDDI bounty awarded reward} The total number of credits obtained for destroying the ship
+  * {BOOL:EDDI bounty awarded shared} True if the rewards have been shared with wing-mates
+  * {TXT:EDDI bounty awarded target} The name of the pilot or ship you destroyed (if applicable)
 

@@ -1,5 +1,5 @@
 Triggered when your ratings are reported.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `combat` The commander's combat rating
@@ -13,5 +13,8 @@ Information about this event is available under the `event` object.
   * `empire` The commander's empire rating
 
   * `federation` The commander's federation rating
+
+When using this event in VoiceAttack the information about this event is available as follows
+
 
 

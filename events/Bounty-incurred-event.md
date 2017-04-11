@@ -1,5 +1,5 @@
 Triggered when you incur a bounty.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `crimetype` The type of crime committed
@@ -10,4 +10,11 @@ Information about this event is available under the `event` object.
 
   * `bounty` The number of credits issued as the bounty
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {DEC:EDDI bounty incurred bounty} The number of credits issued as the bounty
+  * {TXT:EDDI bounty incurred crimetype} The type of crime committed
+  * {TXT:EDDI bounty incurred faction} The name of the faction issuing the bounty
+  * {TXT:EDDI bounty incurred victim} The name of the victim of the crime
 

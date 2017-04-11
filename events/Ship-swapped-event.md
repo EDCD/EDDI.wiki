@@ -1,5 +1,5 @@
 Triggered when you swap a ship.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `shipid` The ID of the ship that was swapped
@@ -14,4 +14,13 @@ Information about this event is available under the `event` object.
 
   * `storedship` The ship that was stored as part of the swap
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI ship swapped ship} The ship that was swapped
+  * {INT:EDDI ship swapped shipid} The ID of the ship that was swapped
+  * {TXT:EDDI ship swapped soldship} The ship that was sold as part of the swap
+  * {INT:EDDI ship swapped soldshipid} The ID of the ship that was sold as part of the swap
+  * {TXT:EDDI ship swapped storedship} The ship that was stored as part of the swap
+  * {INT:EDDI ship swapped storedshipid} The ID of the ship that was stored as part of the swap
 

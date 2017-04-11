@@ -1,9 +1,14 @@
 Triggered when you launch a fighter from your ship.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `loadout` The fighter's loadout
 
   * `playercontrolled` True if the fighter is controlled by the player
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI fighter launched loadout} The fighter's loadout
+  * {BOOL:EDDI fighter launched playercontrolled} True if the fighter is controlled by the player
 

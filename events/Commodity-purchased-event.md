@@ -1,5 +1,5 @@
 Triggered when you buy a commodity from the markets.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `commodity` The name of the purchased commodity
@@ -8,4 +8,10 @@ Information about this event is available under the `event` object.
 
   * `price` The price paid per unit of the purchased commodity
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {INT:EDDI commodity purchased amount} The amount of the purchased commodity
+  * {TXT:EDDI commodity purchased commodity} The name of the purchased commodity
+  * {DEC:EDDI commodity purchased price} The price paid per unit of the purchased commodity
 

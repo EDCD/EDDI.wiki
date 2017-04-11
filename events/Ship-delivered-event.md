@@ -1,9 +1,14 @@
 Triggered when your newly-purchased ship is delivered to you.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `ship` The ship that was delivered
 
   * `shipid` The ID of the ship that was delivered
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI ship delivered ship} The ship that was delivered
+  * {INT:EDDI ship delivered shipid} The ID of the ship that was delivered
 

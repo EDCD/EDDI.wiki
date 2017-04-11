@@ -1,5 +1,5 @@
 Triggered when your progress is reported.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `combat` The percentage progress of the commander's combat rating
@@ -14,4 +14,13 @@ Information about this event is available under the `event` object.
 
   * `federation` The percentage progress of the commander's federation rating
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {DEC:EDDI commander progress combat} The percentage progress of the commander's combat rating
+  * {DEC:EDDI commander progress cqc} The percentage progress of the commander's CQC rating
+  * {DEC:EDDI commander progress empire} The percentage progress of the commander's empire rating
+  * {DEC:EDDI commander progress exploration} The percentage progress of the commander's exploration rating
+  * {DEC:EDDI commander progress federation} The percentage progress of the commander's federation rating
+  * {DEC:EDDI commander progress trade} The percentage progress of the commander's trade rating
 

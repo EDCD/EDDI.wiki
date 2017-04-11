@@ -1,5 +1,5 @@
 Triggered when your FSD has engaged.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `target` The target frame (Supercruise/Hyperspace)
@@ -8,4 +8,10 @@ Information about this event is available under the `event` object.
 
   * `stellarclass` The class of the destination primary star (only if type is Hyperspace)
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI fsd engaged stellarclass} The class of the destination primary star (only if type is Hyperspace)
+  * {TXT:EDDI fsd engaged system} The destination system (only if type is Hyperspace)
+  * {TXT:EDDI fsd engaged target} The target frame (Supercruise/Hyperspace)
 

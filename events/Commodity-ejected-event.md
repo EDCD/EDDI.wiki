@@ -1,5 +1,5 @@
 Triggered when you eject a commodity from your ship or SRV.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `commodity` The name of the commodity ejected
@@ -8,4 +8,10 @@ Information about this event is available under the `event` object.
 
   * `abandoned` If the cargo has been abandoned
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {BOOL:EDDI commodity ejected abandoned} If the cargo has been abandoned
+  * {INT:EDDI commodity ejected amount} The amount of cargo ejected
+  * {TXT:EDDI commodity ejected commodity} The name of the commodity ejected
 

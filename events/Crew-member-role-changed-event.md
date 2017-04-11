@@ -1,9 +1,14 @@
 Triggered when a crew member changes their role.
-Information about this event is available under the `event` object.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
   * `crew` The name of the crew member who changed their role
 
   * `role` The new role of the crew member
 
+When using this event in VoiceAttack the information about this event is available as follows
+
+
+  * {TXT:EDDI crew member role changed crew} The name of the crew member who changed their role
+  * {TXT:EDDI crew member role changed role} The new role of the crew member
 
