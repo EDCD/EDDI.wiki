@@ -54,7 +54,7 @@ This report will provide information when you swap from one ship to another
 This report will provide information when you initiate the transfer of a ship from a remote station to your current station
 
 
-## VoiceAttack scripts using the EDDP Monitor
+## VoiceAttack scripts using the Ship Monitor
 
 ### Damage report
 This will check your ship for damage and provide a detailed damage report.  Note that due to Frontier API limitations damage information can be up to 5 minutes behind reality so this should not be used in real-time situations (e.g. in combat).  It is most useful after docking, to see if repairs are required
