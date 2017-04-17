@@ -45,9 +45,6 @@ The default EDDI VoiceAttack profile allows you to use the following commands:
 ### Is there any unread news?
 This command triggers the "Galnet unread report" as described in the speech responder section above, checking for unread news of the type "Article".
 
-### Read the latest unread news;What's the latest news?
-This command triggers the "Galnet news report" as described in the speech responder section above, reading the latest news item with category "Article" that is unread.
-
 ### Read the latest community goal [news;]
 This command triggers the "Galnet latest news" as described in the speech responder section above, reading the latest news item with category "Community Goal".
 
@@ -65,6 +62,9 @@ This command triggers the "Galnet latest news" as described in the speech respon
 
 ### Read the latest health [news;report]
 This command triggers the "Galnet latest news" as described in the speech responder section above, reading the latest news item with category "Health Report".
+
+### Read the latest news
+This command triggers the "Galnet news report" as described in the speech responder section above, reading the latest news item with category "Article" that is unread.
 
 ### Read the latest security [news;report]
 This command triggers the "Galnet latest news" as described in the speech responder section above, reading the latest news item with category "Security Report".
