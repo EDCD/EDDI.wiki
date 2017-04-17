@@ -45,9 +45,6 @@ This command triggers the "Galnet unread report" as described in the speech resp
 ### Read the latest unread news;What's the latest news?
 This command triggers the "Galnet news report" as described in the speech responder section above, reading the latest news item with category "Article" that is unread.
 
-### Read the latest unread news;What's the latest news?
-This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Article".
-
 ### Read the latest community goal [news;]
 This command triggers the "Galnet unread news" as described in the speech responder section above, reading the latest news item with category "Community Goal".
 
