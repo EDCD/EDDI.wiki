@@ -1,4 +1,4 @@
-Triggered when you trade rank increases.
+Triggered when your trade rank increases.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
