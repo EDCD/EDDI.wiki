@@ -1,4 +1,4 @@
-Triggered when an attach on your ship by an NPC is detected.
+Triggered when an attack on your ship by an NPC is detected.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
