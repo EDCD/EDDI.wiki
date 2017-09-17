@@ -6,8 +6,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The amount rewarded (after any broker fees)
 
+  * `brokerpercentage` Broker precentage fee (if paid via a Broker)
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI data voucher redeemed amount}` The amount rewarded (after any broker fees)
+  * `{DEC:EDDI data voucher redeemed brokerpercentage}` Broker precentage fee (if paid via a Broker)
 

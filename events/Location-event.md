@@ -36,6 +36,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `latitude` The latitude of the commander (if on the ground)
 
+  * `population` The population of the system to which the commander has jumped
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
@@ -48,6 +50,7 @@ When using this event in VoiceAttack the information about this event is availab
   * `{TXT:EDDI location government}` The government of the system in which the commander resides
   * `{DEC:EDDI location latitude}` The latitude of the commander (if on the ground)
   * `{DEC:EDDI location longitude}` The longitude of the commander (if on the ground)
+  * `{DEC:EDDI location population}` The population of the system to which the commander has jumped
   * `{TXT:EDDI location security}` The security of the system in which the commander resides
   * `{TXT:EDDI location station}` The name of the station at which the commander is docked
   * `{TXT:EDDI location stationtype}` The type of the station at which the commander is docked

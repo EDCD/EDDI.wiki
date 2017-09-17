@@ -22,6 +22,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `luminosity` The luminosity of the star that has been scanned
 
+  * `luminosityclass` The luminosity class of the star that has been scanned
+
   * `tempprobability` The probablility of finding a star of this class with this temperature
 
   * `age` The age of the star that has been scanned, in years (rounded to millions of years)
@@ -56,6 +58,7 @@ When using this event in VoiceAttack the information about this event is availab
   * `{DEC:EDDI star scanned distancefromarrival}` The distance in LS from the main star
   * `{DEC:EDDI star scanned eccentricity}` 
   * `{DEC:EDDI star scanned luminosity}` The luminosity of the star that has been scanned
+  * `{TXT:EDDI star scanned luminosityclass}` The luminosity class of the star that has been scanned
   * `{DEC:EDDI star scanned massprobability}` The probablility of finding a star of this class with this mass
   * `{TXT:EDDI star scanned name}` The name of the star that has been scanned
   * `{DEC:EDDI star scanned orbitalinclination}` 

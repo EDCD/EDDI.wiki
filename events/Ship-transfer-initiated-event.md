@@ -12,6 +12,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of transferring the ship
 
+  * `time` The time in seconds to complete transferring the ship
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
@@ -20,4 +22,5 @@ When using this event in VoiceAttack the information about this event is availab
   * `{TXT:EDDI ship transfer initiated ship}` The ship that is being transferred
   * `{INT:EDDI ship transfer initiated shipid}` The ID of the ship that is being transferred
   * `{TXT:EDDI ship transfer initiated system}` The system from which the ship is being transferred
+  * `{DEC:EDDI ship transfer initiated time}` The time in seconds to complete transferring the ship
 

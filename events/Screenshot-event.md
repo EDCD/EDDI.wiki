@@ -12,12 +12,18 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `body` The name of the nearest body to where the screenshot was taken
 
+  * `longitude` The longitude where the screenshot was taken (if applicable)
+
+  * `latitude` The latitude where the screenshot was taken (if applicable)
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI screenshot body}` The name of the nearest body to where the screenshot was taken
   * `{TXT:EDDI screenshot filename}` The name of the file where the screenshot has been saved
   * `{INT:EDDI screenshot height}` The height in pixels of the screenshot
+  * `{DEC:EDDI screenshot latitude}` The latitude where the screenshot was taken (if applicable)
+  * `{DEC:EDDI screenshot longitude}` The longitude where the screenshot was taken (if applicable)
   * `{TXT:EDDI screenshot system}` The name of the system where the screenshot was taken
   * `{INT:EDDI screenshot width}` The width in pixels of the screenshot
 

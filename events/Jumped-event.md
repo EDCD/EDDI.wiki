@@ -28,6 +28,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `security` The security of the system to which the commander has jumped
 
+  * `population` The population of the system to which the commander has jumped
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
@@ -39,6 +41,7 @@ When using this event in VoiceAttack the information about this event is availab
   * `{DEC:EDDI jumped fuelremaining}` The amount of fuel remaining after this jump
   * `{DEC:EDDI jumped fuelused}` The amount of fuel used in this jump
   * `{TXT:EDDI jumped government}` The government of the system to which the commander has jumped
+  * `{DEC:EDDI jumped population}` The population of the system to which the commander has jumped
   * `{TXT:EDDI jumped security}` The security of the system to which the commander has jumped
   * `{TXT:EDDI jumped system}` The name of the system to which the commander has jumped
   * `{DEC:EDDI jumped x}` The X co-ordinate of the system to which the commander has jumped

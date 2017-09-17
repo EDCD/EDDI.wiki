@@ -8,10 +8,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price for which the ship was sold
 
+  * `system` The system where the ship was sold
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI ship sold price}` The price for which the ship was sold
   * `{TXT:EDDI ship sold ship}` The ship that was sold
   * `{INT:EDDI ship sold shipid}` The ID of the ship that was sold
+  * `{TXT:EDDI ship sold system}` The system where the ship was sold
 

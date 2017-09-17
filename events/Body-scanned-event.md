@@ -46,10 +46,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `terraformstate` Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
 
+  * `axialtilt` Axial tilt for the body (only available if DSS equipped)
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI body scanned atmosphere}` The atmosphere of the body that has been scanned (only available if DSS equipped)
+  * `{DEC:EDDI body scanned axialtilt}` Axial tilt for the body (only available if DSS equipped)
   * `{TXT:EDDI body scanned bodyclass}` The class of the body that has been scanned (High metal content body etc)
   * `{DEC:EDDI body scanned distancefromarrival}` The distance in LS from the main star
   * `{DEC:EDDI body scanned earthmass}` The mass of the body that has been scanned, relative to Earth's mass

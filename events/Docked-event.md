@@ -20,6 +20,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `distancefromstar` The distance of this station from the star (light seconds)
 
+  * `stationservices` A list of possible station services: Dock, Autodock, BlackMarket, Commodities, Contacts, Exploration, Initiatives, Missions, Outfitting, CrewLounge, Rearm, Refuel, Repair, Shipyard, Tuning, Workshop, MissionsGenerated, Facilitator, Research, FlightController, StationOperations, OnDockMission, Powerplay, SearchAndRescue
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
