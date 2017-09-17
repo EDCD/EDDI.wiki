@@ -1,5 +1,11 @@
 EDDI generates a large number of events, triggered from changes in-game as well as from a number of external sources (e.g. Galnet RSS feed).  A brief description of all available events is below, along with a link to more detailed information about each event:
 
+## [AFMU repairs](AFMU-repairs-event)
+Triggered when repairing modules using the Auto Field Maintenance Unit (AFMU).
+
+## [Belt scanned](Belt-scanned-event)
+Triggered when you complete a scan of a belt.
+
 ## [Body scanned](Body-scanned-event)
 Triggered when you complete a scan of a planetary body.
 
@@ -57,6 +63,9 @@ Triggered when you refine a commodity from the refinery.
 ## [Commodity sold](Commodity-sold-event)
 Triggered when you sell a commodity to the markets.
 
+## [Community goal](Community-goal-event)
+Triggered when checking the status of a community goal.
+
 ## [Controlling fighter](Controlling-fighter-event)
 Triggered when you switch control from your ship to your fighter.
 
@@ -96,8 +105,17 @@ Triggered when a crew member changes their role.
 ## [Crew role changed](Crew-role-changed-event)
 Triggered when your role in the crew changes.
 
+## [Data scanned](Data-scanned-event)
+Triggered when scanning some types of data links.
+
+## [Data voucher awarded](Data-voucher-awarded-event)
+Triggered when you are awarded a data voucher.
+
 ## [Data voucher redeemed](Data-voucher-redeemed-event)
 Triggered when you redeem a data voucher.
+
+## [Datalink message](Datalink-message-event)
+Triggered upon completion of Datalink scan.
 
 ## [Died](Died-event)
 Triggered when you have died.
@@ -158,6 +176,9 @@ Triggered when your incur a fine.
 
 ## [Fine paid](Fine-paid-event)
 Triggered when you pay a fine.
+
+## [Friends status](Friends-status-event)
+Triggered when a friendly commander changes status.
 
 ## [FSD engaged](FSD-engaged-event)
 Triggered when your FSD has engaged.
@@ -234,14 +255,38 @@ Triggered when you complete a mission.
 ## [Mission failed](Mission-failed-event)
 Triggered when you fail a mission.
 
+## [Mission redirected](Mission-redirected-event)
+Triggered when a mission is redirected.
+
 ## [Modification applied](Modification-applied-event)
 Triggered when you apply a modification to a module.
 
 ## [Modification crafted](Modification-crafted-event)
 Triggered when you craft a modification to a module.
 
+## [Module purchased](Module-purchased-event)
+Triggered when you purchase a module in outfitting.
+
+## [Module retrieved](Module-retrieved-event)
+Triggered when you fetch a previously stored module.
+
+## [Module sold](Module-sold-event)
+Triggered when you sell a module to outfitting.
+
+## [Module stored](Module-stored-event)
+Triggered when you store a module.
+
+## [Module swapped](Module-swapped-event)
+Triggered when a module is moved to a different slot on the ship.
+
+## [Music](Music-event)
+Triggered when the game music 'mood' changes.
+
+## [Nav beacon scan](Nav-beacon-scan-event)
+Triggered when you scan a nav beacon, before the scan data for all the bodies in the system is written into the journal.
+
 ## [NPC attack commenced](NPC-attack-commenced-event)
-Triggered when an attach on your ship by an NPC is detected.
+Triggered when an attack on your ship by an NPC is detected.
 
 ## [NPC cargo scan commenced](NPC-cargo-scan-commenced-event)
 Triggered when a cargo scan on your ship by an NPC is detected.
@@ -276,8 +321,14 @@ Triggered when a commander claims salary from a power.
 ## [Power voucher received](Power-voucher-received-event)
 Triggered when a commander turns in combat vouchers against an opposing power.
 
+## [Repair drone](Repair-drone-event)
+Triggered when your ship is repaired via a repair limpet controller.
+
 ## [Screenshot](Screenshot-event)
 Triggered when you take a screenshot.
+
+## [Search and rescue](Search-and-rescue-event)
+Triggered when delivering items to a Search and Rescue contact.
 
 ## [Self destruct](Self-destruct-event)
 Triggered when you start the self destruct sequence.
@@ -330,6 +381,9 @@ Triggered when your ship's system are shutdown.
 ## [Ship sold](Ship-sold-event)
 Triggered when you sell a ship.
 
+## [Ship sold on rebuy](Ship-sold-on-rebuy-event)
+Triggered when you sell a ship to raise funds on the rebuy screen.
+
 ## [Ship swapped](Ship-swapped-event)
 Triggered when you swap a ship.
 
@@ -367,7 +421,7 @@ Triggered when your ship touches down on a planet's surface.
 Triggered when you purchase trade data.
 
 ## [Trade promotion](Trade-promotion-event)
-Triggered when you trade rank increases.
+Triggered when your trade rank increases.
 
 ## [Trade voucher redeemed](Trade-voucher-redeemed-event)
 Triggered when you redeem a trade voucher.
