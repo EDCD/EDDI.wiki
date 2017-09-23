@@ -2,31 +2,28 @@ Triggered when you purchase a module in outfitting.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
+  * `ship` The ship for which the module was purchased
+
+  * `shipid` The ID of the ship for which the module was purchased
+
   * `slot` The outfitting slot
 
-  * `item` The item being purchased
+  * `buymodule` The module (object) purchased
 
-  * `price` The price of the item being purchased
+  * `buyprice` The price of the module being purchased
 
-  * `solditem` The item being sold
+  * `sellmodule` The module (object) being sold (if replacing an existing module)
 
-  * `soldprice` The price of the item being sold
+  * `sellprice` The price of the sold module (if replacing an existing module)
 
-  * `storeditem` The item being stored
-
-  * `ship` The ship for which the item was purchased
-
-  * `shipid` The ID of the ship for which the item was purchased
+  * `storedmodule` The module (object) being stored (if existing module stored)
 
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * `{TXT:EDDI module purchased item}` The item being purchased
-  * `{DEC:EDDI module purchased price}` The price of the item being purchased
-  * `{TXT:EDDI module purchased ship}` The ship for which the item was purchased
-  * `{INT:EDDI module purchased shipid}` The ID of the ship for which the item was purchased
+  * `{DEC:EDDI module purchased buyprice}` The price of the module being purchased
+  * `{DEC:EDDI module purchased sellprice}` The price of the sold module (if replacing an existing module)
+  * `{TXT:EDDI module purchased ship}` The ship for which the module was purchased
+  * `{INT:EDDI module purchased shipid}` The ID of the ship for which the module was purchased
   * `{TXT:EDDI module purchased slot}` The outfitting slot
-  * `{TXT:EDDI module purchased solditem}` The item being sold
-  * `{DEC:EDDI module purchased soldprice}` The price of the item being sold
-  * `{TXT:EDDI module purchased storeditem}` The item being stored
 

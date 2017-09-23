@@ -271,13 +271,22 @@ Triggered when you purchase a module in outfitting.
 Triggered when you fetch a previously stored module.
 
 ## [Module sold](Module-sold-event)
-Triggered when you sell a module to outfitting.
+Triggered when selling a module to outfitting.
+
+## [Module sold remote](Module-sold-remote-event)
+Triggered when selling a module in storage at another station.
 
 ## [Module stored](Module-stored-event)
 Triggered when you store a module.
 
 ## [Module swapped](Module-swapped-event)
-Triggered when a module is moved to a different slot on the ship.
+Triggered when modules are swapped between slots on the ship.
+
+## [Module transfer](Module-transfer-event)
+Triggered when you transfer a module from storage at another station.
+
+## [Modules stored](Modules-stored-event)
+Triggered when you store multiple modules.
 
 ## [Music](Music-event)
 Triggered when the game music 'mood' changes.
