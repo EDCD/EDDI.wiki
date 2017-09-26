@@ -5,3 +5,6 @@ Pages you might be interested in:
   * [Responders](Responders) - details of the ways in which EDDI acts on events
   * [VoiceAttack Integration](VoiceAttack-Integration) - EDDI's integration with the VoiceAttack program
 
+Pages for developers:
+
+  * [Editing-the-personality-JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
