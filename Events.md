@@ -138,6 +138,9 @@ Triggered when your ship requests docking at a station or outpost.
 ## [Docking timed out](Docking-timed-out-event)
 Triggered when your docking request times out.
 
+## [Empire promotion](Empire-promotion-event)
+Triggered when your rank increases with the Empire.
+
 ## [Engineer progressed](Engineer-progressed-event)
 Triggered when you reach a new rank with an engineer.
 
@@ -161,6 +164,9 @@ Triggered when you sell exploration data.
 
 ## [Exploration promotion](Exploration-promotion-event)
 Triggered when your exploration rank increases.
+
+## [Federation promotion](Federation-promotion-event)
+Triggered when your rank increases with the Federation.
 
 ## [Fighter docked](Fighter-docked-event)
 Triggered when you dock a fighter with your ship.
@@ -273,8 +279,8 @@ Triggered when you fetch a previously stored module.
 ## [Module sold](Module-sold-event)
 Triggered when selling a module to outfitting.
 
-## [Module sold remote](Module-sold-remote-event)
-Triggered when selling a module in storage at another station.
+## [Module sold from storage](Module-sold-from-storage-event)
+Triggered when selling a module in storage.
 
 ## [Module stored](Module-stored-event)
 Triggered when you store a module.
