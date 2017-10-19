@@ -1,4 +1,4 @@
-Triggered when selling a module in storage at another station.
+Triggered when selling a module in storage.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
@@ -13,7 +13,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * `{DEC:EDDI module sold remote price}` The price of the module being sold
-  * `{TXT:EDDI module sold remote ship}` The ship from which the module was sold
-  * `{INT:EDDI module sold remote shipid}` The ID of the ship from which the module was sold
+  * `{DEC:EDDI module sold from storage price}` The price of the module being sold
+  * `{TXT:EDDI module sold from storage ship}` The ship from which the module was sold
+  * `{INT:EDDI module sold from storage shipid}` The ID of the ship from which the module was sold
 
