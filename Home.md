@@ -8,4 +8,4 @@ Pages you might be interested in:
 
 Pages for developers:
 
-  * [Editing-the-personality-JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
+  * [Editing the personality JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
