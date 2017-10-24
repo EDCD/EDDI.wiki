@@ -2,17 +2,6 @@ Now that the "Message Received" event contains everything that is needed for ful
 
 This page discusses customisation options. The new options for customisation are `event.channel` and `event.source`. As before, EDDI supplies `event.player` which is true if the message comes from a human player.
 
-`event.channel` describes _the recipient_ and is one of:
-
-* wing
-* local
-* voicechat
-* friend
-* player
-* npc
-
-`event.source` will be listed below.
-
 The default script is:
 ```
 {_ Context }
@@ -79,7 +68,17 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
     Message received from {event.source} {event.from}.  Message reads: {event.message}.
 }
 ```
-Here is the list of possible values for `event.source` at the time of writing:
+
+`event.channel` describes _the recipient_ and is one of:
+
+* wing
+* local
+* voicechat
+* friend
+* player
+* npc
+
+`event.source` describes the sender and at the time of writing is one of:
 
 * Ambushed pilot
 * Bounty hunter
