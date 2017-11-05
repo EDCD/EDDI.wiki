@@ -26,7 +26,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `tempprobability` The probablility of finding a star of this class with this temperature
 
-  * `age` The age of the star that has been scanned, in years (rounded to millions of years)
+  * `age` The age of the star that has been scanned, in millions of years
 
   * `ageprobability` The probablility of finding a star of this class with this age
 
@@ -52,7 +52,7 @@ When using this event in VoiceAttack the information about this event is availab
 
 
   * `{DEC:EDDI star scanned absolutemagnitude}` The absolute magnitude of the star that has been scanned
-  * `{DEC:EDDI star scanned age}` The age of the star that has been scanned, in years (rounded to millions of years)
+  * `{DEC:EDDI star scanned age}` The age of the star that has been scanned, in millions of years
   * `{DEC:EDDI star scanned ageprobability}` The probablility of finding a star of this class with this age
   * `{TXT:EDDI star scanned chromaticity}` The apparent colour of the star that has been scanned
   * `{DEC:EDDI star scanned distancefromarrival}` The distance in LS from the main star
