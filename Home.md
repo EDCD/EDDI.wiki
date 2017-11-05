@@ -1,6 +1,6 @@
 FAQ:
 
-  * [Customising the "Message Received" script](Customising-the-"Message-Received"-script)
+  * [Customising the "Message Received" script](Customising-the-Message-Received-script)
 
 Pages you might be interested in:
 
