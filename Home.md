@@ -12,4 +12,5 @@ Pages you might be interested in:
 
 Pages for developers:
 
+  * [Debug with VoiceAttack running](Debug-with-VoiceAttack-running) - how to run EDDI in debug mode with VoiceAttack.
   * [Editing the personality JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
