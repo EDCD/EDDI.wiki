@@ -42,7 +42,7 @@ This report will provide information on the number of unread articles in a given
 ## VoiceAttack scripts using the Galnet Monitor
 The default EDDI VoiceAttack profile allows you to use the following commands:
 
-### Is there any unread news?
+### Is there any news?
 This command triggers the "Galnet unread report" as described in the speech responder section above, checking for unread news of the type "Article".
 
 ### Read the latest community goal [news;]
