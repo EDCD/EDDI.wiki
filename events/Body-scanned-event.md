@@ -48,6 +48,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `axialtilt` Axial tilt for the body (only available if DSS equipped)
 
+  * `estimatedvalue` The estimated value of the current scan
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
@@ -57,6 +59,7 @@ When using this event in VoiceAttack the information about this event is availab
   * `{DEC:EDDI body scanned distancefromarrival}` The distance in LS from the main star
   * `{DEC:EDDI body scanned earthmass}` The mass of the body that has been scanned, relative to Earth's mass
   * `{DEC:EDDI body scanned eccentricity}` The orbital eccentricity of the body
+  * `{DEC:EDDI body scanned estimatedvalue}` The estimated value of the current scan
   * `{DEC:EDDI body scanned gravity}` The surface gravity of the body that has been scanned, relative to Earth's gravity
   * `{BOOL:EDDI body scanned landable}` True if the body is landable (only available if DSS equipped)
   * `{TXT:EDDI body scanned name}` The name of the body that has been scanned

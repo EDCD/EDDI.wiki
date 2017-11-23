@@ -138,6 +138,9 @@ Triggered when your ship requests docking at a station or outpost.
 ## [Docking timed out](Docking-timed-out-event)
 Triggered when your docking request times out.
 
+## [Empire promotion](Empire-promotion-event)
+Triggered when your rank increases with the Empire.
+
 ## [Engineer progressed](Engineer-progressed-event)
 Triggered when you reach a new rank with an engineer.
 
@@ -161,6 +164,9 @@ Triggered when you sell exploration data.
 
 ## [Exploration promotion](Exploration-promotion-event)
 Triggered when your exploration rank increases.
+
+## [Federation promotion](Federation-promotion-event)
+Triggered when your rank increases with the Federation.
 
 ## [Fighter docked](Fighter-docked-event)
 Triggered when you dock a fighter with your ship.
@@ -194,6 +200,9 @@ Triggered when your ship's heat exceeds 100%.
 
 ## [Hull damaged](Hull-damaged-event)
 Triggered when your hull is damaged to a certain extent.
+
+## [Jet cone boost](Jet-cone-boost-event)
+Triggered when enough material has been collected from a solar jet cone (at a white dwarf or neutron star) for a jump boost.
 
 ## [Jumped](Jumped-event)
 Triggered when you complete a jump to another system.
@@ -234,9 +243,6 @@ Triggered when you donate a material.
 ## [Material inventory](Material-inventory-event)
 Triggered when you obtain an inventory of your current materials.
 
-## [Material threshold](Material-threshold-event)
-Triggered when a material reaches a threshold.
-
 ## [Message received](Message-received-event)
 Triggered when you receive a message.
 
@@ -264,6 +270,9 @@ Triggered when you apply a modification to a module.
 ## [Modification crafted](Modification-crafted-event)
 Triggered when you craft a modification to a module.
 
+## [Module arrived](Module-arrived-event)
+Triggered when your transferred module is arriving at its destination.
+
 ## [Module purchased](Module-purchased-event)
 Triggered when you purchase a module in outfitting.
 
@@ -273,8 +282,8 @@ Triggered when you fetch a previously stored module.
 ## [Module sold](Module-sold-event)
 Triggered when selling a module to outfitting.
 
-## [Module sold remote](Module-sold-remote-event)
-Triggered when selling a module in storage at another station.
+## [Module sold from storage](Module-sold-from-storage-event)
+Triggered when selling a module in storage.
 
 ## [Module stored](Module-stored-event)
 Triggered when you store a module.
@@ -351,6 +360,9 @@ Triggered when your ship's shields go offline.
 ## [Shields up](Shields-up-event)
 Triggered when your ship's shields come online.
 
+## [Ship arrived](Ship-arrived-event)
+Triggered when you complete a ship transfer.
+
 ## [Ship delivered](Ship-delivered-event)
 Triggered when your newly-purchased ship is delivered to you.
 
@@ -416,12 +428,6 @@ Triggered when your ship exits a station's no fire zone.
 
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.
-
-## [System faction changed](System-faction-changed-event)
-Triggered when there is a change in the controlling faction of a watched system.
-
-## [System state changed](System-state-changed-event)
-Triggered when there is a change in the state of a watched system.
 
 ## [Touchdown](Touchdown-event)
 Triggered when your ship touches down on a planet's surface.

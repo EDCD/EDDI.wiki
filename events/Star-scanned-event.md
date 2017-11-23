@@ -18,7 +18,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `radiusprobability` The probablility of finding a star of this class with this radius
 
-  * `absolutemagnitude` The absolute magnitude of the star that has been scanned
+  * `absolutemagnitude` The absolute (bolometric) magnitude of the star that has been scanned
 
   * `luminosity` The luminosity of the star that has been scanned
 
@@ -26,7 +26,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `tempprobability` The probablility of finding a star of this class with this temperature
 
-  * `age` The age of the star that has been scanned, in years (rounded to millions of years)
+  * `age` The age of the star that has been scanned, in millions of years
 
   * `ageprobability` The probablility of finding a star of this class with this age
 
@@ -48,15 +48,24 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rings` The star's rings
 
+  * `estimatedvalue` The estimated value of the current scan
+
+  * `estimatedhabzoneinner` The estimated inner radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
+
+  * `estimatedhabzoneouter` The estimated outer radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
+
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * `{DEC:EDDI star scanned absolutemagnitude}` The absolute magnitude of the star that has been scanned
-  * `{DEC:EDDI star scanned age}` The age of the star that has been scanned, in years (rounded to millions of years)
+  * `{DEC:EDDI star scanned absolutemagnitude}` The absolute (bolometric) magnitude of the star that has been scanned
+  * `{DEC:EDDI star scanned age}` The age of the star that has been scanned, in millions of years
   * `{DEC:EDDI star scanned ageprobability}` The probablility of finding a star of this class with this age
   * `{TXT:EDDI star scanned chromaticity}` The apparent colour of the star that has been scanned
   * `{DEC:EDDI star scanned distancefromarrival}` The distance in LS from the main star
   * `{DEC:EDDI star scanned eccentricity}` 
+  * `{DEC:EDDI star scanned estimatedhabzoneinner}` The estimated inner radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
+  * `{DEC:EDDI star scanned estimatedhabzoneouter}` The estimated outer radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
+  * `{DEC:EDDI star scanned estimatedvalue}` The estimated value of the current scan
   * `{DEC:EDDI star scanned luminosity}` The luminosity of the star that has been scanned
   * `{TXT:EDDI star scanned luminosityclass}` The luminosity class of the star that has been scanned
   * `{DEC:EDDI star scanned massprobability}` The probablility of finding a star of this class with this mass

@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `station` The station where the goal is located (this is a list if participating in multiple goals)
 
-  * `expiry` The expiration time and date for the goal (this is a list if participating in multiple goals)
+  * `expiry` The expiration time for the goal in seconds (this is a list if participating in multiple goals)
 
   * `iscomplete` The completion status of the goal (true/false) (this is a list if participating in multiple goals)
 
@@ -22,7 +22,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `percentileband` the commander's current rewards percentile (this is a list if participating in multiple goals)
 
-  * `topranksize` The number of commanders in the top tank (only for goals with a fixed size top rank) (this is a list if participating in multiple goals)
+  * `topranksize` The number of commanders in the top rank (only for goals with a fixed size top rank) (this is a list if participating in multiple goals)
 
   * `toprank` Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank) (this is a list if participating in multiple goals)
 
