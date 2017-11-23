@@ -57,11 +57,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 When using this event in VoiceAttack the information about this event is available as follows
 
 
-<<<<<<< HEAD
   * `{DEC:EDDI star scanned absolutemagnitude}` The absolute (bolometric) magnitude of the star that has been scanned
-=======
-  * `{DEC:EDDI star scanned absolutemagnitude}` The absolute magnitude of the star that has been scanned
->>>>>>> dafb036de9f5eaadbd649264c6d33a6943276330
   * `{DEC:EDDI star scanned age}` The age of the star that has been scanned, in millions of years
   * `{DEC:EDDI star scanned ageprobability}` The probablility of finding a star of this class with this age
   * `{TXT:EDDI star scanned chromaticity}` The apparent colour of the star that has been scanned
