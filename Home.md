@@ -10,7 +10,7 @@ Details of how EDDI works:
   * [Responders](Responders) - details of the ways in which EDDI acts on events
   * [VoiceAttack Integration](VoiceAttack-Integration) - EDDI's integration with the VoiceAttack program
 
-If you are having an issue:
+If something is not working right:
 
   * [Troubleshooting](https://github.com/EDCD/EDDI/blob/master/TROUBLESHOOTING.md) - help for solving common issues
   * [Report an Issue](https://github.com/EDCD/EDDI/issues/new) - ask for additional help
