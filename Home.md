@@ -10,6 +10,9 @@ Pages you might be interested in:
   * [Responders](Responders) - details of the ways in which EDDI acts on events
   * [VoiceAttack Integration](VoiceAttack-Integration) - EDDI's integration with the VoiceAttack program
 
+Troubleshooting:
+
+  * [Troubleshooting](Troubleshooting) - common problems and how to fix them
 
 Pages for developers:
 
