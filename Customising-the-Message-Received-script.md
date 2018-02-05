@@ -69,7 +69,7 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
 }
 ```
 
-`event.channel` describes _the recipient_ and is one of:
+`event.channel` describes _the communication channel used for the transmission_ and is one of:
 
 * wing
 * local
