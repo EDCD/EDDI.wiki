@@ -1,7 +1,3 @@
-FAQ:
-
-  * [Customising the "Message Received" script](Customising-the-Message-Received-script)
-
 Details of how EDDI works:
 
   * [Monitors](Monitors) - details of the ways in which EDDI obtains events
@@ -9,6 +5,10 @@ Details of how EDDI works:
   * [Functions](Functions) - the functions that EDDI adds to Cottle
   * [Responders](Responders) - details of the ways in which EDDI acts on events
   * [VoiceAttack Integration](VoiceAttack-Integration) - EDDI's integration with the VoiceAttack program
+
+FAQ:
+
+  * [Customising the "Message Received" script](Customising-the-Message-Received-script)
 
 If something is not working right:
 
