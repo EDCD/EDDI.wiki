@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `distancefromarrival` The distance in LS from the main star
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI belt scanned)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI belt scanned distancefromarrival}` The distance in LS from the main star

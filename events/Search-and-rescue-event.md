@@ -4,13 +4,16 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commodity` The item recovered (this is an object)
 
+  * `commodityname` The name of the item recovered
+
   * `amount` The amount of the item recovered
 
   * `reward` The monetary reward for completing the search and rescue
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI search and rescue)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI search and rescue amount}` The amount of the item recovered
+  * `{TXT:EDDI search and rescue commodityname}` The name of the item recovered
   * `{DEC:EDDI search and rescue reward}` The monetary reward for completing the search and rescue
 

@@ -4,8 +4,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rank` The commander's new Empire rank
 
-When using this event in VoiceAttack the information about this event is available as follows
+  * `femininerank` The feminine form of the commander's new Empire rank
+
+To use this event in VoiceAttack, create a command entitled ((EDDI empire promotion)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{TXT:EDDI empire promotion femininerank}` The feminine form of the commander's new Empire rank
   * `{TXT:EDDI empire promotion rank}` The commander's new Empire rank
 

@@ -16,7 +16,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `blackmarket` True if the commodity was sold to a black market
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI commodity sold)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI commodity sold amount}` The amount of the commodity sold

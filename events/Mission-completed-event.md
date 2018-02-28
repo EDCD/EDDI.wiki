@@ -20,7 +20,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `donation` The monetary donation when completing the mission
 
-When using this event in VoiceAttack the information about this event is available as follows
+  * `rewardCommodity` The commodity reward name (if applicable)
+
+  * `rewardAmount` The amount of the commodity reward (if applicable)
+
+To use this event in VoiceAttack, create a command entitled ((EDDI mission completed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI mission completed amount}` The amount of the commodity involved in the mission (if applicable)
@@ -31,4 +35,6 @@ When using this event in VoiceAttack the information about this event is availab
   * `{DEC:EDDI mission completed missionid}` The ID of the mission
   * `{TXT:EDDI mission completed name}` The name of the mission
   * `{DEC:EDDI mission completed reward}` The monetary reward for completing the mission
+  * `{INT:EDDI mission completed rewardAmount}` The amount of the commodity reward (if applicable)
+  * `{TXT:EDDI mission completed rewardCommodity}` The commodity reward name (if applicable)
 

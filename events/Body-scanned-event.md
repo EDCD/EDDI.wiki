@@ -50,7 +50,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `estimatedvalue` The estimated value of the current scan
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI body scanned)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI body scanned atmosphere}` The atmosphere of the body that has been scanned (only available if DSS equipped)

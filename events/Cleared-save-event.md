@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the player whose save has been cleared
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI cleared save)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI cleared save name}` The name of the player whose save has been cleared

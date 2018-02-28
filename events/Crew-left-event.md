@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `captain` The name of the captain of the crew you have left
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI crew left)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI crew left captain}` The name of the captain of the crew you have left

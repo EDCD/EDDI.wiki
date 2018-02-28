@@ -16,7 +16,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `hardpoints` The hardpoints of the ship
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI ship loadout)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI ship loadout paintjob}` The paintjob of the ship

@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `power` The name of the power that the commander has joined
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI power joined)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI power joined power}` The name of the power that the commander has joined

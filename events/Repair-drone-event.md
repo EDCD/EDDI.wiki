@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `corrosion` The amount of corrosion damage repaired
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI repair drone)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI repair drone cockpit}` The amount of damage repaired in the ship's cockpit

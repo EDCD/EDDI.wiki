@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rating` The commander's new combat rating
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI combat promotion)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI combat promotion rating}` The commander's new combat rating

@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `olddestinationsystem` The old destination system for the mission
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI mission redirected)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI mission redirected missionid}` The ID of the mission

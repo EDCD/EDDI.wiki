@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `payeefaction` The name of the faction awarding the voucher
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI data voucher awarded)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI data voucher awarded payeefaction}` The name of the faction awarding the voucher

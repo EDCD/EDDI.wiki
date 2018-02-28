@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `storedship` The ship that was stored as part of the swap
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI ship swapped)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI ship swapped ship}` The ship that was swapped

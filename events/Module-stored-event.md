@@ -16,7 +16,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `replacementmodule` The module (object) replacement (if a core module)
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI module stored)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI module stored cost}` The cost of storage (if any)

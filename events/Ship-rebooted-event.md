@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `modules` The modules that have been repaired
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI ship rebooted)). The event information can be accessed using the following VoiceAttack variables
 
 
 

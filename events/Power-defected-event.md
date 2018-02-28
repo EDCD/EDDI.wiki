@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `topower` The name of the power that the commander has defected to
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI power defected)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI power defected frompower}` The name of the power that the commander has defected from

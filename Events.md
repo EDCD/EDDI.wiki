@@ -225,6 +225,9 @@ Triggered when you sell limpets to a station.
 ## [Location](Location-event)
 Triggered when the commander's location is reported, usually when they reload their game..
 
+## [Low fuel](Low-fuel-event)
+Triggered when your fuel level falls below 25%.
+
 ## [Market information updated](Market-information-updated-event)
 Triggered when market information for the currently docked station has been updated.
 
@@ -242,6 +245,9 @@ Triggered when you donate a material.
 
 ## [Material inventory](Material-inventory-event)
 Triggered when you obtain an inventory of your current materials.
+
+## [Material threshold](Material-threshold-event)
+Triggered when a material reaches a threshold.
 
 ## [Message received](Message-received-event)
 Triggered when you receive a message.
@@ -302,6 +308,9 @@ Triggered when the game music 'mood' changes.
 
 ## [Nav beacon scan](Nav-beacon-scan-event)
 Triggered when you scan a nav beacon, before the scan data for all the bodies in the system is written into the journal.
+
+## [Near surface](Near-surface-event)
+Triggered when you enter or depart the gravity well around a surface.
 
 ## [NPC attack commenced](NPC-attack-commenced-event)
 Triggered when an attack on your ship by an NPC is detected.
@@ -366,6 +375,9 @@ Triggered when you complete a ship transfer.
 ## [Ship delivered](Ship-delivered-event)
 Triggered when your newly-purchased ship is delivered to you.
 
+## [Ship fsd](Ship-fsd-event)
+Triggered when there is a change to the status of your ship's fsd.
+
 ## [Ship interdicted](Ship-interdicted-event)
 Triggered when your ship is interdicted by another ship.
 
@@ -411,11 +423,20 @@ Triggered when you swap a ship.
 ## [Ship transfer initiated](Ship-transfer-initiated-event)
 Triggered when you initiate a ship transfer.
 
+## [Shutdown](Shutdown-event)
+Triggered on a clean shutdown of the game.
+
 ## [SRV docked](SRV-docked-event)
 Triggered when you dock an SRV with your ship.
 
 ## [SRV launched](SRV-launched-event)
 Triggered when you launch an SRV from your ship.
+
+## [SRV turret](SRV-turret-event)
+Triggered when you deploy or retract your SRV's turret.
+
+## [SRV under ship](SRV-under-ship-event)
+Triggered when your SRV enters or leaves the proximity zone around your ship.
 
 ## [Star scanned](Star-scanned-event)
 Triggered when you complete a scan of a stellar body.
@@ -426,8 +447,17 @@ Triggered when your ship enters a station's no fire zone.
 ## [Station no fire zone exited](Station-no-fire-zone-exited-event)
 Triggered when your ship exits a station's no fire zone.
 
+## [Status](Status-event)
+Triggered when your real-time status is updated.
+
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.
+
+## [System faction changed](System-faction-changed-event)
+Triggered when there is a change in the controlling faction of a watched system.
+
+## [System state changed](System-state-changed-event)
+Triggered when there is a change in the state of a watched system.
 
 ## [Touchdown](Touchdown-event)
 Triggered when your ship touches down on a planet's surface.
@@ -441,6 +471,15 @@ Triggered when your trade rank increases.
 ## [Trade voucher redeemed](Trade-voucher-redeemed-event)
 Triggered when you redeem a trade voucher.
 
+## [Under attack](Under-attack-event)
+Triggered when under fire (same time as the Under Attack voice message).
+
 ## [Undocked](Undocked-event)
 Triggered when your ship undocks from a station or outpost.
+
+## [VA initialized](VA-initialized-event)
+Triggered when the VoiceAttack plugin is first initialized.
+
+## [Vehicle destroyed](Vehicle-destroyed-event)
+Triggered when your vehicle (fighter or SRV) is destroyed.
 

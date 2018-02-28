@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `federation` The percentage progress of the commander's federation rating
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI commander progress)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI commander progress combat}` The percentage progress of the commander's combat rating

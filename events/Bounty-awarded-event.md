@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `shared` True if the rewards have been shared with wing-mates
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI bounty awarded)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI bounty awarded faction}` The name of the faction whose ship you destroyed

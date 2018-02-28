@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `by` Who the attack is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI npc attack commenced)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI npc attack commenced by}` Who the attack is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)

@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `time` The time in seconds to complete transferring the ship
 
-When using this event in VoiceAttack the information about this event is available as follows
+To use this event in VoiceAttack, create a command entitled ((EDDI ship transfer initiated)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI ship transfer initiated distance}` The distance that the transferred ship needs to travel, in light years
