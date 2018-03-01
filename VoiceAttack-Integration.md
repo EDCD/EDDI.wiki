@@ -16,6 +16,8 @@ EDDI provides a VoiceAttack profile with some basic commands.  This is not a con
 
 The profile is available in the EDDI installation directory as EDDI.vap.
 
+Disclaimer: We recommend that users check the terms and conditions of third party licensing agreements prior to linking or using EDDI's VoiceAttack profile with any licensed third party product. We shall not be held responsible for any third party licensing claims that arise from breaches of third party licensing agreements.
+
 # EDDI Variables in VoiceAttack
 
 EDDI makes a large number of values available to augment your existing scripts.  These variables are available at all times.
