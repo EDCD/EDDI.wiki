@@ -435,8 +435,8 @@ Triggered when you launch an SRV from your ship.
 ## [SRV turret](SRV-turret-event)
 Triggered when you deploy or retract your SRV's turret.
 
-## [SRV under ship](SRV-under-ship-event)
-Triggered when your SRV enters or leaves the proximity zone around your ship.
+## [SRV turret deployable](SRV-turret-deployable-event)
+Triggered when your SRV enters or leaves the restriction zone around a ship..
 
 ## [Star scanned](Star-scanned-event)
 Triggered when you complete a scan of a stellar body.
