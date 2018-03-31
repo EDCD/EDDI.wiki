@@ -71,7 +71,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {DEC:Status system pips} a decimal value indicating the power distributor allocation to systems
   * {DEC:Status engine pips} a decimal value indicating the power distributor allocation to engines
   * {DEC:Status weapon pips} a decimal value indicating the power distributor allocation to weapons
-  * {INT:Status firegroup} an integer value indicating the ship's currently selected firegroup
+  * {INT:Status firegroup} an integer value indicating the ship's currently selected firegroup (this is a zero based count, so your first firegroup will be '0')
   * {TXT:Status gui focus} the commander's current focus. Can be one of "none", "internal panel" (right panel), "external panel" (left panel), "communications panel" (top panel), "role panel" (bottom panel), "station services", "galaxy map", or "system map"
   * {DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
   * {DEC:Status longitude} a decimal value indicating the ship's current longitude (if near a surface)
