@@ -68,9 +68,9 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {BOOL:Status landing gear down} a boolean value indicating whether the ship's landing gears have been deployed
   * {BOOL:Status landed} a boolean value indicating whether the ship is currently landed (on a surface)
   * {BOOL:Status docked} a boolean value indicating whether the ship is currently docked (at a station)
-  * {DEC:Status pips sys} a decimal value indicating the power distributor allocation to systems
-  * {DEC:Status pips eng} a decimal value indicating the power distributor allocation to engines
-  * {DEC:Status pips wea} a decimal value indicating the power distributor allocation to weapons
+  * {DEC:Status system pips} a decimal value indicating the power distributor allocation to systems
+  * {DEC:Status engine pips} a decimal value indicating the power distributor allocation to engines
+  * {DEC:Status weapon pips} a decimal value indicating the power distributor allocation to weapons
   * {INT:Status firegroup} an integer value indicating the ship's currently selected firegroup
   * {TXT:Status gui focus} the commander's current focus. Can be one of "none", "internal panel" (right panel), "external panel" (left panel), "communications panel" (top panel), "role panel" (bottom panel), "station services", "galaxy map", or "system map"
   * {DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
