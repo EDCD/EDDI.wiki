@@ -174,6 +174,9 @@ Triggered when you dock a fighter with your ship.
 ## [Fighter launched](Fighter-launched-event)
 Triggered when you launch a fighter from your ship.
 
+## [Fighter rebuilt](Fighter-rebuilt-event)
+Triggered when a ship's fighter is rebuilt in the hangar.
+
 ## [File Header](File-Header-event)
 Triggered when the file header is read.
 
@@ -203,6 +206,9 @@ Triggered when your hull is damaged to a certain extent.
 
 ## [Jet cone boost](Jet-cone-boost-event)
 Triggered when enough material has been collected from a solar jet cone (at a white dwarf or neutron star) for a jump boost.
+
+## [Jet cone damage](Jet-cone-damage-event)
+Triggered in normal space when passing through the jet cone from a white dwarf or neutron star causes damage to a ship module.
 
 ## [Jumped](Jumped-event)
 Triggered when you complete a jump to another system.
@@ -248,6 +254,9 @@ Triggered when you obtain an inventory of your current materials.
 
 ## [Material threshold](Material-threshold-event)
 Triggered when a material reaches a threshold.
+
+## [Material traded](Material-traded-event)
+Triggered when you trade materials at a materials trader.
 
 ## [Message received](Message-received-event)
 Triggered when you receive a message.
@@ -458,6 +467,9 @@ Triggered when there is a change in the controlling faction of a watched system.
 
 ## [System state changed](System-state-changed-event)
 Triggered when there is a change in the state of a watched system.
+
+## [Technology broker](Technology-broker-event)
+Triggered when using the Technology Broker to unlock new purchasable technology.
 
 ## [Touchdown](Touchdown-event)
 Triggered when your ship touches down on a planet's surface.
