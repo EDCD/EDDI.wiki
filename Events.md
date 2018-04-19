@@ -222,6 +222,9 @@ Triggered when you kill another player.
 ## [Liftoff](Liftoff-event)
 Triggered when your ship lifts off from a planet's surface.
 
+## [Limpet launched](Limpet-launched-event)
+Triggered launch a limpet from your ship.
+
 ## [Limpet purchased](Limpet-purchased-event)
 Triggered when you buy limpets from a station.
 

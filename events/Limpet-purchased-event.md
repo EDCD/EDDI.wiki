@@ -10,5 +10,5 @@ To use this event in VoiceAttack, create a command entitled ((EDDI limpet purcha
 
 
   * `{INT:EDDI limpet purchased amount}` The amount of limpets purchased
-  * `{DEC:EDDI limpet purchased price}` The price paid per limpet
+  * `{INT:EDDI limpet purchased price}` The price paid per limpet
 
