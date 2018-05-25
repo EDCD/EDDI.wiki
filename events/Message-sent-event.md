@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `message` The message
 
-To use this event in VoiceAttack, create a command entitled ((EDDI message sent)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI message sent)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI message sent message}` The message

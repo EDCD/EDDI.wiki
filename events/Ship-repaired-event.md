@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of the repair
 
-To use this event in VoiceAttack, create a command entitled ((EDDI ship repaired)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship repaired)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI ship repaired item}` The item repaired, if repairing a specific item

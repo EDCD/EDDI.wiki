@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `crew` The name of the crew member who launched
 
-To use this event in VoiceAttack, create a command entitled ((EDDI crew member launched)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI crew member launched)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI crew member launched crew}` The name of the crew member who launched

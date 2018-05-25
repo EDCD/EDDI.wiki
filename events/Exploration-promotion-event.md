@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rating` The commander's new exploration rating
 
-To use this event in VoiceAttack, create a command entitled ((EDDI exploration promotion)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI exploration promotion)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI exploration promotion rating}` The commander's new exploration rating

@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `status` Status: one of the following: Requested, Declined, Added, Lost, Offline, Online
 
-To use this event in VoiceAttack, create a command entitled ((EDDI friends status)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI friends status)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI friends status name}` the friend's commander name

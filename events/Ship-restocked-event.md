@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of restocking
 
-To use this event in VoiceAttack, create a command entitled ((EDDI ship restocked)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship restocked)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI ship restocked price}` The price of restocking

@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `newfaction` The name of the new controlling faction of the system
 
-To use this event in VoiceAttack, create a command entitled ((EDDI system faction changed)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI system faction changed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI system faction changed match}` The name of the pattern that this event matched

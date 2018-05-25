@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `shipid` The ID of the ship that was delivered
 
-To use this event in VoiceAttack, create a command entitled ((EDDI ship delivered)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship delivered)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI ship delivered ship}` The ship that was delivered

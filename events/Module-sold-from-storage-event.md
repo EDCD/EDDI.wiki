@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of the module being sold
 
-To use this event in VoiceAttack, create a command entitled ((EDDI module sold from storage)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI module sold from storage)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI module sold from storage price}` The price of the module being sold

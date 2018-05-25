@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `package` The starting package of the new commander
 
-To use this event in VoiceAttack, create a command entitled ((EDDI commander started)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI commander started)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI commander started name}` The name of the new commander

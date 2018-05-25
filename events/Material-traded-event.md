@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `received_quantity` The amount of the material gained in the trade
 
-To use this event in VoiceAttack, create a command entitled ((EDDI material traded)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI material traded)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI material traded paid}` The name of the material lost in the trade

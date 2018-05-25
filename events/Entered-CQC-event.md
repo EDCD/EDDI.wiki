@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commander` The commander's name
 
-To use this event in VoiceAttack, create a command entitled ((EDDI entered cqc)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI entered cqc)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI entered cqc commander}` The commander's name

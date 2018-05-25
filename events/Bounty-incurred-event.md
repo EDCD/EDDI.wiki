@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `bounty` The number of credits issued as the bounty
 
-To use this event in VoiceAttack, create a command entitled ((EDDI bounty incurred)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty incurred)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI bounty incurred bounty}` The number of credits issued as the bounty

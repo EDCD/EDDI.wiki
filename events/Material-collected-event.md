@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The amount of the collected material
 
-To use this event in VoiceAttack, create a command entitled ((EDDI material collected)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI material collected)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI material collected amount}` The amount of the collected material

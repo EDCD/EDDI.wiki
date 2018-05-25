@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rank` The commander's new Federation rank
 
-To use this event in VoiceAttack, create a command entitled ((EDDI federation promotion)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI federation promotion)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI federation promotion rank}` The commander's new Federation rank

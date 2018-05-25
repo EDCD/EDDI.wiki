@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price paid per unit of the purchased commodity
 
-To use this event in VoiceAttack, create a command entitled ((EDDI commodity purchased)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI commodity purchased)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI commodity purchased amount}` The amount of the purchased commodity

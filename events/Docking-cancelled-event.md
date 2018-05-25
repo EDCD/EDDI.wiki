@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `station` The station at which the commander has cancelled docking
 
-To use this event in VoiceAttack, create a command entitled ((EDDI docking cancelled)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI docking cancelled)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI docking cancelled station}` The station at which the commander has cancelled docking

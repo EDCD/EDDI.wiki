@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `federation` The commander's federation rating
 
-To use this event in VoiceAttack, create a command entitled ((EDDI commander ratings)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI commander ratings)). The event information can be accessed using the following VoiceAttack variables
 
 
 

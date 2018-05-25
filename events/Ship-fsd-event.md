@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `fsd_status` The status of your ship's fsd ('cooldown', 'cooldown complete', 'charging', 'charging complete', 'masslock', or 'masslock cleared')
 
-To use this event in VoiceAttack, create a command entitled ((EDDI ship fsd)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship fsd)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI ship fsd fsd_status}` The status of your ship's fsd ('cooldown', 'cooldown complete', 'charging', 'charging complete', 'masslock', or 'masslock cleared')

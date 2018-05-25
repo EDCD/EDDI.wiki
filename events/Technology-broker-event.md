@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commodities` The commodities and quantities used in the crafting (CommodityAmount object with keys "commodity" and "amount", consisting of a commodity object and an amount)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI technology broker)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI technology broker)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI technology broker brokertype}` The technology broker's type (e.g. "Human")

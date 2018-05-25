@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `module` the module that was damaged (this is a module object)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI jet cone damage)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI jet cone damage)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI jet cone damage modulename}` the name of the module that was damaged

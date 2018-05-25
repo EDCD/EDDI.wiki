@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `boost` the value of the boost
 
-To use this event in VoiceAttack, create a command entitled ((EDDI jet cone boost)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI jet cone boost)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI jet cone boost boost}` the value of the boost

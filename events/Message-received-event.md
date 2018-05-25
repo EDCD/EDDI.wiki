@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `message` The message
 
-To use this event in VoiceAttack, create a command entitled ((EDDI message received)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI message received)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI message received channel}` The channel in which the message came (e.g. direct, local, multicrew, wing, npc)

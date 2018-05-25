@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of repurchasing your ship
 
-To use this event in VoiceAttack, create a command entitled ((EDDI ship repurchased)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship repurchased)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI ship repurchased price}` The price of repurchasing your ship

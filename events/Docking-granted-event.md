@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `landingpad` The landing apd at which the commander has been granted docking
 
-To use this event in VoiceAttack, create a command entitled ((EDDI docking granted)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI docking granted)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI docking granted landingpad}` The landing apd at which the commander has been granted docking

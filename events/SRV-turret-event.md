@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `deployed` A boolean value. True if the turret is being deployed and false if it is being retracted
 
-To use this event in VoiceAttack, create a command entitled ((EDDI srv turret)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI srv turret)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{BOOL:EDDI srv turret deployed}` A boolean value. True if the turret is being deployed and false if it is being retracted

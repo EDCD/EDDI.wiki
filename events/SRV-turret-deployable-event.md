@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `deployable` A boolean value. True if you are leaving the restriction zone around a ship.
 
-To use this event in VoiceAttack, create a command entitled ((EDDI srv turret deployable)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI srv turret deployable)). The event information can be accessed using the following VoiceAttack variables
 
 
 

@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The number of credits spent fast tracking
 
-To use this event in VoiceAttack, create a command entitled ((EDDI power commodity fast tracked)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power commodity fast tracked)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI power commodity fast tracked amount}` The number of credits spent fast tracking

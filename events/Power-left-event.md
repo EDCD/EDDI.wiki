@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `power` The name of the power that the commander has left
 
-To use this event in VoiceAttack, create a command entitled ((EDDI power left)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power left)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI power left power}` The name of the power that the commander has left

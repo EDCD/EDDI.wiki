@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `by` Who the interdiction is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI npc interdiction commenced)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI npc interdiction commenced)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI npc interdiction commenced by}` Who the interdiction is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)

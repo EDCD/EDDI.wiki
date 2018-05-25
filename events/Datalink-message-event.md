@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `message` Datalink message
 
-To use this event in VoiceAttack, create a command entitled ((EDDI datalink message)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI datalink message)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI datalink message message}` Datalink message

@@ -27,6 +27,9 @@ Triggered when you redeem a bounty voucher.
 ## [Cargo inventory](Cargo-inventory-event)
 Triggered when you obtain an inventory of your cargo.
 
+## [Cargo updated](Cargo-updated-event)
+Triggered when the cargo inventory is updated.
+
 ## [Cleared save](Cleared-save-event)
 Triggered when you clear your save.
 
@@ -181,7 +184,7 @@ Triggered when a ship's fighter is rebuilt in the hangar.
 Triggered when the file header is read.
 
 ## [Fine incurred](Fine-incurred-event)
-Triggered when your incur a fine.
+Triggered when you incur a fine.
 
 ## [Fine paid](Fine-paid-event)
 Triggered when you pay a fine.
@@ -352,7 +355,7 @@ Triggered when you join a power.
 Triggered when you leave a power.
 
 ## [Power preparation vote cast](Power-preparation-vote-cast-event)
-Triggered when a commander votes for system perparation.
+Triggered when a commander votes for system preparation.
 
 ## [Power salary claimed](Power-salary-claimed-event)
 Triggered when a commander claims salary from a power.
@@ -432,11 +435,17 @@ Triggered when you sell a ship to raise funds on the rebuy screen.
 ## [Ship swapped](Ship-swapped-event)
 Triggered when you swap a ship.
 
+## [Ship targeted](Ship-targeted-event)
+Triggered when the player selects a target.
+
 ## [Ship transfer initiated](Ship-transfer-initiated-event)
 Triggered when you initiate a ship transfer.
 
 ## [Shutdown](Shutdown-event)
 Triggered on a clean shutdown of the game.
+
+## [Silent running](Silent-running-event)
+Triggered when you activate or deactivate silent running.
 
 ## [SRV docked](SRV-docked-event)
 Triggered when you dock an SRV with your ship.

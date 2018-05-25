@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `build` The build of the game
 
-To use this event in VoiceAttack, create a command entitled ((EDDI file header)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI file header)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI file header build}` The build of the game

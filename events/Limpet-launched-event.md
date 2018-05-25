@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `kind` The kind of limpet launched
 
-To use this event in VoiceAttack, create a command entitled ((EDDI limpet launched)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI limpet launched)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI limpet launched kind}` The kind of limpet launched

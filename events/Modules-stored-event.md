@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `modules` The stored modules (object)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI modules stored)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI modules stored)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI modules stored ship}` The ship from which the modules were stored

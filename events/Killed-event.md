@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `rating` The combat rating of the player killed
 
-To use this event in VoiceAttack, create a command entitled ((EDDI killed)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI killed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI killed rating}` The combat rating of the player killed

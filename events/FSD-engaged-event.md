@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `stellarclass` The class of the destination primary star (only if type is Hyperspace)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI fsd engaged)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI fsd engaged)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI fsd engaged stellarclass}` The class of the destination primary star (only if type is Hyperspace)

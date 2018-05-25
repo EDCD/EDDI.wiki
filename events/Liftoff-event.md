@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `playercontrolled` True if the ship is controlled by the player
 
-To use this event in VoiceAttack, create a command entitled ((EDDI liftoff)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI liftoff)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI liftoff latitude}` The latitude from where the ship has lifted off

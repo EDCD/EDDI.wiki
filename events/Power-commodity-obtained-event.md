@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The amount of the commodity the commander is obtaining
 
-To use this event in VoiceAttack, create a command entitled ((EDDI power commodity obtained)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power commodity obtained)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI power commodity obtained amount}` The amount of the commodity the commander is obtaining

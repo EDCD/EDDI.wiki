@@ -26,7 +26,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `stationservices` A list of possible station services: Dock, Autodock, BlackMarket, Commodities, Contacts, Exploration, Initiatives, Missions, Outfitting, CrewLounge, Rearm, Refuel, Repair, Shipyard, Tuning, Workshop, MissionsGenerated, Facilitator, Research, FlightController, StationOperations, OnDockMission, Powerplay, SearchAndRescue
 
-To use this event in VoiceAttack, create a command entitled ((EDDI docked)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI docked)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI docked distancefromstar}` The distance of this station from the star (light seconds)

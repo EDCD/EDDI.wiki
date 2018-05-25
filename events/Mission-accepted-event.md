@@ -34,7 +34,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `reputation` The increase in the commander's reputation with the faction gained when completing this mission (None/Low/Med/High)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI mission accepted)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI mission accepted)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI mission accepted amount}` The amount of the commodity,  passengers or targets involved in the mission (if applicable)

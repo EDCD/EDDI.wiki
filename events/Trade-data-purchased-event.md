@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price of the purchase
 
-To use this event in VoiceAttack, create a command entitled ((EDDI trade data purchased)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI trade data purchased)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI trade data purchased price}` The price of the purchase

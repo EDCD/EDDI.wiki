@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `brokerpercentage` Broker precentage fee (if paid via a Broker)
 
-To use this event in VoiceAttack, create a command entitled ((EDDI bond redeemed)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI bond redeemed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI bond redeemed amount}` The amount rewarded (after any broker fees)

@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `abandoned` If the cargo has been abandoned
 
-To use this event in VoiceAttack, create a command entitled ((EDDI commodity ejected)). The event information can be accessed using the following VoiceAttack variables
+To respond to this event in VoiceAttack, create a command entitled ((EDDI commodity ejected)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{BOOL:EDDI commodity ejected abandoned}` If the cargo has been abandoned

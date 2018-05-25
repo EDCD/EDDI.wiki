@@ -4,7 +4,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `inventory` The cargo in your inventory
 
-To use this event in VoiceAttack, create a command entitled ((EDDI cargo inventory)). The event information can be accessed using the following VoiceAttack variables
+  * `cargocarried` The total amount of cargo in your inventory
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo inventory)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{INT:EDDI cargo inventory cargocarried}` The total amount of cargo in your inventory
 
