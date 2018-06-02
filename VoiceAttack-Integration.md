@@ -177,7 +177,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {TXT:System name (spoken)}: the name of the system as would be spoken
   * {DEC:System distance from home}: the number of lights years between this system and the your home system, to two decimal places
   * {INT:System visits}: the number of times the commander has visited the system (whilst the plugin has been active)
-  * {DATETIME:System previous visit}: the last time the commander visited the system (empty if this is their first visit)
+  * {DATE:System previous visit}: the last time the commander visited the system (empty if this is their first visit)
   * {DEC:System minutes since previous visit}: the number of minutes since the commander's last visit to the system
   * {DEC:System population}: the population of the system
   * {TXT:System population (spoken)}: the population of the system as would be spoken (e.g. "nearly 12 and a half billion")
@@ -209,7 +209,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {TXT:Last system name}: the name of the last system
   * {TXT:Last system name (spoken)}: the name of the last system as would be spoken
   * {INT:Last system visits}: the number of times the commander has visited the last system (whilst the plugin has been active)
-  * {DATETIME:Last system previous visit}: the last time the commander visited the last system (empty if this is their first visit)
+  * {DATE:Last system previous visit}: the last time the commander visited the last system (empty if this is their first visit)
   * {DEC:Last system population}: the population of the last system
   * {TXT:Last system population}: the population of the last system as would be spoken (e.g. "nearly 12 and a half billion")
   * {TXT:Last system allegiance}: the allegiance of the last system ("Federation", "Empire", "Alliance", "Independant" or empty)
