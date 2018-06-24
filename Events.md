@@ -24,11 +24,17 @@ Triggered when you incur a bounty.
 ## [Bounty redeemed](Bounty-redeemed-event)
 Triggered when you redeem a bounty voucher.
 
+## [Cargo depot](Cargo-depot-event)
+Triggered when collecting or delivering cargo for a wing mission.
+
 ## [Cargo inventory](Cargo-inventory-event)
 Triggered when you obtain an inventory of your cargo.
 
 ## [Cargo updated](Cargo-updated-event)
 Triggered when the cargo inventory is updated.
+
+## [Cargo wingupdate](Cargo-wingupdate-event)
+Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
 ## [Cleared save](Cleared-save-event)
 Triggered when you clear your save.

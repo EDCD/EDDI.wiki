@@ -29,6 +29,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI docked)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{TXT:EDDI docked allegiance}` The superpower allegiance of the station at which the commander has docked
   * `{DEC:EDDI docked distancefromstar}` The distance of this station from the star (light seconds)
   * `{TXT:EDDI docked economy}` The economy of the station at which the commander has docked
   * `{TXT:EDDI docked faction}` The faction controlling the station at which the commander has docked
