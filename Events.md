@@ -30,6 +30,9 @@ Triggered when collecting or delivering cargo for a wing mission.
 ## [Cargo inventory](Cargo-inventory-event)
 Triggered when you obtain an inventory of your cargo.
 
+## [Cargo scoop](Cargo-scoop-event)
+Triggered when you deploy or retract your cargo scoop.
+
 ## [Cargo updated](Cargo-updated-event)
 Triggered when the cargo inventory is updated.
 
@@ -228,8 +231,14 @@ NO LONGER IN USE.
 ## [Killed](Killed-event)
 Triggered when you kill another player.
 
+## [Landing gear](Landing-gear-event)
+Triggered when you deploy or retract your landing gear.
+
 ## [Liftoff](Liftoff-event)
 Triggered when your ship lifts off from a planet's surface.
+
+## [Lights](Lights-event)
+Triggered when you activate or deactivate your lights.
 
 ## [Limpet launched](Limpet-launched-event)
 Triggered launch a limpet from your ship.
@@ -506,6 +515,9 @@ Triggered when under fire (same time as the Under Attack voice message).
 
 ## [Undocked](Undocked-event)
 Triggered when your ship undocks from a station or outpost.
+
+## [Unhandled event](Unhandled-event-event)
+Triggered when EDDI encounters an event that we don't otherwise handle.
 
 ## [VA initialized](VA-initialized-event)
 Triggered when the VoiceAttack plugin is first initialized.
