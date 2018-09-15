@@ -294,11 +294,23 @@ Triggered when you accept a mission.
 ## [Mission completed](Mission-completed-event)
 Triggered when you complete a mission.
 
+## [Mission expired](Mission-expired-event)
+Triggered when a mission has expired.
+
 ## [Mission failed](Mission-failed-event)
 Triggered when you fail a mission.
 
 ## [Mission redirected](Mission-redirected-event)
 Triggered when a mission is redirected.
+
+## [Mission warning](Mission-warning-event)
+Triggered when a mission is about to expire, based on a set threshold.
+
+## [Missions](Missions-event)
+Triggered at startup, with basic information of the Mission Log.
+
+## [Missions route](Missions-route-event)
+Triggered when a missions route has been generated or updated.
 
 ## [Modification applied](Modification-applied-event)
 Triggered when you apply a modification to a module.
@@ -350,6 +362,9 @@ Triggered when a cargo scan on your ship by an NPC is detected.
 
 ## [NPC interdiction commenced](NPC-interdiction-commenced-event)
 Triggered when an interdiction attempt on your ship by an NPC is detected.
+
+## [Passengers](Passengers-event)
+Triggered at startup, with basic information of the Passenger Manifest.
 
 ## [Power commodity delivered](Power-commodity-delivered-event)
 Triggered when a commander delivers a commodity to a power.

@@ -4,6 +4,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `station` The station at which the commander has docked
 
+  * `marketId` The market ID of station at which the commander has docked
+
   * `system` The system at which the commander has docked
 
   * `state` The special state of the station, if applicable ("Damaged" for damaged stations for example)
@@ -35,6 +37,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI docked
   * `{TXT:EDDI docked faction}` The faction controlling the station at which the commander has docked
   * `{TXT:EDDI docked factionstate}` The state of the faction controlling the station at which the commander has docked
   * `{TXT:EDDI docked government}` The government of the station at which the commander has docked
+  * `{DEC:EDDI docked marketId}` The market ID of station at which the commander has docked
   * `{TXT:EDDI docked model}` The model of the station at which the commander has docked (Orbis, Coriolis, etc)
   * `{TXT:EDDI docked state}` The special state of the station, if applicable ("Damaged" for damaged stations for example)
   * `{TXT:EDDI docked station}` The station at which the commander has docked
