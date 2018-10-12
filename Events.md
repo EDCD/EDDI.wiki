@@ -21,6 +21,9 @@ Triggered when you are awarded a bounty.
 ## [Bounty incurred](Bounty-incurred-event)
 Triggered when you incur a bounty.
 
+## [Bounty paid](Bounty-paid-event)
+Triggered when you pay a bounty.
+
 ## [Bounty redeemed](Bounty-redeemed-event)
 Triggered when you redeem a bounty voucher.
 
@@ -207,6 +210,9 @@ Triggered when your FSD has engaged.
 ## [Galnet news published](Galnet-news-published-event)
 Triggered when news is published on Galnet.
 
+## [Glide](Glide-event)
+Triggered when your ship enters or exits glide.
+
 ## [Heat damage](Heat-damage-event)
 Triggered when your ship is taking damage from excessive heat.
 
@@ -320,6 +326,9 @@ Triggered when you craft a modification to a module.
 
 ## [Module arrived](Module-arrived-event)
 Triggered when your transferred module is arriving at its destination.
+
+## [Module Info](Module-Info-event)
+Triggered when a ModulesInfo.json file is generated/updated.
 
 ## [Module purchased](Module-purchased-event)
 Triggered when you purchase a module in outfitting.
