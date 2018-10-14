@@ -1,4 +1,6 @@
-These are the functions that EDDI adds to Cottle:
+EDDI's Speech Responder uses [Cottle templating language](https://r3c.github.io/cottle/) to generate verbal responses to various events.
+
+Cottle's library is extended with several functions listed below ([detailed documentation](https://github.com/EDCD/EDDI/blob/develop/SpeechResponder/Help.md)):
 
 * BlueprintDetails
 * BodyDetails
