@@ -327,7 +327,7 @@ Triggered when you craft a modification to a module.
 ## [Module arrived](Module-arrived-event)
 Triggered when your transferred module is arriving at its destination.
 
-## [Module Info](Module-Info-event)
+## [Module info](Module-info-event)
 Triggered when a ModulesInfo.json file is generated/updated.
 
 ## [Module purchased](Module-purchased-event)
