@@ -286,6 +286,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
 
   * {TXT:Environment}: the environment the ship is in ("Normal space", "Supercruise" or "Witch space")
   * {TXT:Vehicle}: the vehicle the commander is currently controlling ("Ship", "SRV" or "Fighter")
+  * {TXT:EDDI uri}: uri's for EDDB, EDShipyard, and EDSM are written here when the appropriate plugin command is invoked.
 
 # Running Commands on EDDI Events
 
@@ -358,3 +359,5 @@ State variables are made available in VoiceAttack with the prefix 'EDDI state'. 
 
 Please note that state is transient, and is purposefully not persisted beyond the running instance of EDDI.  This means that every time you start VoiceAttack the state will be empty.  Also, because EDDI responders run asynchronously and concurrently there is no guarantee that, for example, the speech responder for an event will finish before the VoiceAttack responder for an event starts (or vice versa).
 
+## coriolis, edshipyard, eddbsystem, or eddbstation
+Looks up the current ship, the current starsystem, or the current station (as applicable). A web uri is written to {TXT: EDDI uri} and, unless {BOOL:EDDI open uri in browser} has been set to false, the uri is opened in the default browser.
