@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `routetype` Type of route query. 'expiring', 'farthest', 'most', 'nearest', 'route', or 'update'
 
-  * `destination` The destination system
+  * `system` The destination system
 
   * `route` Delimited missions systems list, if applicable
 
@@ -24,4 +24,5 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{TXT:EDDI missions route route}` Delimited missions systems list, if applicable
   * `{DEC:EDDI missions route routedistance}` The remaining distance of the missions route, if applicable
   * `{TXT:EDDI missions route routetype}` Type of route query. 'expiring', 'farthest', 'most', 'nearest', 'route', or 'update'
+  * `{TXT:EDDI missions route system}` The destination system
 
