@@ -1,4 +1,4 @@
-Triggered when a commander votes for system preparation.
+Triggered when a commander votes for system perparation.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The number of votes cast for the system
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI power preparation vote cast)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{INT:EDDI power preparation vote cast amount}` The number of votes cast for the system

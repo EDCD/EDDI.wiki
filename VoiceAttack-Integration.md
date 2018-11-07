@@ -199,8 +199,9 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {INT:System starports}: the total number of orbital starports in the system
   * {INT:System outposts}: the total number of orbital outposts in the system
   * {INT:System planetary stations}: the total number of planetary stations (outposts and ports) in the system
-  * {INT:System planetary outposts}: the total number of planetary outposts in the system
-  * {INT:System planetary ports}: the total number of planetary ports in the system
+  * {INT:System planetary settlements}: the total number of undockable planetary ports in the system, as reported to EDDB.
+  * {BOOL:System requires permit}: Whether a permit is required to enter the system, as reported to EDDB.
+  * {TXT:System permit name}: The name of the permit required to enter the system, if any, as reported to EDDB.
   * {TXT:System main star stellar class}: the stellar class of the main star of the system (M, G etc)
   * {INT:System main star age}: the age of the main star of the system, in millions of years
 

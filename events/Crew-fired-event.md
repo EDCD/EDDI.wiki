@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the crewmember being fired
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI crew fired)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI crew fired name}` The name of the crewmember being fired

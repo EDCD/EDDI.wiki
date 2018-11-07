@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `change` The change to the inventory (Increase/Reduction)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI material threshold)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{INT:EDDI material threshold amount}` The current amount of the material

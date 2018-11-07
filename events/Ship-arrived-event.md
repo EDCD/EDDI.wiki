@@ -6,9 +6,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `ship` The ship that was transferred
 
-  * `station` The station at which the ship shall arrive
+  * `station` The station from which the ship was transferred
 
-  * `system` The system at which the ship shall arrive
+  * `system` The system from which the ship was transferred
 
   * `distance` The distance that the transferred ship travelled, in light years
 
@@ -16,14 +16,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `time` The time elapsed during the transfer (in seconds)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI ship arrived)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI ship arrived distance}` The distance that the transferred ship travelled, in light years
   * `{DEC:EDDI ship arrived price}` The price of transferring the ship
   * `{TXT:EDDI ship arrived ship}` The ship that was transferred
   * `{INT:EDDI ship arrived shipid}` The ID of the ship that was transferred
-  * `{TXT:EDDI ship arrived station}` The station at which the ship shall arrive
-  * `{TXT:EDDI ship arrived system}` The system at which the ship shall arrive
+  * `{TXT:EDDI ship arrived station}` The station from which the ship was transferred
+  * `{TXT:EDDI ship arrived system}` The system from which the ship was transferred
   * `{DEC:EDDI ship arrived time}` The time elapsed during the transfer (in seconds)
 

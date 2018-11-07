@@ -16,25 +16,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `reward` The monetary reward for completing the mission
 
-  * `permitsawarded` The permits rewarded for completing the mission
-
-  * `commodityrewards` The commodity rewarded for completing the mission
-
-  * `materialsrewards` The materials rewarded for completing the mission
+  * `commodityrewards` The commodity rewards for completing the mission
 
   * `donation` The monetary donation when completing the mission
 
-  * `rewardPermit` The permit reward name (if applicable)
-
-  * `rewardCommodity` The commodity reward name (if applicable)
-
-  * `rewardCommodityAmount` The amount of the commodity reward (if applicable)
-
-  * `rewardMaterial` The material reward name (if applicable)
-
-  * `rewardMaterialAmount` The amount of the material reward (if applicable)
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI mission completed)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{INT:EDDI mission completed amount}` The amount of the commodity involved in the mission (if applicable)
@@ -45,9 +31,4 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{DEC:EDDI mission completed missionid}` The ID of the mission
   * `{TXT:EDDI mission completed name}` The name of the mission
   * `{DEC:EDDI mission completed reward}` The monetary reward for completing the mission
-  * `{TXT:EDDI mission completed rewardCommodity}` The commodity reward name (if applicable)
-  * `{INT:EDDI mission completed rewardCommodityAmount}` The amount of the commodity reward (if applicable)
-  * `{TXT:EDDI mission completed rewardMaterial}` The material reward name (if applicable)
-  * `{INT:EDDI mission completed rewardMaterialAmount}` The amount of the material reward (if applicable)
-  * `{TXT:EDDI mission completed rewardPermit}` The permit reward name (if applicable)
 

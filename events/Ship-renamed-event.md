@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `ident` The new ident of the ship
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI ship renamed)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI ship renamed ident}` The new ident of the ship

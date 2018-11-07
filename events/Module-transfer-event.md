@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `transfertime` The time until the module arrives (in seconds)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI module transfer)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI module transfer ship}` The ship you are in when you request the transfer

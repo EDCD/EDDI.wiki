@@ -24,21 +24,18 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `economy` The economy of the system to which the commander has jumped
 
-  * `economy2` The secondary economy of the system to which the commander has jumped, if any
-
   * `government` The government of the system to which the commander has jumped
 
   * `security` The security of the system to which the commander has jumped
 
   * `population` The population of the system to which the commander has jumped
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI jumped allegiance}` The allegiance of the system to which the commander has jumped
   * `{DEC:EDDI jumped distance}` The distance the commander has jumped, in light years
   * `{TXT:EDDI jumped economy}` The economy of the system to which the commander has jumped
-  * `{TXT:EDDI jumped economy2}` The secondary economy of the system to which the commander has jumped, if any
   * `{TXT:EDDI jumped faction}` The faction controlling the system to which the commander has jumped
   * `{TXT:EDDI jumped factionstate}` The state of the faction controlling the system to which the commander has jumped
   * `{DEC:EDDI jumped fuelremaining}` The amount of fuel remaining after this jump

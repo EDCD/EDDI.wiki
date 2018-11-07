@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `threat` The threat level of the signal source (0-4)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI entered signal source)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI entered signal source source}` The type of the signal source

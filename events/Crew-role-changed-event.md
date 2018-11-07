@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `role` The crew role you have been assigned (gunner, fighter, idle)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI crew role changed)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI crew role changed role}` The crew role you have been assigned (gunner, fighter, idle)

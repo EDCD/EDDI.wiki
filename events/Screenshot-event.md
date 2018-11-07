@@ -16,7 +16,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `latitude` The latitude where the screenshot was taken (if applicable)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI screenshot)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI screenshot body}` The name of the nearest body to where the screenshot was taken

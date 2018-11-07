@@ -1,4 +1,4 @@
-Triggered when you incur a fine.
+Triggered when your incur a fine.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `bounty` The number of credits issued as the fine
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI fine incurred)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI fine incurred crime}` The decription of the crime committed

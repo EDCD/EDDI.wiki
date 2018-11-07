@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `playercontrolled` True if the ship is controlled by the player
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI touchdown)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI touchdown latitude}` The latitude from where the ship has touched down

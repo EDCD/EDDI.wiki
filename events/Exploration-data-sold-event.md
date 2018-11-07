@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `bonus` The bonus for first discovereds
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI exploration data sold)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI exploration data sold bonus}` The bonus for first discovereds

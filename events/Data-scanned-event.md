@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `datalinktype` The type of Data Link scanned
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI data scanned)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI data scanned datalinktype}` The type of Data Link scanned

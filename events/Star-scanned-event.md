@@ -54,7 +54,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `estimatedhabzoneouter` The estimated outer radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI star scanned)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI star scanned absolutemagnitude}` The absolute (bolometric) magnitude of the star that has been scanned

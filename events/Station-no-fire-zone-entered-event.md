@@ -4,7 +4,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `weaponsdeployed` True if the ship's weapons are deployed when entering the zone
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI station no fire zone entered)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{BOOL:EDDI station no fire zone entered weaponsdeployed}` True if the ship's weapons are deployed when entering the zone

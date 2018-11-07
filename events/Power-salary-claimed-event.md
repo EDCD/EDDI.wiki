@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The salary claimed
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI power salary claimed)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{INT:EDDI power salary claimed amount}` The salary claimed

@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `power` The power of the commander being interdicted
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI ship interdiction)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{TXT:EDDI ship interdiction faction}` The faction of the commander being interdicted

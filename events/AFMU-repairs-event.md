@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `health` The health of the module (1.000000 = fully repaired)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI afmu repairs)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
   * `{DEC:EDDI afmu repairs health}` The health of the module (1.000000 = fully repaired)

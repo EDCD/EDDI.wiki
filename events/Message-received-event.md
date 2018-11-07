@@ -8,14 +8,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `source` The source of the transmission
 
-  * `channel` The channel in which the message came (e.g. direct, local, multicrew, wing, npc)
+  * `channel` The channel in which the message came (e.g. direct, local, wing, npc)
 
   * `message` The message
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI message received)). The event information can be accessed using the following VoiceAttack variables
+When using this event in VoiceAttack the information about this event is available as follows
 
 
-  * `{TXT:EDDI message received channel}` The channel in which the message came (e.g. direct, local, multicrew, wing, npc)
+  * `{TXT:EDDI message received channel}` The channel in which the message came (e.g. direct, local, wing, npc)
   * `{TXT:EDDI message received from}` The name of the source who sent the message
   * `{TXT:EDDI message received message}` The message
   * `{BOOL:EDDI message received player}` True if the sender is a player

@@ -21,26 +21,11 @@ Triggered when you are awarded a bounty.
 ## [Bounty incurred](Bounty-incurred-event)
 Triggered when you incur a bounty.
 
-## [Bounty paid](Bounty-paid-event)
-Triggered when you pay a bounty.
-
 ## [Bounty redeemed](Bounty-redeemed-event)
 Triggered when you redeem a bounty voucher.
 
-## [Cargo depot](Cargo-depot-event)
-Triggered when collecting or delivering cargo for a wing mission.
-
 ## [Cargo inventory](Cargo-inventory-event)
 Triggered when you obtain an inventory of your cargo.
-
-## [Cargo scoop](Cargo-scoop-event)
-Triggered when you deploy or retract your cargo scoop.
-
-## [Cargo updated](Cargo-updated-event)
-Triggered when the cargo inventory is updated.
-
-## [Cargo wingupdate](Cargo-wingupdate-event)
-Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
 ## [Cleared save](Cleared-save-event)
 Triggered when you clear your save.
@@ -153,9 +138,6 @@ Triggered when your ship requests docking at a station or outpost.
 ## [Docking timed out](Docking-timed-out-event)
 Triggered when your docking request times out.
 
-## [Empire promotion](Empire-promotion-event)
-Triggered when your rank increases with the Empire.
-
 ## [Engineer progressed](Engineer-progressed-event)
 Triggered when you reach a new rank with an engineer.
 
@@ -180,23 +162,17 @@ Triggered when you sell exploration data.
 ## [Exploration promotion](Exploration-promotion-event)
 Triggered when your exploration rank increases.
 
-## [Federation promotion](Federation-promotion-event)
-Triggered when your rank increases with the Federation.
-
 ## [Fighter docked](Fighter-docked-event)
 Triggered when you dock a fighter with your ship.
 
 ## [Fighter launched](Fighter-launched-event)
 Triggered when you launch a fighter from your ship.
 
-## [Fighter rebuilt](Fighter-rebuilt-event)
-Triggered when a ship's fighter is rebuilt in the hangar.
-
 ## [File Header](File-Header-event)
 Triggered when the file header is read.
 
 ## [Fine incurred](Fine-incurred-event)
-Triggered when you incur a fine.
+Triggered when your incur a fine.
 
 ## [Fine paid](Fine-paid-event)
 Triggered when you pay a fine.
@@ -210,9 +186,6 @@ Triggered when your FSD has engaged.
 ## [Galnet news published](Galnet-news-published-event)
 Triggered when news is published on Galnet.
 
-## [Glide](Glide-event)
-Triggered when your ship enters or exits glide.
-
 ## [Heat damage](Heat-damage-event)
 Triggered when your ship is taking damage from excessive heat.
 
@@ -221,12 +194,6 @@ Triggered when your ship's heat exceeds 100%.
 
 ## [Hull damaged](Hull-damaged-event)
 Triggered when your hull is damaged to a certain extent.
-
-## [Jet cone boost](Jet-cone-boost-event)
-Triggered when enough material has been collected from a solar jet cone (at a white dwarf or neutron star) for a jump boost.
-
-## [Jet cone damage](Jet-cone-damage-event)
-Triggered in normal space when passing through the jet cone from a white dwarf or neutron star causes damage to a ship module.
 
 ## [Jumped](Jumped-event)
 Triggered when you complete a jump to another system.
@@ -237,17 +204,8 @@ NO LONGER IN USE.
 ## [Killed](Killed-event)
 Triggered when you kill another player.
 
-## [Landing gear](Landing-gear-event)
-Triggered when you deploy or retract your landing gear.
-
 ## [Liftoff](Liftoff-event)
 Triggered when your ship lifts off from a planet's surface.
-
-## [Lights](Lights-event)
-Triggered when you activate or deactivate your lights.
-
-## [Limpet launched](Limpet-launched-event)
-Triggered launch a limpet from your ship.
 
 ## [Limpet purchased](Limpet-purchased-event)
 Triggered when you buy limpets from a station.
@@ -257,9 +215,6 @@ Triggered when you sell limpets to a station.
 
 ## [Location](Location-event)
 Triggered when the commander's location is reported, usually when they reload their game..
-
-## [Low fuel](Low-fuel-event)
-Triggered when your fuel level falls below 25%.
 
 ## [Market information updated](Market-information-updated-event)
 Triggered when market information for the currently docked station has been updated.
@@ -282,9 +237,6 @@ Triggered when you obtain an inventory of your current materials.
 ## [Material threshold](Material-threshold-event)
 Triggered when a material reaches a threshold.
 
-## [Material traded](Material-traded-event)
-Triggered when you trade materials at a materials trader.
-
 ## [Message received](Message-received-event)
 Triggered when you receive a message.
 
@@ -300,35 +252,17 @@ Triggered when you accept a mission.
 ## [Mission completed](Mission-completed-event)
 Triggered when you complete a mission.
 
-## [Mission expired](Mission-expired-event)
-Triggered when a mission has expired.
-
 ## [Mission failed](Mission-failed-event)
 Triggered when you fail a mission.
 
 ## [Mission redirected](Mission-redirected-event)
 Triggered when a mission is redirected.
 
-## [Mission warning](Mission-warning-event)
-Triggered when a mission is about to expire, based on a set threshold.
-
-## [Missions](Missions-event)
-Triggered at startup, with basic information of the Mission Log.
-
-## [Missions route](Missions-route-event)
-Triggered when a missions route has been generated or updated.
-
 ## [Modification applied](Modification-applied-event)
 Triggered when you apply a modification to a module.
 
 ## [Modification crafted](Modification-crafted-event)
 Triggered when you craft a modification to a module.
-
-## [Module arrived](Module-arrived-event)
-Triggered when your transferred module is arriving at its destination.
-
-## [Module info](Module-info-event)
-Triggered when a ModulesInfo.json file is generated/updated.
 
 ## [Module purchased](Module-purchased-event)
 Triggered when you purchase a module in outfitting.
@@ -339,8 +273,8 @@ Triggered when you fetch a previously stored module.
 ## [Module sold](Module-sold-event)
 Triggered when selling a module to outfitting.
 
-## [Module sold from storage](Module-sold-from-storage-event)
-Triggered when selling a module in storage.
+## [Module sold remote](Module-sold-remote-event)
+Triggered when selling a module in storage at another station.
 
 ## [Module stored](Module-stored-event)
 Triggered when you store a module.
@@ -360,9 +294,6 @@ Triggered when the game music 'mood' changes.
 ## [Nav beacon scan](Nav-beacon-scan-event)
 Triggered when you scan a nav beacon, before the scan data for all the bodies in the system is written into the journal.
 
-## [Near surface](Near-surface-event)
-Triggered when you enter or depart the gravity well around a surface.
-
 ## [NPC attack commenced](NPC-attack-commenced-event)
 Triggered when an attack on your ship by an NPC is detected.
 
@@ -371,9 +302,6 @@ Triggered when a cargo scan on your ship by an NPC is detected.
 
 ## [NPC interdiction commenced](NPC-interdiction-commenced-event)
 Triggered when an interdiction attempt on your ship by an NPC is detected.
-
-## [Passengers](Passengers-event)
-Triggered at startup, with basic information of the Passenger Manifest.
 
 ## [Power commodity delivered](Power-commodity-delivered-event)
 Triggered when a commander delivers a commodity to a power.
@@ -394,7 +322,7 @@ Triggered when you join a power.
 Triggered when you leave a power.
 
 ## [Power preparation vote cast](Power-preparation-vote-cast-event)
-Triggered when a commander votes for system preparation.
+Triggered when a commander votes for system perparation.
 
 ## [Power salary claimed](Power-salary-claimed-event)
 Triggered when a commander claims salary from a power.
@@ -423,14 +351,8 @@ Triggered when your ship's shields go offline.
 ## [Shields up](Shields-up-event)
 Triggered when your ship's shields come online.
 
-## [Ship arrived](Ship-arrived-event)
-Triggered when you complete a ship transfer.
-
 ## [Ship delivered](Ship-delivered-event)
 Triggered when your newly-purchased ship is delivered to you.
-
-## [Ship fsd](Ship-fsd-event)
-Triggered when there is a change to the status of your ship's fsd.
 
 ## [Ship interdicted](Ship-interdicted-event)
 Triggered when your ship is interdicted by another ship.
@@ -474,29 +396,14 @@ Triggered when you sell a ship to raise funds on the rebuy screen.
 ## [Ship swapped](Ship-swapped-event)
 Triggered when you swap a ship.
 
-## [Ship targeted](Ship-targeted-event)
-Triggered when the player selects a target.
-
 ## [Ship transfer initiated](Ship-transfer-initiated-event)
 Triggered when you initiate a ship transfer.
-
-## [Shutdown](Shutdown-event)
-Triggered on a clean shutdown of the game.
-
-## [Silent running](Silent-running-event)
-Triggered when you activate or deactivate silent running.
 
 ## [SRV docked](SRV-docked-event)
 Triggered when you dock an SRV with your ship.
 
 ## [SRV launched](SRV-launched-event)
 Triggered when you launch an SRV from your ship.
-
-## [SRV turret](SRV-turret-event)
-Triggered when you deploy or retract your SRV's turret.
-
-## [SRV turret deployable](SRV-turret-deployable-event)
-Triggered when your SRV enters or leaves the restriction zone around a ship..
 
 ## [Star scanned](Star-scanned-event)
 Triggered when you complete a scan of a stellar body.
@@ -507,9 +414,6 @@ Triggered when your ship enters a station's no fire zone.
 ## [Station no fire zone exited](Station-no-fire-zone-exited-event)
 Triggered when your ship exits a station's no fire zone.
 
-## [Status](Status-event)
-Triggered when your real-time status is updated.
-
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.
 
@@ -518,9 +422,6 @@ Triggered when there is a change in the controlling faction of a watched system.
 
 ## [System state changed](System-state-changed-event)
 Triggered when there is a change in the state of a watched system.
-
-## [Technology broker](Technology-broker-event)
-Triggered when using the Technology Broker to unlock new purchasable technology.
 
 ## [Touchdown](Touchdown-event)
 Triggered when your ship touches down on a planet's surface.
@@ -534,18 +435,6 @@ Triggered when your trade rank increases.
 ## [Trade voucher redeemed](Trade-voucher-redeemed-event)
 Triggered when you redeem a trade voucher.
 
-## [Under attack](Under-attack-event)
-Triggered when under fire (same time as the Under Attack voice message).
-
 ## [Undocked](Undocked-event)
 Triggered when your ship undocks from a station or outpost.
-
-## [Unhandled event](Unhandled-event-event)
-Triggered when EDDI encounters an event that we don't otherwise handle.
-
-## [VA initialized](VA-initialized-event)
-Triggered when the VoiceAttack plugin is first initialized.
-
-## [Vehicle destroyed](Vehicle-destroyed-event)
-Triggered when your vehicle (fighter or SRV) is destroyed.
 
