@@ -4,11 +4,16 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `station` The station at which the commander has been granted docking
 
-  * `landingpad` The landing apd at which the commander has been granted docking
+  * `stationtype` The localized model / type of the station at which the commander has been granted docking
 
-When using this event in VoiceAttack the information about this event is available as follows
+  * `stationDefinition` The model / type of the station at which the commander has been granted docking (this is an object)
+
+  * `landingpad` The landing pad at which the commander has been granted docking
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI docking granted)). The event information can be accessed using the following VoiceAttack variables
 
 
-  * `{INT:EDDI docking granted landingpad}` The landing apd at which the commander has been granted docking
+  * `{INT:EDDI docking granted landingpad}` The landing pad at which the commander has been granted docking
   * `{TXT:EDDI docking granted station}` The station at which the commander has been granted docking
+  * `{TXT:EDDI docking granted stationtype}` The localized model / type of the station at which the commander has been granted docking
 

@@ -6,9 +6,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `price` The price paid per limpet
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI limpet purchased)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI limpet purchased amount}` The amount of limpets purchased
-  * `{DEC:EDDI limpet purchased price}` The price paid per limpet
+  * `{INT:EDDI limpet purchased price}` The price paid per limpet
 

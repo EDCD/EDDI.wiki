@@ -1,0 +1,11 @@
+Triggered when you deploy or retract your landing gear.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+
+  * `deployed` A boolean value. True if your landing gear is deployed.
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI landing gear)). The event information can be accessed using the following VoiceAttack variables
+
+
+  * `{BOOL:EDDI landing gear deployed}` A boolean value. True if your landing gear is deployed.
+

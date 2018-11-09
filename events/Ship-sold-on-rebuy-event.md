@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `system` The system where the ship was sold
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship sold on rebuy)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI ship sold on rebuy price}` The price for which the ship was sold

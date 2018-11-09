@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `materials` Types and amounts of materials used in the synthesis
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI synthesised)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI synthesised synthesis}` The thing that has been synthesised

@@ -4,14 +4,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `power` The name of the power for which the commander is delivering the commodity
 
-  * `commodity` The commodity the commander is delivering
+  * `commodity` The name of the commodity the commander is delivering
 
   * `amount` The amount of the commodity the commander is delivering
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power commodity delivered)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI power commodity delivered amount}` The amount of the commodity the commander is delivering
-  * `{TXT:EDDI power commodity delivered commodity}` The commodity the commander is delivering
+  * `{TXT:EDDI power commodity delivered commodity}` The name of the commodity the commander is delivering
   * `{TXT:EDDI power commodity delivered power}` The name of the power for which the commander is delivering the commodity
 

@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commodities` The commodities and quantities used in the crafting (CommodityAmount object)
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI modification crafted)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI modification crafted blueprint}` The blueprint being crafted

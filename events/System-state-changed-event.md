@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `newstate` The new state of the system
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI system state changed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI system state changed match}` The name of the pattern that this event matched

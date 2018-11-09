@@ -10,10 +10,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `total` The new fuel level (only available if the source is Scoop)
 
-When using this event in VoiceAttack the information about this event is available as follows
+  * `full` Whether this is a full refuel
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ship refuelled)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI ship refuelled amount}` The amount of fuel obtained
+  * `{BOOL:EDDI ship refuelled full}` Whether this is a full refuel
   * `{DEC:EDDI ship refuelled price}` The price of refuelling (only available if the source is Market)
   * `{TXT:EDDI ship refuelled source}` The source of the fuel (Market or Scoop)
   * `{DEC:EDDI ship refuelled total}` The new fuel level (only available if the source is Scoop)

@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the mission
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI mission failed)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI mission failed missionid}` The ID of the mission

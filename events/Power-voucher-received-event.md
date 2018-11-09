@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `systems` The systems for which the commander is turning in the vouchers
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power voucher received)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{TXT:EDDI power voucher received power}` The name of the power against which this commander is turning in the vouchers

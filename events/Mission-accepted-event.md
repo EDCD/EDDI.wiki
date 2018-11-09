@@ -6,6 +6,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the mission
 
+  * `localisedname` The localised name of the mission
+
   * `faction` The faction issuing the mission
 
   * `destinationsystem` The destination system for the mission (if applicable)
@@ -16,9 +18,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `amount` The amount of the commodity,  passengers or targets involved in the mission (if applicable)
 
+  * `wing` True if the mission allows wing-mates
+
+  * `passengercount` The number of passengers (if applicable)
+
+  * `passengerwanted` True if the passengers are wanted (if applicable)
+
   * `passengertype` The type of passengers in the mission (if applicable)
 
-  * `passengerswanted` True if the passengers are wanted (if applicable)
+  * `passengervips` True if the passenger is a VIP (if applicable)
 
   * `target` Name of the target of the mission (if applicable)
 
@@ -26,15 +34,19 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `targetfaction` Faction of the target of the mission (if applicable)
 
+  * `killcount` The number of targets (if applicable)
+
   * `communal` True if the mission is a community goal
 
   * `expiry` The expiry date of the mission
+
+  * `reward` The expected cash reward from the mission
 
   * `influence` The increase in the faction's influence in the system gained when completing this mission (None/Low/Med/High)
 
   * `reputation` The increase in the commander's reputation with the faction gained when completing this mission (None/Low/Med/High)
 
-When using this event in VoiceAttack the information about this event is available as follows
+To respond to this event in VoiceAttack, create a command entitled ((EDDI mission accepted)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{INT:EDDI mission accepted amount}` The amount of the commodity,  passengers or targets involved in the mission (if applicable)
@@ -44,12 +56,16 @@ When using this event in VoiceAttack the information about this event is availab
   * `{TXT:EDDI mission accepted destinationsystem}` The destination system for the mission (if applicable)
   * `{TXT:EDDI mission accepted faction}` The faction issuing the mission
   * `{TXT:EDDI mission accepted influence}` The increase in the faction's influence in the system gained when completing this mission (None/Low/Med/High)
+  * `{TXT:EDDI mission accepted localisedname}` The localised name of the mission
   * `{DEC:EDDI mission accepted missionid}` The ID of the mission
   * `{TXT:EDDI mission accepted name}` The name of the mission
-  * `{BOOL:EDDI mission accepted passengerswanted}` True if the passengers are wanted (if applicable)
   * `{TXT:EDDI mission accepted passengertype}` The type of passengers in the mission (if applicable)
+  * `{BOOL:EDDI mission accepted passengervips}` True if the passenger is a VIP (if applicable)
+  * `{BOOL:EDDI mission accepted passengerwanted}` True if the passengers are wanted (if applicable)
   * `{TXT:EDDI mission accepted reputation}` The increase in the commander's reputation with the faction gained when completing this mission (None/Low/Med/High)
+  * `{INT:EDDI mission accepted reward}` The expected cash reward from the mission
   * `{TXT:EDDI mission accepted target}` Name of the target of the mission (if applicable)
   * `{TXT:EDDI mission accepted targetfaction}` Faction of the target of the mission (if applicable)
   * `{TXT:EDDI mission accepted targettype}` Type of the target of the mission (if applicable)
+  * `{BOOL:EDDI mission accepted wing}` True if the mission allows wing-mates
 
