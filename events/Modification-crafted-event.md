@@ -6,7 +6,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `blueprint` The blueprint being crafted
 
+  * `module` The module being crafted
+
   * `level` The level of the blueprint being crafted
+
+  * `quality` The progression of the blueprint at the current level, expressed as a percentage
+
+  * `experimentaleffect` The experimental effect being crafted, if applicable
 
   * `materials` The materials and quantities used in the crafting (MaterialAmount object)
 
@@ -17,5 +23,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI modifi
 
   * `{TXT:EDDI modification crafted blueprint}` The blueprint being crafted
   * `{TXT:EDDI modification crafted engineer}` The name of the engineer crafting the modification
+  * `{TXT:EDDI modification crafted experimentaleffect}` The experimental effect being crafted, if applicable
   * `{INT:EDDI modification crafted level}` The level of the blueprint being crafted
+  * `{TXT:EDDI modification crafted module}` The module being crafted
+  * `{DEC:EDDI modification crafted quality}` The progression of the blueprint at the current level, expressed as a percentage
 

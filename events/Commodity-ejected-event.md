@@ -8,10 +8,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `abandoned` If the cargo has been abandoned
 
+  * `missionid` ID of the mission-related commodity, if applicable
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI commodity ejected)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{BOOL:EDDI commodity ejected abandoned}` If the cargo has been abandoned
   * `{INT:EDDI commodity ejected amount}` The amount of cargo ejected
   * `{TXT:EDDI commodity ejected commodity}` The name of the commodity ejected
+  * `{DEC:EDDI commodity ejected missionid}` ID of the mission-related commodity, if applicable
 

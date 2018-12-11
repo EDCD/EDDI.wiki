@@ -27,17 +27,14 @@ Triggered when you pay a bounty.
 ## [Bounty redeemed](Bounty-redeemed-event)
 Triggered when you redeem a bounty voucher.
 
+## [Cargo](Cargo-event)
+Triggered when a vehicle cargo inventory is updated.
+
 ## [Cargo depot](Cargo-depot-event)
 Triggered when collecting or delivering cargo for a wing mission.
 
-## [Cargo inventory](Cargo-inventory-event)
-Triggered when you obtain an inventory of your cargo.
-
 ## [Cargo scoop](Cargo-scoop-event)
 Triggered when you deploy or retract your cargo scoop.
-
-## [Cargo updated](Cargo-updated-event)
-Triggered when the cargo inventory is updated.
 
 ## [Cargo wingupdate](Cargo-wingupdate-event)
 Triggered when a wing-mate collects or delivers cargo for a wing mission.
@@ -155,6 +152,9 @@ Triggered when your docking request times out.
 
 ## [Empire promotion](Empire-promotion-event)
 Triggered when your rank increases with the Empire.
+
+## [Engineer contributed](Engineer-contributed-event)
+Triggered when contributing resources to an engineer in exchange for access.
 
 ## [Engineer progressed](Engineer-progressed-event)
 Triggered when you reach a new rank with an engineer.
@@ -317,9 +317,6 @@ Triggered at startup, with basic information of the Mission Log.
 
 ## [Missions route](Missions-route-event)
 Triggered when a missions route has been generated or updated.
-
-## [Modification applied](Modification-applied-event)
-Triggered when you apply a modification to a module.
 
 ## [Modification crafted](Modification-crafted-event)
 Triggered when you craft a modification to a module.
