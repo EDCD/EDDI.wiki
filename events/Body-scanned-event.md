@@ -4,6 +4,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the body that has been scanned
 
+  * `systemname` The name of the system containing the scanned body
+
+  * `shortname` The short name of the body, less the system name
+
   * `bodyclass` The class of the body that has been scanned (High metal content body etc)
 
   * `gravity` The surface gravity of the body that has been scanned, relative to Earth's gravity
@@ -75,6 +79,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI body s
   * `{TXT:EDDI body scanned reserves}` The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
   * `{DEC:EDDI body scanned rotationperiod}` The number of days taken for a full rotation
   * `{DEC:EDDI body scanned semimajoraxis}` The semi major axis of the body's orbit, in light seconds
+  * `{TXT:EDDI body scanned shortname}` The short name of the body, less the system name
+  * `{TXT:EDDI body scanned systemname}` The name of the system containing the scanned body
   * `{DEC:EDDI body scanned temperature}` The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
   * `{TXT:EDDI body scanned terraformstate}` Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
   * `{BOOL:EDDI body scanned tidallylocked}` True if the body is tidally locked (only available if DSS equipped)

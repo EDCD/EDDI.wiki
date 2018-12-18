@@ -54,6 +54,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `estimatedhabzoneouter` The estimated outer radius of the habitable zone of the scanned star, in light seconds, not considering other stars in the system
 
+  * `mainstar` True if the star is the main / primary star in the star system
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI star scanned)). The event information can be accessed using the following VoiceAttack variables
 
 
@@ -68,6 +70,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI star s
   * `{DEC:EDDI star scanned estimatedvalue}` The estimated value of the current scan
   * `{DEC:EDDI star scanned luminosity}` The luminosity of the star that has been scanned
   * `{TXT:EDDI star scanned luminosityclass}` The luminosity class of the star that has been scanned
+  * `{BOOL:EDDI star scanned mainstar}` True if the star is the main / primary star in the star system
   * `{DEC:EDDI star scanned massprobability}` The probablility of finding a star of this class with this mass
   * `{TXT:EDDI star scanned name}` The name of the star that has been scanned
   * `{DEC:EDDI star scanned orbitalinclination}` 

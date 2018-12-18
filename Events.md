@@ -6,6 +6,9 @@ Triggered when repairing modules using the Auto Field Maintenance Unit (AFMU).
 ## [Belt scanned](Belt-scanned-event)
 Triggered when you complete a scan of a belt.
 
+## [Body mapped](Body-mapped-event)
+Triggered after mapping a body with the Surface Area Analysis scanner.
+
 ## [Body scanned](Body-scanned-event)
 Triggered when you complete a scan of a planetary body.
 
@@ -131,6 +134,9 @@ Triggered upon completion of Datalink scan.
 
 ## [Died](Died-event)
 Triggered when you have died.
+
+## [Discovery scan](Discovery-scan-event)
+Triggered when performing a full system scan (honk).
 
 ## [Docked](Docked-event)
 Triggered when your ship docks at a station or outpost.
@@ -480,8 +486,17 @@ Triggered when you initiate a ship transfer.
 ## [Shutdown](Shutdown-event)
 Triggered on a clean shutdown of the game.
 
+## [Signal detected](Signal-detected-event)
+Triggered when a signal source is detected.
+
 ## [Silent running](Silent-running-event)
 Triggered when you activate or deactivate silent running.
+
+## [Squadron rank](Squadron-rank-event)
+Triggered when your rank with a squadron has changed.
+
+## [Squadron status](Squadron-status-event)
+Triggered when your status with a squadron has changed.
 
 ## [SRV docked](SRV-docked-event)
 Triggered when you dock an SRV with your ship.
