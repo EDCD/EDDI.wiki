@@ -68,15 +68,21 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {BOOL:Status landing gear down} a boolean value indicating whether the ship's landing gears have been deployed
   * {BOOL:Status landed} a boolean value indicating whether the ship is currently landed (on a surface)
   * {BOOL:Status docked} a boolean value indicating whether the ship is currently docked (at a station)
+  * {BOOL:Status analysis mode} a boolean value indicating whether the ship is currently in analysis mode
+  * {BOOL:Status night vision} a boolean value indicating whether the ship's night vision is currently active
   * {DEC:Status system pips} a decimal value indicating the power distributor allocation to systems
   * {DEC:Status engine pips} a decimal value indicating the power distributor allocation to engines
   * {DEC:Status weapon pips} a decimal value indicating the power distributor allocation to weapons
   * {INT:Status firegroup} an integer value indicating the ship's currently selected firegroup (this is a zero based count, so your first firegroup will be '0')
-  * {TXT:Status gui focus} the commander's current focus. Can be one of "none", "internal panel" (right panel), "external panel" (left panel), "communications panel" (top panel), "role panel" (bottom panel), "station services", "galaxy map", or "system map"
+  * {TXT:Status gui focus} the commander's current focus. Can be one of "none", "internal panel" (right panel), "external panel" (left panel), "communications panel" (top panel), "role panel" (bottom panel), "station services", "galaxy map", "system map", "orrery", "fss mode", "saa mode", or "codex"
   * {DEC:Status latitude} a decimal value indicating the ship's current latitude (if near a surface)
   * {DEC:Status longitude} a decimal value indicating the ship's current longitude (if near a surface)
   * {DEC:Status altitude} a decimal value indicating the ship's current altitude (if in flight near a surface)
   * {DEC:Status heading} a decimal value indicating the ship's current heading (if near a surface)
+  * {DEC:Status fuel} a decimal value indicating the tons of fuel currently carried by your ship, if known
+  * {DEC:Status fuel percent} a decimal value indicating the current percentage of your total fuel capacity remaining, if known
+  * {INT:Status fuel rate} an integer value indicating the projected number of seconds of fuel remaining, if known
+  * {INT:Status cargo carried} an integer value indicating the number of tons of cargo currently carried, if known
 
 ## Ship Variables
 
@@ -288,6 +294,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
   * {TXT:Environment}: the environment the ship is in ("Normal space", "Supercruise" or "Witch space")
   * {TXT:Vehicle}: the vehicle the commander is currently controlling ("Ship", "SRV" or "Fighter")
   * {TXT:EDDI uri}: uri's for EDDB, EDShipyard, and EDSM are written here when the appropriate plugin command is invoked.
+  * {BOOL:EDDI speaking}: true if EDDI is currently speaking
 
 # Running Commands on EDDI Events
 
@@ -297,7 +304,7 @@ Whenever EDDI sees a particular event occur it will attempt to run a script.  Th
 
 with the <event> being in lower-case.  For example, if you wanted VoiceAttack to run a script every time you docked you would create a script called `((EDDI docked))` (note the lower-case d at the beginning of docked).
 
-There are a large number of events available.  Full details of the variables available for each event are available in the individual [event pages](Events).  Note that event variables are only valid when the event occurs, and cannot be relied upon to be present or a specific value at any other time.  If you want to use information in an event after the event itself then you should copy the value to another variable.
+There are a large number of events available.  Full details of the variables available for each event are available in the individual [event pages](https://github.com/EDCD/EDDI/wiki/Events).  Note that event variables are only valid when the event occurs, and cannot be relied upon to be present or a specific value at any other time.  If you want to use information in an event after the event itself then you should copy the value to another variable.
 
 # EDDI Plugin Functions
 
