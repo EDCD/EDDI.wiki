@@ -72,6 +72,7 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
 `event.channel` describes _the communication channel used for the transmission_ and is one of:
 
 * wing
+* squadron
 * local
 * voicechat
 * friend
@@ -107,5 +108,6 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
 * Search and rescue
 * Starship One
 * Station
+* Squadron mate
 * Wedding convoy
 * Wing mate
