@@ -267,6 +267,9 @@ Triggered when the commander's location is reported, usually when they reload th
 ## [Low fuel](Low-fuel-event)
 Triggered when your fuel level falls below 25%.
 
+## [Market](Market-event)
+Triggered when the Market.json file has been updated.
+
 ## [Market information updated](Market-information-updated-event)
 Triggered when market information for the currently docked station has been updated.
 
@@ -374,6 +377,9 @@ Triggered when a cargo scan on your ship by an NPC is detected.
 
 ## [NPC interdiction commenced](NPC-interdiction-commenced-event)
 Triggered when an interdiction attempt on your ship by an NPC is detected.
+
+## [Outfitting](Outfitting-event)
+Triggered when the Outfitting.json file has been updated.
 
 ## [Passengers](Passengers-event)
 Triggered at startup, with basic information of the Passenger Manifest.
@@ -483,6 +489,9 @@ Triggered when the player selects a target.
 ## [Ship transfer initiated](Ship-transfer-initiated-event)
 Triggered when you initiate a ship transfer.
 
+## [Shipyard](Shipyard-event)
+Triggered when the Shipyard.json file has been updated.
+
 ## [Shutdown](Shutdown-event)
 Triggered on a clean shutdown of the game.
 
@@ -521,6 +530,12 @@ Triggered when your ship exits a station's no fire zone.
 
 ## [Status](Status-event)
 Triggered when your real-time status is updated.
+
+## [Stored modules](Stored-modules-event)
+Triggered when the `Outfitting` screen is opened, providing a list of all stored modules.
+
+## [Stored ships](Stored-ships-event)
+Triggered when the `Shipyard` screen is opened, providing a list of all stored ships.
 
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.

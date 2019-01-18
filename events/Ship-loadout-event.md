@@ -16,7 +16,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `value` The total value of the ship (hull + modules)
 
+  * `hullhealth` The health of the ship's hull
+
   * `rebuy` The rebuy value of the ship
+
+  * `hot` True if the ship is `hot`
 
   * `paintjob` The paintjob of the ship
 
@@ -27,6 +31,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI ship loadout)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{BOOL:EDDI ship loadout hot}` True if the ship is `hot`
+  * `{DEC:EDDI ship loadout hullhealth}` The health of the ship's hull
   * `{DEC:EDDI ship loadout hullvalue}` The value of the ship's hull (less modules)
   * `{DEC:EDDI ship loadout modulesvalue}` The value of the ship's modules (less hull)
   * `{TXT:EDDI ship loadout paintjob}` The paintjob of the ship

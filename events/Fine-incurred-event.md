@@ -10,7 +10,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `faction` The name of the faction issuing the fine
 
-  * `bounty` The number of credits issued as the fine
+  * `fine` The number of credits issued as the fine
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI fine incurred)). The event information can be accessed using the following VoiceAttack variables
 
@@ -18,5 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fine i
   * `{TXT:EDDI fine incurred crime}` The decription of the crime committed
   * `{TXT:EDDI fine incurred crimetype}` The type of crime committed
   * `{TXT:EDDI fine incurred faction}` The name of the faction issuing the fine
+  * `{DEC:EDDI fine incurred fine}` The number of credits issued as the fine
   * `{TXT:EDDI fine incurred victim}` The name of the victim of the crime
 
