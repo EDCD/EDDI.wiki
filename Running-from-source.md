@@ -10,6 +10,6 @@ Please carefully read the Terms & Conditions because **you are entering into a b
 
 Now that you have your client ID and secret, you will need to record them under strong encryption. I use [1Password](https://1password.com/) but many other options are available. Only the client ID is needed for the PKCE authentication protocol.
 
-From the top level, do `git update-index --skip-worktree CompanionAppService/ClientId.cs` to ensure that you don't accidentally commit it. Now replace the null in that file with the client ID you were given as a string literal.
+From the top level, do `git update-index --skip-worktree CompanionAppService/ClientId.cs` to ensure that you don't accidentally commit future changes. Now replace the null in that file with the client ID you were given as a string literal.
 
 You should now be all set.
