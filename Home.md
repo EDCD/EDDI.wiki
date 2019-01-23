@@ -21,3 +21,4 @@ Pages for developers:
 
   * [Debug with VoiceAttack running](Debug-with-VoiceAttack-running) - how to run EDDI in debug mode with VoiceAttack.
   * [Editing the personality JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
+  * [[Running from source|Running-from-source]] - instructions for building from source and additional steps you will need to use Frontier's cAPI in such builds.
