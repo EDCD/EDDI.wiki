@@ -78,6 +78,7 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
 * friend
 * player
 * npc
+* starsystem
 
 `event.source` describes _the sender_ and at the time of writing is one of:
 
