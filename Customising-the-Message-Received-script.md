@@ -87,7 +87,6 @@ You may wish to keep only certain classes of NPC speech. Suppose it is "Cargo hu
 * Capital ship
 * Cargo hunter
 * Civilian pilot
-* Civilian pilot
 * Commander
 * Cruise liner
 * Escort
