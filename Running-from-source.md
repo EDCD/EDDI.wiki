@@ -4,7 +4,7 @@ Download and extract the [latest source code](https://github.com/EDCD/EDDI/relea
 
 It is perfectly fine to omit the following steps and do without the cAPI.
 
-To use the cAPI you will need to visit the [Frontier authentication website](https://auth.frontierstore.net/), login with your Frontier credentials and register a "Developer App". It is important that you provide a unique app name (so not "EDDI") and homepage (so not "https://github.com/EDCD/EDDI/").
+To use the cAPI you will need to visit the [Frontier authentication website](https://auth.frontierstore.net/), login with your Frontier credentials and register a "Developer App". It is important that you provide a unique app name (so not "EDDI") and homepage (so not "https://github.com/EDCD/EDDI/"). The scope you want is "auth capi".
 
 Please carefully read the Terms & Conditions because **you are entering into a binding legal agreement that includes strict restrictions about disclosure of your API Credentials**. This is why we cannot publish the API Credentials that we were given for the main release of EDDI.
 
