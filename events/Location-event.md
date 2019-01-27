@@ -54,6 +54,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
   * `{TXT:EDDI location economy}` The economy of the system in which the commander resides
   * `{TXT:EDDI location economy2}` The secondary economy of the system in which the commander resides, if any
   * `{TXT:EDDI location faction}` The faction controlling the system in which the commander resides
+  * `{TXT:EDDI location factionstate}` The state of the faction controlling the system in which the commander resides
   * `{TXT:EDDI location government}` The government of the system in which the commander resides
   * `{DEC:EDDI location latitude}` The latitude of the commander (if on the ground)
   * `{DEC:EDDI location longitude}` The longitude of the commander (if on the ground)

@@ -12,7 +12,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `cost` The cost of storage (if any)
 
-  * `engineermodificaiotns` The name of the modification blueprint
+  * `engineermodifications` The name of the modification blueprint
 
   * `replacementmodule` The module (object) replacement (if a core module)
 
@@ -20,6 +20,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 
 
   * `{DEC:EDDI module stored cost}` The cost of storage (if any)
+  * `{TXT:EDDI module stored engineermodifications}` The name of the modification blueprint
   * `{TXT:EDDI module stored ship}` The ship from which the module was stored
   * `{INT:EDDI module stored shipid}` The ID of the ship from which the module was stored
   * `{TXT:EDDI module stored slot}` The outfitting slot
