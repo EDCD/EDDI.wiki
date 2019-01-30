@@ -504,6 +504,9 @@ Triggered when you activate or deactivate silent running.
 ## [Squadron rank](Squadron-rank-event)
 Triggered when your rank with a squadron has changed.
 
+## [Squadron startup](Squadron-startup-event)
+Triggered at startup to provide basic squadron information.
+
 ## [Squadron status](Squadron-status-event)
 Triggered when your status with a squadron has changed.
 

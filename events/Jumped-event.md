@@ -34,7 +34,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `population` The population of the system to which the commander has jumped
 
-  * `factions` The factions in the system (this is a list of faction objects)
+  * `destination` The route destination system, if any
+
+  * `destdistance` The distance to the destination system)
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped)). The event information can be accessed using the following VoiceAttack variables
 

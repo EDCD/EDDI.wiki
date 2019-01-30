@@ -22,17 +22,29 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `stationtype` The type of the station at which the commander is docked
 
-  * `allegiance` The allegiance of the system in which the commander resides
-
   * `faction` The faction controlling the system in which the commander resides
 
   * `factionstate` The state of the faction controlling the system in which the commander resides
 
+  * `government` The government of the system in which the commander resides
+
+  * `allegiance` The allegiance of the system in which the commander resides
+
+  * `systemfaction` The faction controlling the system in which the commander resides
+
+  * `systemstate` The state of the faction controlling the system in which the commander resides
+
+  * `systemgovernment` The government of the system in which the commander resides
+
+  * `stationfaction` The faction controlling the station, if the commander is docked
+
+  * `stationstate` The state of the faction controlling the station, if the commander is docked
+
+  * `stationgovernment` The government of the station, if the commander is docked
+
   * `economy` The economy of the system in which the commander resides
 
   * `economy2` The secondary economy of the system in which the commander resides, if any
-
-  * `government` The government of the system in which the commander resides
 
   * `security` The security of the system in which the commander resides
 
@@ -41,8 +53,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   * `latitude` The latitude of the commander (if on the ground)
 
   * `population` The population of the system to which the commander has jumped
-
-  * `factions` The factions in the system (this is a list of faction objects)
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI location)). The event information can be accessed using the following VoiceAttack variables
 
@@ -62,8 +72,14 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
   * `{DEC:EDDI location population}` The population of the system to which the commander has jumped
   * `{TXT:EDDI location security}` The security of the system in which the commander resides
   * `{TXT:EDDI location station}` The name of the station at which the commander is docked
+  * `{TXT:EDDI location stationfaction}` The faction controlling the station, if the commander is docked
+  * `{TXT:EDDI location stationgovernment}` The government of the station, if the commander is docked
+  * `{TXT:EDDI location stationstate}` The state of the faction controlling the station, if the commander is docked
   * `{TXT:EDDI location stationtype}` The type of the station at which the commander is docked
   * `{TXT:EDDI location system}` The name of the system in which the commander resides
+  * `{TXT:EDDI location systemfaction}` The faction controlling the system in which the commander resides
+  * `{TXT:EDDI location systemgovernment}` The government of the system in which the commander resides
+  * `{TXT:EDDI location systemstate}` The state of the faction controlling the system in which the commander resides
   * `{DEC:EDDI location x}` The X co-ordinate of the system in which the commander resides
   * `{DEC:EDDI location y}` The Y co-ordinate of the system in which the commander resides
   * `{DEC:EDDI location z}` The Z co-ordinate of the system in which the commander resides
