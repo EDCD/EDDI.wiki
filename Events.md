@@ -369,6 +369,9 @@ Triggered when you scan a nav beacon, before the scan data for all the bodies in
 ## [Near surface](Near-surface-event)
 Triggered when you enter or depart the gravity well around a surface.
 
+## [Next jump](Next-jump-event)
+Triggered when selecting a star system to jump to.
+
 ## [NPC attack commenced](NPC-attack-commenced-event)
 Triggered when an attack on your ship by an NPC is detected.
 

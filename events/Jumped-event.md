@@ -10,8 +10,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `z` The Z co-ordinate of the system to which the commander has jumped
 
-  * `star` The name of the star at which you've arrived
-
   * `distance` The distance the commander has jumped, in light years
 
   * `fuelused` The amount of fuel used in this jump
@@ -42,6 +40,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped
 
 
   * `{TXT:EDDI jumped allegiance}` The allegiance of the system to which the commander has jumped
+  * `{DEC:EDDI jumped destdistance}` The distance to the destination system)
+  * `{TXT:EDDI jumped destination}` The route destination system, if any
   * `{DEC:EDDI jumped distance}` The distance the commander has jumped, in light years
   * `{TXT:EDDI jumped economy}` The economy of the system to which the commander has jumped
   * `{TXT:EDDI jumped economy2}` The secondary economy of the system to which the commander has jumped, if any
@@ -52,7 +52,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped
   * `{TXT:EDDI jumped government}` The government of the system to which the commander has jumped
   * `{DEC:EDDI jumped population}` The population of the system to which the commander has jumped
   * `{TXT:EDDI jumped security}` The security of the system to which the commander has jumped
-  * `{TXT:EDDI jumped star}` The name of the star at which you've arrived
   * `{TXT:EDDI jumped system}` The name of the system to which the commander has jumped
   * `{DEC:EDDI jumped x}` The X co-ordinate of the system to which the commander has jumped
   * `{DEC:EDDI jumped y}` The Y co-ordinate of the system to which the commander has jumped
