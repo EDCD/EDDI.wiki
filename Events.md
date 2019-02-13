@@ -534,9 +534,6 @@ Triggered when your ship enters a station's no fire zone.
 ## [Station no fire zone exited](Station-no-fire-zone-exited-event)
 Triggered when your ship exits a station's no fire zone.
 
-## [Status](Status-event)
-Triggered when your real-time status is updated.
-
 ## [Stored modules](Stored-modules-event)
 Triggered when the `Outfitting` screen is opened, providing a list of all stored modules.
 
