@@ -19,6 +19,7 @@ If something is not working right:
 
 Pages for developers:
 
+  * [Contributing](https://github.com/EDCD/EDDI/blob/master/docs/Contributing.md) - guidelines for contributions.
   * [Debug with VoiceAttack running](Debug-with-VoiceAttack-running) - how to run EDDI in debug mode with VoiceAttack.
   * [Editing the personality JSON](Editing-the-personality-JSON)- a less painful way to edit the personality JSON.
   * [[Running from source|Running-from-source]] - instructions for building from source and additional steps you will need to use Frontier's cAPI in such builds.
