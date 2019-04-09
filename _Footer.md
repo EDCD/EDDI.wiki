@@ -1,0 +1,1 @@
+Triggered in response to thargoid shutdown of your ship's systems. Confirmed by Malic_VR on Twitch Stream on 2019/apr/09 at 2:32pm UTC
