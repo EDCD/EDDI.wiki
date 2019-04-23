@@ -546,6 +546,9 @@ Triggered when you synthesise something from materials.
 ## [System faction changed](System-faction-changed-event)
 Triggered when there is a change in the controlling faction of a watched system.
 
+## [System scan complete](System-scan-complete-event)
+Triggered after having identified all bodies in the system.
+
 ## [System state changed](System-state-changed-event)
 Triggered when there is a change in the state of a watched system.
 

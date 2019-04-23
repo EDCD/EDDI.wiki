@@ -1,0 +1,14 @@
+Triggered after having identified all bodies in the system.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+
+  * `systemname` The name of the scanned system
+
+  * `count` The count of bodies from the scanned system
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI system scan complete)). The event information can be accessed using the following VoiceAttack variables
+
+
+  * `{INT:EDDI system scan complete count}` The count of bodies from the scanned system
+  * `{TXT:EDDI system scan complete systemname}` The name of the scanned system
+
