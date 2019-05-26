@@ -2,7 +2,7 @@ Triggered when the commander's location is reported, usually when they reload th
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
-  * `system` The name of the system in which the commander resides
+  * `systemname` The name of the system in which the commander resides
 
   * `x` The X co-ordinate of the system in which the commander resides
 
@@ -10,7 +10,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `z` The Z co-ordinate of the system in which the commander resides
 
-  * `body` The nearest body to the commander
+  * `distancefromstar` The distance of the nearest body (when close) from the main star
+
+  * `bodyname` The nearest body to the commander
 
   * `bodytype` The type of the nearest body to the commander
 
@@ -58,8 +60,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
 
 
   * `{TXT:EDDI location allegiance}` The allegiance of the system in which the commander resides
-  * `{TXT:EDDI location body}` The nearest body to the commander
+  * `{TXT:EDDI location bodyname}` The nearest body to the commander
   * `{TXT:EDDI location bodytype}` The type of the nearest body to the commander
+  * `{DEC:EDDI location distancefromstar}` The distance of the nearest body (when close) from the main star
   * `{BOOL:EDDI location docked}` True if the commander is docked
   * `{TXT:EDDI location economy}` The economy of the system in which the commander resides
   * `{TXT:EDDI location economy2}` The secondary economy of the system in which the commander resides, if any
@@ -76,9 +79,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
   * `{TXT:EDDI location stationgovernment}` The government of the station, if the commander is docked
   * `{TXT:EDDI location stationstate}` The state of the faction controlling the station, if the commander is docked
   * `{TXT:EDDI location stationtype}` The type of the station at which the commander is docked
-  * `{TXT:EDDI location system}` The name of the system in which the commander resides
   * `{TXT:EDDI location systemfaction}` The faction controlling the system in which the commander resides
   * `{TXT:EDDI location systemgovernment}` The government of the system in which the commander resides
+  * `{TXT:EDDI location systemname}` The name of the system in which the commander resides
   * `{TXT:EDDI location systemstate}` The state of the faction controlling the system in which the commander resides
   * `{DEC:EDDI location x}` The X co-ordinate of the system in which the commander resides
   * `{DEC:EDDI location y}` The Y co-ordinate of the system in which the commander resides

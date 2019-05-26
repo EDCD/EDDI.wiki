@@ -4,6 +4,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the settlement
 
+  * `bodyname` The name of the body containing the settlement
+
   * `longitude` The longitude coordinate of the settlement (if given)
 
   * `latitude` The latitude coordinate of the settlement (if given)
@@ -11,6 +13,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI settlement approached)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{TXT:EDDI settlement approached bodyname}` The name of the body containing the settlement
   * `{DEC:EDDI settlement approached latitude}` The latitude coordinate of the settlement (if given)
   * `{DEC:EDDI settlement approached longitude}` The longitude coordinate of the settlement (if given)
   * `{TXT:EDDI settlement approached name}` The name of the settlement

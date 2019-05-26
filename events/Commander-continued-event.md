@@ -4,6 +4,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commander` The commander's name
 
+  * `horizons` The game version is 'Horizons'
+
   * `ship` The commander's ship
 
   * `shipid` The ID of the commander's ship
@@ -28,6 +30,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{DEC:EDDI commander continued fuel}` The current fuel level of the commander's vehicle
   * `{DEC:EDDI commander continued fuelcapacity}` The total fuel capacity of the commander's vehicle
   * `{TXT:EDDI commander continued group}` The name of the group (only if mode == Group)
+  * `{BOOL:EDDI commander continued horizons}` The game version is 'Horizons'
   * `{DEC:EDDI commander continued loan}` The current loan the commander has
   * `{TXT:EDDI commander continued mode}` The game mode (Open, Group or Solo)
   * `{TXT:EDDI commander continued ship}` The commander's ship

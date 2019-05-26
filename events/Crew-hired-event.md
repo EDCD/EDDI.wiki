@@ -4,6 +4,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `name` The name of the crewmember being hired
 
+  * `crewid` The ID of the crewmember being hired
+
   * `faction` The faction of the crewmember being hired
 
   * `price` The price of the crewmember being hired
@@ -14,6 +16,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew h
 
 
   * `{TXT:EDDI crew hired combatrating}` The combat rating of the crewmember being hired
+  * `{DEC:EDDI crew hired crewid}` The ID of the crewmember being hired
   * `{TXT:EDDI crew hired faction}` The faction of the crewmember being hired
   * `{TXT:EDDI crew hired name}` The name of the crewmember being hired
   * `{DEC:EDDI crew hired price}` The price of the crewmember being hired

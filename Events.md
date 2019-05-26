@@ -3,9 +3,6 @@ EDDI generates a large number of events, triggered from changes in-game as well 
 ## [AFMU repairs](AFMU-repairs-event)
 Triggered when repairing modules using the Auto Field Maintenance Unit (AFMU).
 
-## [Belt scanned](Belt-scanned-event)
-Triggered when you complete a scan of a belt.
-
 ## [Body mapped](Body-mapped-event)
 Triggered after mapping a body with the Surface Area Analysis scanner.
 
@@ -116,6 +113,12 @@ Triggered when you remove a commander from your crew.
 
 ## [Crew member role changed](Crew-member-role-changed-event)
 Triggered when a crew member changes their role.
+
+## [Crew paid wage](Crew-paid-wage-event)
+Triggered when npc crew receives a profit share.
+
+## [Crew promotion](Crew-promotion-event)
+Triggered when crewmember combat rank increases.
 
 ## [Crew role changed](Crew-role-changed-event)
 Triggered when your role in the crew changes.
@@ -324,9 +327,6 @@ Triggered when a mission is about to expire, based on a set threshold.
 ## [Missions](Missions-event)
 Triggered at startup, with basic information of the Mission Log.
 
-## [Missions route](Missions-route-event)
-Triggered when a missions route has been generated or updated.
-
 ## [Modification crafted](Modification-crafted-event)
 Triggered when you craft a modification to a module.
 
@@ -416,6 +416,9 @@ Triggered when a commander turns in combat vouchers against an opposing power.
 
 ## [Repair drone](Repair-drone-event)
 Triggered when your ship is repaired via a repair limpet controller.
+
+## [Route details](Route-details-event)
+Triggered when a route has been generated or updated.
 
 ## [Screenshot](Screenshot-event)
 Triggered when you take a screenshot.

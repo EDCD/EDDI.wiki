@@ -6,6 +6,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `brokerpercentage` Broker percentage (if paid via a Broker)
 
+  * `allbounties` Whether this payment covers all current bounties (true or false)
+
   * `faction` The faction to which the bounty was paid
 
   * `shipid` The ship id of the ship associated with the fine
@@ -13,6 +15,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty paid)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{BOOL:EDDI bounty paid allbounties}` Whether this payment covers all current bounties (true or false)
   * `{DEC:EDDI bounty paid amount}` The amount of the bounty paid
   * `{DEC:EDDI bounty paid brokerpercentage}` Broker percentage (if paid via a Broker)
   * `{TXT:EDDI bounty paid faction}` The faction to which the bounty was paid

@@ -6,7 +6,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `brokerpercentage` Broker percentage (if paid via a Broker)
 
-  * `allfines` Whether this payments covers all current fines (true or false)
+  * `allfines` Whether this payment covers all current fines (true or false)
 
   * `faction` The faction to which the fine was paid (if the payment does not cover all current fines)
 
@@ -15,7 +15,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI fine paid)). The event information can be accessed using the following VoiceAttack variables
 
 
-  * `{BOOL:EDDI fine paid allfines}` Whether this payments covers all current fines (true or false)
+  * `{BOOL:EDDI fine paid allfines}` Whether this payment covers all current fines (true or false)
   * `{DEC:EDDI fine paid amount}` The amount of the fine paid
   * `{DEC:EDDI fine paid brokerpercentage}` Broker percentage (if paid via a Broker)
   * `{TXT:EDDI fine paid faction}` The faction to which the fine was paid (if the payment does not cover all current fines)

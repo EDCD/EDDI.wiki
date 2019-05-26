@@ -1,4 +1,11 @@
 Triggered when you dock an SRV with your ship.
-This event has no variables.
-To respond to this event in VoiceAttack, create a command entitled ((EDDI srv docked)).
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+
+  * `id` The srv's id
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI srv docked)). The event information can be accessed using the following VoiceAttack variables
+
+
+  * `{INT:EDDI srv docked id}` The srv's id
 

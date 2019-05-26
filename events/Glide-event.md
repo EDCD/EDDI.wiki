@@ -4,17 +4,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `gliding` The glide status (either true or false, true if entering a glide)
 
-  * `system` The system at which the commander is currently located
+  * `systemname` The system at which the commander is currently located
 
-  * `body` The nearest body to the commander
+  * `bodyname` The nearest body to the commander
 
   * `bodytype` The type of the nearest body to the commander
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI glide)). The event information can be accessed using the following VoiceAttack variables
 
 
-  * `{TXT:EDDI glide body}` The nearest body to the commander
+  * `{TXT:EDDI glide bodyname}` The nearest body to the commander
   * `{TXT:EDDI glide bodytype}` The type of the nearest body to the commander
   * `{BOOL:EDDI glide gliding}` The glide status (either true or false, true if entering a glide)
-  * `{TXT:EDDI glide system}` The system at which the commander is currently located
+  * `{TXT:EDDI glide systemname}` The system at which the commander is currently located
 

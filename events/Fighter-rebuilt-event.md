@@ -4,8 +4,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `loadout` The loadout of the fighter
 
+  * `id` The fighter's id
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI fighter rebuilt)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{INT:EDDI fighter rebuilt id}` The fighter's id
   * `{TXT:EDDI fighter rebuilt loadout}` The loadout of the fighter
 
