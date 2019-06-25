@@ -417,6 +417,9 @@ Triggered when a commander turns in combat vouchers against an opposing power.
 ## [Repair drone](Repair-drone-event)
 Triggered when your ship is repaired via a repair limpet controller.
 
+## [Ring mapped](Ring-mapped-event)
+Triggered after mapping a ring with the Surface Area Analysis scanner.
+
 ## [Route details](Route-details-event)
 Triggered when a route has been generated or updated.
 

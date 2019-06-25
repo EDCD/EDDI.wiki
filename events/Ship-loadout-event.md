@@ -2,7 +2,7 @@ Triggered when you obtain the loadout of your ship.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
-  * `ship` The ship
+  * `ship` The ship model
 
   * `shipid` The ID of the ship
 
@@ -45,7 +45,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship l
   * `{DEC:EDDI ship loadout optimalmass}` The optimal mass value of the frame shift drive
   * `{TXT:EDDI ship loadout paintjob}` The paintjob of the ship
   * `{DEC:EDDI ship loadout rebuy}` The rebuy value of the ship
-  * `{TXT:EDDI ship loadout ship}` The ship
+  * `{TXT:EDDI ship loadout ship}` The ship model
   * `{INT:EDDI ship loadout shipid}` The ID of the ship
   * `{TXT:EDDI ship loadout shipident}` The identification string of the ship
   * `{TXT:EDDI ship loadout shipname}` The name of the ship
