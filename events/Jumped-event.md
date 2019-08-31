@@ -38,6 +38,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `destdistance` The distance to the destination system)
 
+  * `factions` A list of faction objects describing the factions in the star system
+
+  * `conflicts` A list of conflict objects describing any conflicts between factions in the star system
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped)). The event information can be accessed using the following VoiceAttack variables
 
 

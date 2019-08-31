@@ -6,6 +6,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `system` The destination system
 
+  * `station` The destination station, if applicable
+
   * `route` Delimited systems list, if applicable
 
   * `count` Count of missions, systems, or expiry seconds, depending on route type
@@ -24,5 +26,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI route 
   * `{TXT:EDDI route details route}` Delimited systems list, if applicable
   * `{DEC:EDDI route details routedistance}` The remaining distance of the missions route, if applicable
   * `{TXT:EDDI route details routetype}` Type of route query
+  * `{TXT:EDDI route details station}` The destination station, if applicable
   * `{TXT:EDDI route details system}` The destination system
 
