@@ -228,6 +228,10 @@ EDDI makes a large number of values available to augment your existing scripts. 
 
   * Like "Current System Variables", except prefixed with `Squadron system` rather than `System`
 
+### Destination System Variables
+
+  * Like "Current System Variables", except prefixed with `Destination system` rather than `System`
+
 ## Current Station Variables
 
   * {DEC:Ship bulkheads station cost}: the purchase cost of the bulkheads at the station (not set if not for sale at the station)
