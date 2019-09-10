@@ -296,7 +296,7 @@ EDDI makes a large number of values available to augment your existing scripts. 
 
   * {TXT:Environment}: the environment the ship is in ("Docked", "Landed", "Normal space", "Supercruise" or "Witch space")
   * {TXT:Vehicle}: the vehicle the commander is currently controlling ("Ship", "SRV" or "Fighter")
-  * {BOOL:cAPI active}: true if the cAPI is currently actibe
+  * {BOOL:cAPI active}: true if the cAPI is currently active
   * {TXT:EDDI uri}: uri's for EDDB, EDShipyard, and EDSM are written here when the appropriate plugin command is invoked.
   * {BOOL:EDDI speaking}: true if EDDI is currently speaking
 
