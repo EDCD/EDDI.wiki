@@ -2,6 +2,8 @@ Triggered when you complete a scan of a planetary body.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
+  * `scantype` The type of scan event (AutoScan, Basic, Detailed, NavBeacon, NavBeaconDetail)
+
   * `bodyname` The name of the body that has been scanned
 
   * `systemname` The name of the system containing the scanned body
@@ -86,9 +88,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `estimatedvalue` The estimated value of the current scan
 
+  * `alreadydiscovered` Whether this body's scan data has already been registered with Universal Cartographics
+
+  * `alreadymapped` Whether this body's map data has already been registered with Universal Cartographics
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI body scanned)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{BOOL:EDDI body scanned alreadydiscovered}` Whether this body's scan data has already been registered with Universal Cartographics
+  * `{BOOL:EDDI body scanned alreadymapped}` Whether this body's map data has already been registered with Universal Cartographics
   * `{TXT:EDDI body scanned atmosphere}` The atmosphere of the body that has been scanned (only available if DSS equipped)
   * `{TXT:EDDI body scanned bodyname}` The name of the body that has been scanned
   * `{DEC:EDDI body scanned density}` The average density of the body, in kg per cubic meter
@@ -116,6 +124,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI body s
   * `{TXT:EDDI body scanned reserves}` The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
   * `{DEC:EDDI body scanned rotationalperiod}` The number of days taken for a full rotation
   * `{DEC:EDDI body scanned rotationalperiodprobability}` The cumulative probability describing the body's rotational period, relative to other bodies of the same planettype
+  * `{TXT:EDDI body scanned scantype}` The type of scan event (AutoScan, Basic, Detailed, NavBeacon, NavBeaconDetail)
   * `{DEC:EDDI body scanned semimajoraxis}` The semi major axis of the body's orbit, in light seconds
   * `{DEC:EDDI body scanned semimajoraxisprobability}` The cumulative probability describing the body's semi-major axis, relative to other bodies of the same planet type
   * `{TXT:EDDI body scanned shortname}` The short name of the body, less the system name

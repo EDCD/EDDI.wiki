@@ -4,8 +4,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `system` The name of the destination system
 
+  * `remainingjumpsinroute` The remaining number of jumps in the current route
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI next jump)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{INT:EDDI next jump remainingjumpsinroute}` The remaining number of jumps in the current route
   * `{TXT:EDDI next jump system}` The name of the destination system
 

@@ -2,11 +2,15 @@ Triggered when you complete a scan of a stellar body.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
+  * `scantype` The type of scan event (AutoScan, Basic, Detailed, NavBeacon, NavBeaconDetail)
+
   * `bodyname` The name of the star that has been scanned
 
   * `chromaticity` The apparent colour of the star that has been scanned
 
   * `stellarclass` The stellar class of the star that has been scanned (O, G, etc)
+
+  * `scoopable` True if the star is scoopable (K, G, B, F, O, A, M)
 
   * `solarmass` The mass of the star that has been scanned, relative to Sol's mass
 
@@ -112,6 +116,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI star s
   * `{DEC:EDDI star scanned radiusprobability}` The probablility of finding a star of this class with this radius
   * `{DEC:EDDI star scanned rotationalperiod}` The number of seconds taken for a full rotation
   * `{DEC:EDDI star scanned rotationalperiodprobability}` The cumulative probability describing the stars's rotational period, relative to other stars of the same stellar class
+  * `{TXT:EDDI star scanned scantype}` The type of scan event (AutoScan, Basic, Detailed, NavBeacon, NavBeaconDetail)
+  * `{BOOL:EDDI star scanned scoopable}` True if the star is scoopable (K, G, B, F, O, A, M)
   * `{DEC:EDDI star scanned semimajoraxis}` The semi major axis of the star's orbit, in light seconds
   * `{DEC:EDDI star scanned semimajoraxisprobability}` The cumulative probability describing the semi-major axis of the orbit of the star, relative to other stars of the same stellar class
   * `{DEC:EDDI star scanned solarmass}` The mass of the star that has been scanned, relative to Sol's mass

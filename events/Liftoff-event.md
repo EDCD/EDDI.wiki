@@ -8,10 +8,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `playercontrolled` True if the ship is controlled by the player
 
+  * `nearestdestination` The nearest location from where the ship has lifted off
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI liftoff)). The event information can be accessed using the following VoiceAttack variables
 
 
   * `{DEC:EDDI liftoff latitude}` The latitude from where the ship has lifted off
   * `{DEC:EDDI liftoff longitude}` The longitude from where the ship has lifted off
+  * `{TXT:EDDI liftoff nearestdestination}` The nearest location from where the ship has lifted off
   * `{BOOL:EDDI liftoff playercontrolled}` True if the ship is controlled by the player
 

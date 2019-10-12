@@ -14,6 +14,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `faction` The faction of the pilot
 
+  * `power` The aligned power of the pilot (if player is pledged)
+
   * `legalstatus` The legal status of the pilot
 
   * `shieldhealth` The health of the shields
@@ -31,6 +33,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship t
   * `{DEC:EDDI ship targeted hullhealth}` The health of the hull
   * `{TXT:EDDI ship targeted legalstatus}` The legal status of the pilot
   * `{TXT:EDDI ship targeted name}` The name of the pilot
+  * `{TXT:EDDI ship targeted power}` The aligned power of the pilot (if player is pledged)
   * `{TXT:EDDI ship targeted rank}` The rank of the pilot
   * `{INT:EDDI ship targeted scanstage}` the stage of the ship scan (e.g. 0, 1, 2, or 3)
   * `{DEC:EDDI ship targeted shieldhealth}` The health of the shields

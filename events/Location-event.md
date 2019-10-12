@@ -56,6 +56,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `population` The population of the system to which the commander has jumped
 
+  * `power` (Only when pledged) The powerplay power exerting influence over the star system. If the star system is `Contested`, this will be empty
+
+  * `powerstate` (Only when pledged) The state of powerplay efforts within the star system
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI location)). The event information can be accessed using the following VoiceAttack variables
 
 
@@ -73,6 +77,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
   * `{DEC:EDDI location longitude}` The longitude of the commander (if on the ground)
   * `{DEC:EDDI location marketId}` The market ID of the station at which the commander is docked
   * `{DEC:EDDI location population}` The population of the system to which the commander has jumped
+  * `{TXT:EDDI location powerstate}` (Only when pledged) The state of powerplay efforts within the star system
   * `{TXT:EDDI location security}` The security of the system in which the commander resides
   * `{TXT:EDDI location station}` The name of the station at which the commander is docked
   * `{TXT:EDDI location stationfaction}` The faction controlling the station, if the commander is docked

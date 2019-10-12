@@ -86,6 +86,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `estimatedvalue` The estimated value of the current scan
 
+  * `alreadydiscovered` Whether this body's scan data has already been registered with Universal Cartographics
+
+  * `alreadymapped` Whether this body's map data has already been registered with Universal Cartographics
+
   * `probesused` The number of probes used to map the body
 
   * `efficiencytarget` The efficiency target for the number of probes used to map the body
@@ -93,6 +97,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI body mapped)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{BOOL:EDDI body mapped alreadydiscovered}` Whether this body's scan data has already been registered with Universal Cartographics
+  * `{BOOL:EDDI body mapped alreadymapped}` Whether this body's map data has already been registered with Universal Cartographics
   * `{TXT:EDDI body mapped atmosphere}` The atmosphere of the body that has been scanned (only available if DSS equipped)
   * `{TXT:EDDI body mapped bodyname}` The name of the body that has been scanned
   * `{DEC:EDDI body mapped density}` The average density of the body, in kg per cubic meter

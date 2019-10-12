@@ -22,6 +22,10 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `fuelcapacity` The total fuel capacity of the commander's vehicle
 
+  * `startlanded` True if the commander is starting landed
+
+  * `startdead` True if the commander is starting dead / at the rebuy screen
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI commander continued)). The event information can be accessed using the following VoiceAttack variables
 
 
@@ -35,4 +39,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{TXT:EDDI commander continued mode}` The game mode (Open, Group or Solo)
   * `{TXT:EDDI commander continued ship}` The commander's ship
   * `{INT:EDDI commander continued shipid}` The ID of the commander's ship
+  * `{BOOL:EDDI commander continued startdead}` True if the commander is starting dead / at the rebuy screen
+  * `{BOOL:EDDI commander continued startlanded}` True if the commander is starting landed
 

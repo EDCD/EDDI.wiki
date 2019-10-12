@@ -51,11 +51,17 @@ Triggered when your combat rank increases.
 ## [Commander continued](Commander-continued-event)
 Triggered when you continue an existing game.
 
+## [Commander loading](Commander-loading-event)
+Triggered at the very beginning of loading a game.
+
 ## [Commander progress](Commander-progress-event)
 Triggered when your progress is reported.
 
 ## [Commander ratings](Commander-ratings-event)
 Triggered when your ratings are reported.
+
+## [Commander reputation](Commander-reputation-event)
+Triggered when your reputation is reported.
 
 ## [Commander started](Commander-started-event)
 Triggered when you start a new game.
@@ -414,8 +420,14 @@ Triggered when a commander claims salary from a power.
 ## [Power voucher received](Power-voucher-received-event)
 Triggered when a commander turns in combat vouchers against an opposing power.
 
+## [Powerplay](Powerplay-event)
+Triggered periodically when pledged to a power.
+
 ## [Repair drone](Repair-drone-event)
 Triggered when your ship is repaired via a repair limpet controller.
+
+## [Ring hotspots detected](Ring-hotspots-detected-event)
+Triggered when hotspots are detected in a ring.
 
 ## [Ring mapped](Ring-mapped-event)
 Triggered after mapping a ring with the Surface Area Analysis scanner.
@@ -540,11 +552,17 @@ Triggered when your ship enters a station's no fire zone.
 ## [Station no fire zone exited](Station-no-fire-zone-exited-event)
 Triggered when your ship exits a station's no fire zone.
 
+## [Statistics](Statistics-event)
+Statistics provided at the beginning of a game session.
+
 ## [Stored modules](Stored-modules-event)
 Triggered when the `Outfitting` screen is opened, providing a list of all stored modules.
 
 ## [Stored ships](Stored-ships-event)
 Triggered when the `Shipyard` screen is opened, providing a list of all stored ships.
+
+## [Surface signals detected](Surface-signals-detected-event)
+Triggered when surface signal sources are detected.
 
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.
