@@ -2,7 +2,7 @@ Now that the "Message Received" event contains everything that is needed for ful
 
 Every message has a *channel* and a *source*, and these can all be toggled individually by editing `spokenChannels` and `spokenNpcSources` in the script's preamble.
 
-The *channel* is *_*the communication channel used for the transmission* and is one of:
+The *channel* is *the communication channel used for the transmission* and is one of:
 
 * friend
 * local
@@ -13,7 +13,7 @@ The *channel* is *_*the communication channel used for the transmission* and is 
 * voicechat
 * wing
 
-The *source* describes *the sender*_* and is one of:
+The *source* describes *the sender* and is one of:
 
 * Ambushed pilot 
 * Bounty hunter 
