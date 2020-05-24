@@ -55,6 +55,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped
   * `{DEC:EDDI jumped fuelused}` The amount of fuel used in this jump
   * `{TXT:EDDI jumped government}` The government of the system to which the commander has jumped
   * `{DEC:EDDI jumped population}` The population of the system to which the commander has jumped
+  * `{TXT:EDDI jumped power}` (Only when pledged) The powerplay power exerting influence over the star system. If the star system is `Contested`, this will be empty
   * `{TXT:EDDI jumped powerstate}` (Only when pledged) The state of powerplay efforts within the star system
   * `{TXT:EDDI jumped security}` The security of the system to which the commander has jumped
   * `{TXT:EDDI jumped star}` The name of the star at which you've arrived

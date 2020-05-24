@@ -39,6 +39,24 @@ Triggered when you deploy or retract your cargo scoop.
 ## [Cargo wingupdate](Cargo-wingupdate-event)
 Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
+## [Carrier cooldown](Carrier-cooldown-event)
+Triggered when you were docked at a fleet carrier during a jump and it completes its cooldown.
+
+## [Carrier jump cancelled](Carrier-jump-cancelled-event)
+Triggered when you cancel a scheduled fleet carrier jump.
+
+## [Carrier jump engaged](Carrier-jump-engaged-event)
+Triggered when your fleet carrier performs a jump.
+
+## [Carrier jump request](Carrier-jump-request-event)
+Triggered when you request that your fleet carrier performs a jump.
+
+## [Carrier jumped](Carrier-jumped-event)
+Triggered when you are docked at a fleet carrier as it completes a jump.
+
+## [Carrier pads locked](Carrier-pads-locked-event)
+Triggered when your fleet carrier locks landing pads prior to jumping.
+
 ## [Cleared save](Cleared-save-event)
 Triggered when you clear your save.
 
@@ -172,7 +190,7 @@ Triggered when your rank increases with the Empire.
 Triggered when contributing resources to an engineer in exchange for access.
 
 ## [Engineer progressed](Engineer-progressed-event)
-Triggered when you reach a new rank with an engineer.
+Triggered at startup and when you reach a new rank with an engineer.
 
 ## [Entered CQC](Entered-CQC-event)
 Triggered when you enter CQC.
@@ -216,6 +234,9 @@ Triggered when you incur a fine.
 ## [Fine paid](Fine-paid-event)
 Triggered when you pay a fine.
 
+## [Flight assist](Flight-assist-event)
+Triggered when flight assist is toggled.
+
 ## [Friends status](Friends-status-event)
 Triggered when a friendly commander changes status.
 
@@ -227,6 +248,9 @@ Triggered when news is published on Galnet.
 
 ## [Glide](Glide-event)
 Triggered when your ship enters or exits glide.
+
+## [Hardpoints](Hardpoints-event)
+Triggered when you deploy or retract your hardpoints.
 
 ## [Heat damage](Heat-damage-event)
 Triggered when your ship is taking damage from excessive heat.

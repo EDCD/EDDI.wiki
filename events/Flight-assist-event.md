@@ -1,0 +1,11 @@
+Triggered when flight assist is toggled.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+
+  * `off` A boolean value. True if flight assist is off.
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI flight assist)). The event information can be accessed using the following VoiceAttack variables
+
+
+  * `{BOOL:EDDI flight assist off}` A boolean value. True if flight assist is off.
+
