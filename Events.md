@@ -3,6 +3,12 @@ EDDI generates a large number of events, triggered from changes in-game as well 
 ## [AFMU repairs](AFMU-repairs-event)
 Triggered when repairing modules using the Auto Field Maintenance Unit (AFMU).
 
+## [Asteroid cracked](Asteroid-cracked-event)
+Triggered when you break up a 'Motherlode' asteroid for mining.
+
+## [Asteroid prospected](Asteroid-prospected-event)
+Triggered when using a prospecting drone.
+
 ## [Body mapped](Body-mapped-event)
 Triggered after mapping a body with the Surface Area Analysis scanner.
 
