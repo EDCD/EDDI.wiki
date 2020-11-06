@@ -14,7 +14,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `storedship` The ship that was stored as part of the purchase
 
-  * `storedid` The ID of the ship that was stored as part of the purchase
+  * `storedshipid` The ID of the ship that was stored as part of the purchase
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI ship purchased)). The event information can be accessed using the following VoiceAttack variables
 
@@ -25,4 +25,5 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship p
   * `{TXT:EDDI ship purchased soldship}` The ship that was sold as part of the purchase
   * `{INT:EDDI ship purchased soldshipid}` The ID of the ship that was sold as part of the purchase
   * `{TXT:EDDI ship purchased storedship}` The ship that was stored as part of the purchase
+  * `{INT:EDDI ship purchased storedshipid}` The ID of the ship that was stored as part of the purchase
 

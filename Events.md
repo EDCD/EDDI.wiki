@@ -46,7 +46,7 @@ Triggered when you deploy or retract your cargo scoop.
 Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
 ## [Carrier cooldown](Carrier-cooldown-event)
-Triggered when you were docked at a fleet carrier during a jump and it completes its cooldown.
+Triggered when you either were docked at a fleet carrier during a jump or are the fleet carrier owner and it completes its cooldown.
 
 ## [Carrier jump cancelled](Carrier-jump-cancelled-event)
 Triggered when you cancel a scheduled fleet carrier jump.

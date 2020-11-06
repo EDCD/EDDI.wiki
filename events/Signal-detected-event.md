@@ -14,6 +14,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `threatlevel` The risk posed by the signal source. Higher numbers are more dangerous.
 
+  * `unique` True if this is the first signal of this type detected within the star system
+
 To respond to this event in VoiceAttack, create a command entitled ((EDDI signal detected)). The event information can be accessed using the following VoiceAttack variables
 
 
@@ -23,4 +25,5 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI signal
   * `{TXT:EDDI signal detected source}` The signal source
   * `{BOOL:EDDI signal detected stationsignal}` True if the signal source is a station
   * `{INT:EDDI signal detected threatlevel}` The risk posed by the signal source. Higher numbers are more dangerous.
+  * `{BOOL:EDDI signal detected unique}` True if this is the first signal of this type detected within the star system
 
