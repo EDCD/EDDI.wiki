@@ -4,7 +4,7 @@ Details of how EDDI works:
   * [Events](Events) - details of the the events that EDDI supports and the associated available data
   * [Functions](Functions) - the functions that EDDI adds to Cottle
   * [Responders](Responders) - details of the ways in which EDDI acts on events
-  * [Routing functions](Routing functions) - details of how EDDI searches for nearby systems meeting certain criteria
+  * [Routing functions](Routing-functions) - details of how EDDI searches for nearby systems meeting certain criteria
   * [VoiceAttack Integration](VoiceAttack-Integration) - EDDI's integration with the VoiceAttack program
 
 FAQ:
