@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew m
   * `{TXT:EDDI crew member role changed crew}` The name of the crew member who changed their role
   * `{TXT:EDDI crew member role changed role}` The new role of the crew member
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

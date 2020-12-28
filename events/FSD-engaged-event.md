@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fsd en
   * `{TXT:EDDI fsd engaged system}` The destination system (only if type is Hyperspace)
   * `{TXT:EDDI fsd engaged target}` The target frame (Supercruise/Hyperspace)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

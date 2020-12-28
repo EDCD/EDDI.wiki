@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI system
   * `{INT:EDDI system scan complete count}` The count of bodies from the scanned system
   * `{TXT:EDDI system scan complete systemname}` The name of the scanned system
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

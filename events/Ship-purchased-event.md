@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship p
   * `{TXT:EDDI ship purchased storedship}` The ship that was stored as part of the purchase
   * `{INT:EDDI ship purchased storedshipid}` The ID of the ship that was stored as part of the purchase
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
   * `{TXT:EDDI ship refuelled source}` The source of the fuel (Market or Scoop)
   * `{DEC:EDDI ship refuelled total}` The new fuel level (only available if the source is Scoop)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

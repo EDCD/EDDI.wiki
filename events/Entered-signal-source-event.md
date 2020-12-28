@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
   * `{TXT:EDDI entered signal source source}` The type of the signal source
   * `{INT:EDDI entered signal source threat}` The threat level of the signal source (0 is lowest)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

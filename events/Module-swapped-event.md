@@ -22,3 +22,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
   * `{INT:EDDI module swapped shipid}` The ID of the ship for which the module was swapped
   * `{TXT:EDDI module swapped toslot}` The slot to which the swap was finalised
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

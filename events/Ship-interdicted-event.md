@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship i
   * `{BOOL:EDDI ship interdicted submitted}` If the commander submitted to the interdiction
   * `{BOOL:EDDI ship interdicted succeeded}` If the interdiction attempt was successful
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI srv la
   * `{TXT:EDDI srv launched loadout}` The SRV's loadout
   * `{BOOL:EDDI srv launched playercontrolled}` True if the SRV is controlled by the player
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

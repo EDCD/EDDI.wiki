@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI touchd
   * `{TXT:EDDI touchdown nearestdestination}` The nearest location from where the ship has touched down
   * `{BOOL:EDDI touchdown playercontrolled}` True if the ship is controlled by the player
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

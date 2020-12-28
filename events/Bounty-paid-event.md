@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
   * `{TXT:EDDI bounty paid faction}` The faction to which the bounty was paid
   * `{INT:EDDI bounty paid shipid}` The ship id of the ship associated with the fine
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

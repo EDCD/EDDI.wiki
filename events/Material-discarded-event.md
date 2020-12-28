@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
   * `{INT:EDDI material discarded amount}` The amount of the discarded material
   * `{TXT:EDDI material discarded name}` The name of the discarded material
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

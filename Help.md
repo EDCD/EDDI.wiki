@@ -1,13 +1,14 @@
-﻿# Templating with EDDI
+
+# Templating with EDDI
 
 EDDI's speech responder uses Cottle for templating.  Cottle has a number of great features, including:
 
-    * Ability to set and update variables, including arrays
-    * Loops
-    * Conditionals
-    * Subroutines
+* Ability to set and update variables, including arrays
+* Loops
+* Conditionals
+* Subroutines
 
-Information on how to write Cottle templates is available at http://r3c.github.io/cottle/#toc-2, and EDDI's default templates use a lot of the functions available.
+Information on how to write Cottle templates is available at https://cottle.readthedocs.io/en/stable/, and EDDI's default templates use a lot of the functions available.
 
 ## State Variables
 
@@ -32,7 +33,7 @@ BlueprintDetails() takes two mandatory arguments: the name of the blueprint and 
 Common usage of this is to provide further information about a blueprint, for example:
 
     {set blueprint to BlueprintDetails("Dirty Drive Tuning", 5)}
-    {len(blueprint.materials)} {if len(blueprint.materials) > 1: different materials are |else: material is} required to produce {blueprint.localizedName}.
+    {len(blueprint.materials)} {if len(blueprint.materials) > 1: different materials are |else: material is} required to produce {blueprint.localizedName}.";
 
 ### BodyDetails()
 
@@ -91,7 +92,7 @@ CommodityMarketDetails() takes one mandatory argument and two optional arguments
 Common usage of this is to provide further information about a commodity, for example:
 
     {set marketcommodity to CommodityMarketDetails("Pesticides", "Chelbin Service Station", "Wolf 397")}
-    {marketcommodity.name} is selling for {marketcommodity.sellprice} with a current market demand of {marketcommodity.demand} units.
+    {marketcommodity.name} is selling for {marketcommodity.sellprice} with a current market demand of {marketcommodity.demand} units
 
 ### Distance()
 
@@ -119,11 +120,12 @@ At current this does not have a lot of use as the economy object only contains i
 This function allows you to give emphasis to specific words (to the extent supported by the voice you are using - your mileage may vary). This function uses SSML tags.
 
 Emphasize() takes one mandatory argument: the text to speak with emphasis. If no secondary argument is specified, it shall default to a strong emphasis.
-Emphasize() also takes one optional argument: the degreee of emphasis to place on the text (legal values for the degree of emphasis include "strong", "moderate", "none" and "reduced").
+
+Emphasize() also takes one optional argument: the degree of emphasis to place on the text (legal values for the degree of emphasis include "strong", "moderate", "none" and "reduced").
 
 Common usage of this is to provide a more human-sounding reading of text by allowing the application of emphasis:
 
-   That is a {Emphasize('beautiful', 'strong')} ship you have there.
+    That is a {Emphasize('beautiful', 'strong')} ship you have there.
 
 ### EmpireRatingDetails()
 
@@ -159,7 +161,7 @@ F() takes a single parameter that is the name of the script to invoke.
 
 One example of its use is in the script for the event `Trade Promotion`:
 
-    You have been recognised for your trading ability, {F("Honorific")}.
+    You have been recognised for your trading ability, {F(\"Honorific\")}.
 
 Here the call to script `Honorific` will generate the right title for the player, according to their allegiance.
 
@@ -178,7 +180,7 @@ Common usage of this is to obtain a `Faction` object, providing current specific
             {presence.systemName},
         }
         {if len(faction.presences) = 1: system |else: systems}.
-    }		    
+    }
 
 ### FederationRatingDetails()
 
@@ -189,6 +191,38 @@ FederationRatingDetails() takes a single argument of the Federation rating for w
 Common usage of this is to provide further information about your rating, for example:
 
     You have been promoted {FederationRatingDetails("Post Commander").rank} times.
+
+### GalnetNewsArticle()
+
+This function will provide full information for a Galnet article given its uuid.
+
+GalnetNewsArticle() takes a single argument of the article uuid for which you want more information.
+
+### GalnetNewsArticles()
+
+This function will provide full information for a collection of Galnet articles.
+
+GalnetNewsArticles() takes up to two optional arguments. By default it returns a collection of unread articles. 
+    - The first optional argument is a string to filter the results and only return those from a named category (You may use "All" if you'd like to omit this filter).
+    - The second optional argument is a boolean value which should be set to true if you'd like to retrieve all articles rather than all unread articles.
+
+### GalnetNewsDelete()
+
+This function will delete a Galnet article from local storage.
+
+It takes a single mandatory argument, the article uuid to delete.
+
+### GalnetNewsMarkRead()
+
+This function will mark a Galnet article as read.
+
+It takes a single mandatory argument, the article uuid to mark as read.
+
+### GalnetNewsMarkUnread()
+
+This function will mark a Galnet article as unread.
+
+It takes a single mandatory argument, the article uuid to mark as unread.
 
 ### GovernmentDetails()
 
@@ -206,21 +240,21 @@ HaulageDetails() takes one mandatory argument, a mission ID associated with the 
 
 Common usage of this is to provide further information about a particular mission haulage, for example:
 
-	{set haulage to HaulageDetails(event.missionid)}
+    {set haulage to HaulageDetails(event.missionid)}
     {if haulage && haulage.deleivered > 0:
         {set total to haulage.amount + haulage.deleivered}
-	    {haulage.type} mission to the cargo depot is {round(haulage.delivered / total * 100, 0)} percent complete.
+     {haulage.type} mission to the cargo depot is {round(haulage.delivered / total * 100, 0)} percent complete.
     }
 
 ### Humanise()
 
-This function will turn its argument into a more human number, for example turning 31245 in to "just over thirty thousand".
+This function will turn its argument into a more human number, for example turning 31245 in to \"just over thirty thousand\".
 
 Humanise() takes one argument: the number to humanise.
 
 Common usage of this is to provide human-sounding numbers when speaking rather than saying every digit, for example:
 
-   You have {Humanise(cmdr.credits)} credits.
+    You have {Humanise(cmdr.credits)} credits.
 
 ### ICAO()
 
@@ -230,7 +264,7 @@ ICAO() takes one argument: the value to turn in to ICAO.
 
 Common usage of this is to provide clear callsigns and idents for ships, for example:
 
-   Ship ident is {ICAO(ship.ident)}.
+    Ship ident is {ICAO(ship.ident)}.
 
 ### InaraDetails()
 
@@ -244,20 +278,20 @@ Common usage of this is to provide details about other commanders. See the 'inar
 
 This function will provide jump information based on your ship loadout and current fuel level, dependent on the following types:
 
-  * `next` range of next jump at current fuel mass and current laden mass
-  * `max` maximum jump range at minimum fuel mass and current laden mass
-  * `total` total range of multiple jumps from current fuel mass and current laden mass
-  * `full` total range of multiple jumps from maximum fuel mass and current laden mass
+* `next` range of next jump at current fuel mass and current laden mass
+* `max` maximum jump range at minimum fuel mass and current laden mass
+* `total` total range of multiple jumps from current fuel mass and current laden mass
+* `full` total range of multiple jumps from maximum fuel mass and current laden mass
 
-  The returned `JumpDetail` object contains properties `distance` and `jumps`.
+The returned `JumpDetail` object contains properties `distance` and `jumps`.
 
- Common usage is to provide distance and number of jumps for a specific query:
+Common usage is to provide distance and number of jumps for a specific query:
 
     {set detail to JumpDetails("total")}
     Total jump range at current fuel levels is {round(detail.distance, 1)} light years with {detail.jumps} jumps until empty.
     {if detail.distance < destdistance:
-	    Warning: Fuel levels insufficient to reach destination. Fuel scooping is required.
-	}
+     Warning: Fuel levels insufficient to reach destination. Fuel scooping is required.
+ }
 
 ### List()
 
@@ -306,27 +340,17 @@ Common usage of this is to provide detailed information about a previously accep
 
     {set mission to MissionDetails(event.missionid)}
 
-### TrafficDetails()
+### Occasionally()
 
-This function will provide information on traffic and hostilities in a star system.
+This function will take its argument 1/*n*th of the time, the rest of time discarding it.
 
-TrafficDetails() takes one mandatory argument and one optional argument.
+Occasionally() takes two arguments: n, and the text argument.
 
-The first mandatory argument is the name of the star system. The second optional argument defines different data sets that are available:
+Note that Occasionally() works on random numbers rather than counters, so in the below example the additional text will not show up every 7th time you boost but will show up on average 1/7 of the times that you boost.
 
-  * `traffic` the number of ships that have passed through the star system (this is the default if no second argument is provided)
-  * `deaths` the number of ships passing through the star system which have been destroyed
-  * `hostility` the percent of ships passing through the star system which have been destroyed
+Common usage of this is to provide additional text that is said now and again but would become irritating if said all the time, for example:
 
-  The returned `Traffic` object contains properties representing various timespans: `day`, `week` and `total`.
-
-Common usage is to provide information about traffic and hostilities within a star system, for example:
-
-    {set trafficDetails to TrafficDetails(system.name)}
-    {if trafficDetails.day > 0: At least {trafficDetails.day} ships have passed through {system.name} today. }
-
-    {set deathDetails to TrafficDetails(system.name, "deaths")}
-    {if deathDetails.week > 0: At least {deathDetails.week} ships have been destroyed in {system.name} this week. }
+    Boost engaged.  {Occasionally(7, \"Hold on to something.\")}
 
 ### OneOf()
 
@@ -336,19 +360,7 @@ OneOf() takes as many arguments are you want to give it.
 
 Common usage of this is to provide variation to spoken text, for example:
 
-    You have {OneOf("docked", "finished docking", "completed docking procedures")}.
-
-### Occasionally()
-
-This function will take its argument 1/*n*th of the time, the rest of time discarding it.
-
-Occasionally() takes two arguments: n, and the text argument.
-
-Common usage of this is to provide additional text that is said now and again but would become irritating if said all the time, for example:
-
-   Boost engaged.  {Occasionally(7, "Hold on to something.")}
-
-Note that Occasionally() works on random numbers rather than counters, so in the above example the additional text will not show up every 7th time you boost but will show up on average 1/7 of the times that you boost.
+    You have {OneOf(\"docked\", \"finished docking\", \"completed docking procedures\")}.
 
 ### OrbitalVelocity()
 
@@ -368,11 +380,15 @@ Common usage of this is to provide the velocity in meters per second required to
 
 This function will attempt to provide phonetic pronunciation for the supplied text. This function uses SSML tags.
 
-P() takes a single argument of the string for which to alter the pronunciation.
+P() takes one mandatory and one optional argument. The first argument is the string to be pronounced. The second optional argument describes which set of pronunciation overrides should be applied. Recognized values are: "power", "planettype", "shipmodel", "shipmanufacturer", "body", "starsystem", "station", or "faction".
 
 Common usage of this is to wrap the names of planets, powers, ships etc., for example:
 
     You are in the {P(system.name)} system.
+
+or
+
+    You are in the {P(system.name, "starsystem")} system.
 
 ### Pause()
 
@@ -402,24 +418,24 @@ RouteDetails takes one mandatory argument, the `routetype`, and up to two option
 
 The following `routetype` values are valid:
 
-  * `cancel` Cancel the currently stored route.
-  * `encoded` Nearest encoded materials trader.
-  * `expiring` Destination of your next expiring mission.
-  * `facilitator` Nearest 'Legal Facilities' contact.
-  * `farthest` Mission destination farthest from your current location.
-  * `guardian` Nearest guardian technology broker.
-  * `human` Nearest human technology broker.
-  * `manufactured` Nearest manufactured materials trader.
-  * `most` Nearest system with the most missions. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
-  * `nearest` Mission destination nearest to your current location.
-  * `next` Next destination in the currently stored route.
-  * `raw` Nearest raw materials trader.
-  * `route` 'Traveling Salesman' (RNNA) route for all active missions. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
-  * `scoop` Nearest scoopable star system.
-  * `set` Set destination route to a single system. Sets the route destination to the last star system name returned from a `Route details` event. An optional second argument sets the route destination to the star system name specified instead. An optional third argument sets the destination station.
-  * `source` Destination to nearest mission 'cargo source'. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system. 
-  * `update` Update to the next mission route destination, once all missions in current system are completed. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
-    
+* `cancel` Cancel the currently stored route.
+* `encoded` Nearest encoded materials trader.
+* `expiring` Destination of your next expiring mission.
+* `facilitator` Nearest 'Legal Facilities' contact.
+* `farthest` Mission destination farthest from your current location.
+* `guardian` Nearest guardian technology broker.
+* `human` Nearest human technology broker.
+* `manufactured` Nearest manufactured materials trader.
+* `most` Nearest system with the most missions. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
+* `nearest` Mission destination nearest to your current location.
+* `next` Next destination in the currently stored route.
+* `raw` Nearest raw materials trader.
+* `route` 'Traveling Salesman' (RNNA) route for all active missions. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
+* `scoop` Nearest scoopable star system.
+* `set` Set destination route to a single system. Sets the route destination to the last star system name returned from a `Route details` event. An optional second argument sets the route destination to the star system name specified instead. An optional third argument sets the destination station.
+* `source` Destination to nearest mission 'cargo source'. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system. 
+* `update` Update to the next mission route destination, once all missions in current system are completed. Takes a system name as an optional secondary argument. If set, the resulting route shall be plotted relative to the specified star system rather than relative to the current star system.
+
 Common usage of this is to provide destination/route details, dependent on the 'routetype', for example:
 
     {RouteDetails("cancel")}
@@ -429,25 +445,25 @@ Common usage of this is to provide destination/route details, dependent on the '
 
 Upon success of the query, a 'Route details' event is triggered, providing a following event data:
 
-  * `routetype` Type of route query (see above).
-  * `destination` Destination system.
-  * `distance` Destination distance
-  * `route` '_' Delimited system(s) list, depending on route type:
-    * `most` Other systems with most number of missions.
-    * `route` Missions route list
-    * `source` Other systems designated as a source for missions.
-  * `count` Count of missions, systems, or expiry seconds, etc, depending on route type:
-    * `expiring` Expiry seconds.
-    * `farthest` Missions in the system.
-    * `most` Number of most missions.
-    * `nearest` Missions in the system.
-    * `route` Systems in the route.
-    * `scoop` Number if scoopable stars found, within search radius.
-    * `source` Number of source systems.
-    * `update` Remaining systems in the route.
-  * `routedistance` Remaining distance of the route (multiple or single), with the following exceptions:
-      * `scoop` Distance of the search radius.
-  * `missionids` Mission ID(s) associated with the destination system.
+* `routetype` Type of route query (see above).
+* `destination` Destination system.
+* `distance` Destination distance
+* `route` '_' Delimited system(s) list, depending on route type:
+  * `most` Other systems with most number of missions.
+  * `route` Missions route list
+  * `source` Other systems designated as a source for missions.
+* `count` Count of missions, systems, or expiry seconds, etc, depending on route type:
+  * `expiring` Expiry seconds.
+  * `farthest` Missions in the system.
+  * `most` Number of most missions.
+  * `nearest` Missions in the system.
+  * `route` Systems in the route.
+  * `scoop` Number if scoopable stars found, within search radius.
+  * `source` Number of source systems.
+  * `update` Remaining systems in the route.
+* `routedistance` Remaining distance of the route (multiple or single), with the following exceptions:
+  * `scoop` Distance of the search radius.
+* `missionids` Mission ID(s) associated with the destination system.
 
 ### SecondsSince()
 
@@ -513,7 +529,7 @@ Spacialise() takes one argument: the string of characters to Spacialise.
 
 Common usage of this is to provide a more human-sounding reading of a string of letters that are not a part of known word:
 
-   Star luminosity class: {Spacialise(event.luminosityclass)}.
+    Star luminosity class: {Spacialise(event.luminosityclass)}.
 
 ### SpeechPitch()
 
@@ -523,10 +539,10 @@ SpeechPitch() takes two mandatory arguments: the text to speak and the pitch at 
 
 Common usage of this is to provide a more human-sounding reading of text with variation in the speech pitch:
 
-   {SpeechPitch('Ok, who added helium to the life support unit?', 'high')}
-   {Pause(1000)}
-   {SpeechPitch('Countering with sodium hexa-flouride.', 'x-low')}
-   Equilibrium restored.
+    {SpeechPitch('Ok, who added helium to the life support unit?', 'high')}
+    {Pause(1000)}
+    {SpeechPitch('Countering with sodium hexa-flouride.', 'x-low')}
+    Equilibrium restored.
 
 ### SpeechRate()
 
@@ -536,21 +552,21 @@ SpeechRate() takes two mandatory arguments: the text to speak and the speech rat
 
 Common usage of this is to provide a more human-sounding reading of text with variation in the speech rate:
 
-   {SpeechRate('The quick brown fox', 'x-slow')}
-   {SpeechRate('jumped over the lazy dog', 'fast')}.
+    {SpeechRate('The quick brown fox', 'x-slow')}
+    {SpeechRate('jumped over the lazy dog', 'fast')}.
 
 ### SpeechVolume()
 
 This function allows you to dynamically adjust the volume of the spoken speech. This function uses SSML tags.
 
-##### Please take care with decibel values. If accidentally you blow out your speakers, that's totally on you. 
+##### Please take care with decibel values. If you accidentally blow out your speakers, that's totally on you. 
 SpeechRate() takes two mandatory arguments: the text to speak and the valume at which to speak it (legal values for the speech volume include "silent", "x-soft", "soft", "medium", "loud", "x-loud", "default", as well as relative decibel values like "-6dB").
 A value of "+0dB" means no change of volume, "+6dB" means approximately twice the current amplitude, "-6dB" means approximately half the current amplitude.
 
 Common usage of this is to provide a more human-sounding reading of text with variation in speech volume:
 
-   {SpeechVolume('The quick brown fox', 'loud')}
-   {SpeechVolume('jumped over the lazy dog', 'x-soft')}.
+    {SpeechVolume('The quick brown fox', 'loud')}
+    {SpeechVolume('jumped over the lazy dog', 'x-soft')}.
 
 ### StartsWithVowel()
 
@@ -559,8 +575,8 @@ This function returns true or false depending on whether the first letter in a s
 StartsWithVowel() takes one argument: the string that may or may not start with a vowel.
 
 Common usage of this is to select the word that should proceed the string (e.g. **a** Adaptive Encryptors Capture vs **an** Adaptive Encryptors Capture).
-   
-   {if StartsWithVowel(event.name): an |else: a } {event.name}
+               
+    {if StartsWithVowel(event.name): an |else: a } {event.name}
 
 ### StateDetails()
 
@@ -609,13 +625,35 @@ Common usage of this is to provide further information about your rating, for ex
 
     You have been promoted {TradeRatingDetails("Peddler").rank} times.
 
-### Transmit() 
- 
-This function allows you to add a radio effect to speech. 
- 
+### TrafficDetails()
+
+This function will provide information on traffic and hostilities in a star system.
+
+TrafficDetails() takes one mandatory argument and one optional argument.
+
+The first mandatory argument is the name of the star system. The second optional argument defines different data sets that are available:
+
+* `traffic` the number of ships that have passed through the star system (this is the default if no second argument is provided)
+* `deaths` the number of ships passing through the star system which have been destroyed
+* `hostility` the percent of ships passing through the star system which have been destroyed
+
+    The returned `Traffic` object contains properties representing various timespans: `day`, `week` and `total`.
+
+Common usage is to provide information about traffic and hostilities within a star system, for example:
+
+    {set trafficDetails to TrafficDetails(system.name)}
+    {if trafficDetails.day > 0: At least {trafficDetails.day} ships have passed through {system.name} today. }
+
+    {set deathDetails to TrafficDetails(system.name, "deaths")}
+    {if deathDetails.week > 0: At least {deathDetails.week} ships have been destroyed in {system.name} this week. }
+
+### Transmit()
+
+This function allows you to add a radio effect to speech.
+
 Transmit() takes one argument: the text to speak. For example: 
- 
-{Transmit("{ShipName()} returning from orbit.")} 
+             
+    {Transmit("{ShipName()} returning from orbit.")}
 
 ### Voice()
 
@@ -623,8 +661,8 @@ This function allows you to include a different voice in your script than then o
 
 Voice() takes two mandatory arguments: the text to speak and the voice to speak it (legal values for the voice should match one of the voices listed by EDDI's `Text-to-Speech` tab."). For Example:
 
-{Voice("Now I can speak", "Microsoft Zira Desktop")}
-{Voice("And I can listen", "Microsoft David Desktop")}
+    {Voice("Now I can speak", "Microsoft Zira Desktop")}
+    {Voice("And I can listen", "Microsoft David Desktop")}
 
 ### VoiceDetails()
 
@@ -638,5 +676,6 @@ With zero arguments, the function returns a list of `VoiceDetail` objects. For e
 
 With one argument, the function returns a single `VoiceDetail` object. For example:
 
-{VoiceDetails("Microsoft Zira Desktop").culturename}
-{VoiceDetails("Microsoft Zira Desktop").gender}
+    {VoiceDetails("Microsoft Zira Desktop").culturename}
+    {VoiceDetails("Microsoft Zira Desktop").gender}
+

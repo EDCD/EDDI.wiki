@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI settle
   * `{DEC:EDDI settlement approached longitude}` The longitude coordinate of the settlement (if given)
   * `{TXT:EDDI settlement approached name}` The name of the settlement
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

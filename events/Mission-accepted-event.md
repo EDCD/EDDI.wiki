@@ -69,3 +69,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{TXT:EDDI mission accepted targettype}` Type of the target of the mission (if applicable)
   * `{BOOL:EDDI mission accepted wing}` True if the mission allows wing-mates
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

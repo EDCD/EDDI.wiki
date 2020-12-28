@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI repair
   * `{DEC:EDDI repair drone corrosion}` The amount of corrosion damage repaired
   * `{DEC:EDDI repair drone hull}` The amount of damage repaired in the ship's hull
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

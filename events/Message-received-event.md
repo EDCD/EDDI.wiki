@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI messag
   * `{BOOL:EDDI message received player}` True if the sender is a player
   * `{TXT:EDDI message received source}` The source of the transmission
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

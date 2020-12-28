@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI data s
 
   * `{TXT:EDDI data scanned datalinktype}` The type of Data Link scanned
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

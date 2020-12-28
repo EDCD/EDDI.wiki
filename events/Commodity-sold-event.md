@@ -30,3 +30,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
   * `{DEC:EDDI commodity sold profit}` The number of credits profit per unit of the commodity sold
   * `{BOOL:EDDI commodity sold stolen}` True if the commodity was stolen
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

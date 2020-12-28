@@ -16,3 +16,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
   * `{TXT:EDDI modules stored ship}` The ship from which the modules were stored
   * `{INT:EDDI modules stored shipid}` The ID of the ship from which the module were stored
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

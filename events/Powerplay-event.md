@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI powerp
   * `{INT:EDDI powerplay timepledgeddays}` The amount of time that you've been pledged, in days
   * `{DEC:EDDI powerplay timepledgedweeks}` The amount of time that you've been pledged, in weeks
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

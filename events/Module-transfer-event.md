@@ -20,3 +20,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
   * `{DEC:EDDI module transfer transfercost}` The cost for the module transfer
   * `{DEC:EDDI module transfer transfertime}` The time until the module arrives (in seconds)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

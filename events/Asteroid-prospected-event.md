@@ -17,3 +17,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI astero
   * `{TXT:EDDI asteroid prospected motherlode}` The asteroid's motherlode (if any)
   * `{DEC:EDDI asteroid prospected remaining}` The percentage of the asteroid's contents which remain available for surface mining
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

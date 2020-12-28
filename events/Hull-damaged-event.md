@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI hull d
   * `{BOOL:EDDI hull damaged piloted}` True if the vehicle receiving damage is piloted by the player
   * `{TXT:EDDI hull damaged vehicle}` The vehicle that has been damaged (Ship, SRV, Fighter)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

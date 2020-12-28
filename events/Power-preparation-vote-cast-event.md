@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
   * `{TXT:EDDI power preparation vote cast power}` The name of the power for which the commander is voting
   * `{TXT:EDDI power preparation vote cast system}` The name of the system for which the commander voted (might be missing due to journal bug)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

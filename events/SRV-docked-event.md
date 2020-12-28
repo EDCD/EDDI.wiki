@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI srv do
 
   * `{INT:EDDI srv docked id}` The srv's id
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

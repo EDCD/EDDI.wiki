@@ -29,3 +29,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI route 
   * `{TXT:EDDI route details station}` The destination station, if applicable
   * `{TXT:EDDI route details system}` The destination system
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

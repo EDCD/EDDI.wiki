@@ -24,3 +24,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI engine
   * `{TXT:EDDI engineer contributed engineer}` The name of the engineer with whom you have progressed
   * `{INT:EDDI engineer contributed total}` The current total contribution made to that engineer
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

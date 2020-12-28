@@ -14,3 +14,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI data v
   * `{DEC:EDDI data voucher redeemed amount}` The amount rewarded (after any broker fees)
   * `{DEC:EDDI data voucher redeemed brokerpercentage}` Broker precentage fee (if paid via a Broker)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

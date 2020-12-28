@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI datali
 
   * `{TXT:EDDI datalink message message}` Datalink message
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

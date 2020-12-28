@@ -24,3 +24,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{TXT:EDDI mission redirected olddestinationstation}` The old destination station for the mission
   * `{TXT:EDDI mission redirected olddestinationsystem}` The old destination system for the mission
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -55,3 +55,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI docked
   * `{TXT:EDDI docked system}` The system at which the commander has docked
   * `{BOOL:EDDI docked wanted}` True if landing at a station where you are wanted
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

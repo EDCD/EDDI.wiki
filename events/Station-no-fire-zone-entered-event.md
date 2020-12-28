@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI statio
 
   * `{BOOL:EDDI station no fire zone entered weaponsdeployed}` True if the ship's weapons are deployed when entering the zone
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

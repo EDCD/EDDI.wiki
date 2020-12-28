@@ -51,3 +51,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{INT:EDDI mission completed rewardMaterialAmount}` The amount of the material reward (if applicable)
   * `{TXT:EDDI mission completed rewardPermit}` The permit reward name (if applicable)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship d
   * `{TXT:EDDI ship delivered ship}` The ship that was delivered
   * `{INT:EDDI ship delivered shipid}` The ID of the ship that was delivered
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

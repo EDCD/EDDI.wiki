@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI hardpo
 
   * `{BOOL:EDDI hardpoints deployed}` A boolean value. True if you hardpoints are deployed.
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

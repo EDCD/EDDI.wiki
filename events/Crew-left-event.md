@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew l
 
   * `{TXT:EDDI crew left captain}` The name of the captain of the crew you have left
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

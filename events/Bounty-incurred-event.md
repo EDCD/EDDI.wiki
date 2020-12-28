@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
   * `{TXT:EDDI bounty incurred faction}` The name of the faction issuing the bounty
   * `{TXT:EDDI bounty incurred victim}` The name of the victim of the crime
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

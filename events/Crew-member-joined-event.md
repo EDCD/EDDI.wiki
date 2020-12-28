@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew m
 
   * `{TXT:EDDI crew member joined crew}` The name of the crew member who joined
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

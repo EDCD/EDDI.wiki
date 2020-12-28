@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew p
   * `{DEC:EDDI crew promotion crewid}` The ID of the crewmember promoted
   * `{TXT:EDDI crew promotion name}` The name of the crewmember promoted
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

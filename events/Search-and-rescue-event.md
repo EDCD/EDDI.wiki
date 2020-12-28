@@ -17,3 +17,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI search
   * `{TXT:EDDI search and rescue localizedcommodityname}` The localized name of the commodity recovered
   * `{DEC:EDDI search and rescue reward}` The monetary reward for completing the search and rescue
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

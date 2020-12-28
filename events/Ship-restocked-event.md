@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 
   * `{DEC:EDDI ship restocked price}` The price of restocking
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -28,3 +28,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI modifi
   * `{TXT:EDDI modification crafted module}` The module being crafted
   * `{DEC:EDDI modification crafted quality}` The progression of the blueprint at the current level, expressed as a percentage
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

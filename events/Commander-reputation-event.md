@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{DEC:EDDI commander reputation federation}` The percentage progress of the commander's federation superpower reputation
   * `{DEC:EDDI commander reputation independent}` The percentage progress of the commander's independent faction reputation
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

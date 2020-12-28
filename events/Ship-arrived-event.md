@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship a
   * `{TXT:EDDI ship arrived system}` The system at which the ship shall arrive
   * `{DEC:EDDI ship arrived time}` The time elapsed during the transfer (in seconds)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

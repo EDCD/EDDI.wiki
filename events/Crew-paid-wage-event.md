@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew p
   * `{DEC:EDDI crew paid wage crewid}` The ID of the crewmember
   * `{TXT:EDDI crew paid wage name}` The name of the crewmember
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

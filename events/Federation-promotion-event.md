@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI federa
   * `{TXT:EDDI federation promotion rank}` The commander's new Federation rank
   * `{INT:EDDI federation promotion rating}` The commander's new Federation rank level / rating (as an integer)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI killed
   * `{TXT:EDDI killed rating}` The combat rating of the player killed
   * `{TXT:EDDI killed victim}` The name of the player killed
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
   * `{DEC:EDDI commodity purchased marketid}` The market ID of the purchased commodity
   * `{INT:EDDI commodity purchased price}` The price paid per unit of the purchased commodity
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

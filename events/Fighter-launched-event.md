@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fighte
   * `{TXT:EDDI fighter launched loadout}` The fighter's loadout
   * `{BOOL:EDDI fighter launched playercontrolled}` True if the fighter is controlled by the player
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

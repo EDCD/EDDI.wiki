@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI near s
   * `{TXT:EDDI near surface shortname}` The short name of the body, less the system name
   * `{TXT:EDDI near surface systemname}` The name of the starsystem
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

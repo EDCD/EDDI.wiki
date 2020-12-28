@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
   * `{TXT:EDDI commodity ejected commodity}` The name of the commodity ejected
   * `{DEC:EDDI commodity ejected missionid}` ID of the mission-related commodity, if applicable
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

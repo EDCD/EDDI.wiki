@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship s
   * `{INT:EDDI ship sold on rebuy shipid}` The ID of the ship that was sold
   * `{TXT:EDDI ship sold on rebuy system}` The system where the ship was sold
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

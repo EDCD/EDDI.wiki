@@ -131,3 +131,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI star s
   * `{DEC:EDDI star scanned tilt}` Axial tilt for the star, in degrees (only available if DSS equipped)
   * `{DEC:EDDI star scanned tiltprobability}` The cumulative probability describing the star's orbital tilt, relative to other stars of the same stellar class
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

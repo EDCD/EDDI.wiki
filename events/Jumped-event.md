@@ -64,3 +64,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jumped
   * `{DEC:EDDI jumped y}` The Y co-ordinate of the system to which the commander has jumped
   * `{DEC:EDDI jumped z}` The Z co-ordinate of the system to which the commander has jumped
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

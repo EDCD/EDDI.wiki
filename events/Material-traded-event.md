@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
   * `{INT:EDDI material traded received_quantity}` The amount of the material gained in the trade
   * `{TXT:EDDI material traded tradertype}` The type of material trader for the trade
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

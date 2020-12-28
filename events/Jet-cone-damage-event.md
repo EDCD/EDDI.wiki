@@ -11,3 +11,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jet co
 
   * `{TXT:EDDI jet cone damage modulename}` the name of the module that was damaged
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

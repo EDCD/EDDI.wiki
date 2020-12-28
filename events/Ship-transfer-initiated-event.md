@@ -24,3 +24,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship t
   * `{TXT:EDDI ship transfer initiated system}` The system from which the ship is being transferred
   * `{DEC:EDDI ship transfer initiated time}` The time in seconds to complete transferring the ship
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -11,3 +11,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 
   * `{TXT:EDDI power voucher received power}` The name of the power against which this commander is turning in the vouchers
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

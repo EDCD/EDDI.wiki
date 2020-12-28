@@ -13,3 +13,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 
   * `{DEC:EDDI ship repaired price}` The price of the repair
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

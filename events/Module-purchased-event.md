@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
   * `{INT:EDDI module purchased shipid}` The ID of the ship for which the module was purchased
   * `{TXT:EDDI module purchased slot}` The outfitting slot
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

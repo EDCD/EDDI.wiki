@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
   * `{TXT:EDDI ship renamed ship}` The model of the ship that was renamed
   * `{INT:EDDI ship renamed shipid}` The ID of the ship that was renamed
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

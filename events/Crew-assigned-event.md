@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew a
   * `{TXT:EDDI crew assigned name}` The name of the crewmember being assigned
   * `{TXT:EDDI crew assigned role}` The role to which the crewmember is being assigned
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

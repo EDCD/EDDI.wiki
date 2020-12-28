@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
   * `{INT:EDDI cargo wingupdate totaltodeliver}` The total amount of cargo to deliver to complete the mission
   * `{TXT:EDDI cargo wingupdate updatetype}` The update type. 'Collect' or 'Deliver'
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

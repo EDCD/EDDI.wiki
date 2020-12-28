@@ -14,3 +14,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bond r
   * `{DEC:EDDI bond redeemed amount}` The amount rewarded (after any broker fees)
   * `{DEC:EDDI bond redeemed brokerpercentage}` Broker precentage fee (if paid via a Broker)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

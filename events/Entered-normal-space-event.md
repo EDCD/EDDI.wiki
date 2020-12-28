@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
   * `{TXT:EDDI entered normal space bodytype}` The type of the nearest body to the commander when entering normal space
   * `{TXT:EDDI entered normal space systemname}` The system at which the commander has entered normal space
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

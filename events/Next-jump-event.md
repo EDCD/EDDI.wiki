@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI next j
   * `{TXT:EDDI next jump starclass}` The primary star's class
   * `{TXT:EDDI next jump system}` The name of the destination system
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

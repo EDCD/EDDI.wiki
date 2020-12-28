@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bond a
   * `{DEC:EDDI bond awarded reward}` The number of credits received
   * `{TXT:EDDI bond awarded victimfaction}` The name of the faction whose ship you destroyed
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

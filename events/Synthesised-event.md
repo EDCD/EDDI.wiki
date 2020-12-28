@@ -11,3 +11,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI synthe
 
   * `{TXT:EDDI synthesised synthesis}` The thing that has been synthesised
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

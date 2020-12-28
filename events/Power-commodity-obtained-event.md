@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
   * `{TXT:EDDI power commodity obtained commodity}` The name of the commodity the commander is obtaining
   * `{TXT:EDDI power commodity obtained power}` The name of the power for which the commander is obtaining the commodity
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

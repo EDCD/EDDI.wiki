@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fine p
   * `{TXT:EDDI fine paid faction}` The faction to which the fine was paid (if the payment does not cover all current fines)
   * `{INT:EDDI fine paid shipid}` The ship id of the ship associated with the fine
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

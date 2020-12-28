@@ -42,3 +42,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship t
   * `{DEC:EDDI ship targeted subsystemhealth}` The health of the subsystem targeted
   * `{BOOL:EDDI ship targeted targetlocked}` True when a ship has been targeted. False when a target has been lost/deselected
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

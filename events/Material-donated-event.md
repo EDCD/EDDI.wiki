@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
   * `{INT:EDDI material donated amount}` The amount of the donated material
   * `{TXT:EDDI material donated name}` The name of the donated material
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

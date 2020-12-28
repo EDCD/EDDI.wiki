@@ -42,3 +42,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{BOOL:EDDI commander continued startdead}` True if the commander is starting dead / at the rebuy screen
   * `{BOOL:EDDI commander continued startlanded}` True if the commander is starting landed
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI squadr
   * `{TXT:EDDI squadron status name}` The squadron name
   * `{TXT:EDDI squadron status status}` The squadron status (`applied`, `created`, `disbanded`, `invited`, `joined`, `kicked`, `left`)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

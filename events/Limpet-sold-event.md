@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI limpet
   * `{INT:EDDI limpet sold amount}` The amount of limpets sold
   * `{DEC:EDDI limpet sold price}` The price obtained per limpet
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

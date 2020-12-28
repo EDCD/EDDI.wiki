@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI signal
   * `{INT:EDDI signal detected threatlevel}` The risk posed by the signal source. Higher numbers are more dangerous.
   * `{BOOL:EDDI signal detected unique}` True if this is the first signal of this type detected within the star system
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

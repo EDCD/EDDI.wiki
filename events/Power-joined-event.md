@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 
   * `{TXT:EDDI power joined power}` The name of the power that the commander has joined
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

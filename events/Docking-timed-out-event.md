@@ -14,3 +14,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI dockin
   * `{TXT:EDDI docking timed out station}` The station at which the docking request has timed out
   * `{TXT:EDDI docking timed out stationtype}` The localized model / type of the station at which docking has timed out
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

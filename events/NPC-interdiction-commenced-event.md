@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI npc in
 
   * `{TXT:EDDI npc interdiction commenced by}` Who the interdiction is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

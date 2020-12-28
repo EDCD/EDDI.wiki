@@ -15,3 +15,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI techno
 
   * `{TXT:EDDI technology broker brokertype}` The technology broker's type (e.g. "Human")
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

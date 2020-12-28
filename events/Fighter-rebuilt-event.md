@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fighte
   * `{INT:EDDI fighter rebuilt id}` The fighter's id
   * `{TXT:EDDI fighter rebuilt loadout}` The loadout of the fighter
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

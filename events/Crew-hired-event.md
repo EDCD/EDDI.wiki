@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew h
   * `{TXT:EDDI crew hired name}` The name of the crewmember being hired
   * `{DEC:EDDI crew hired price}` The price of the crewmember being hired
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

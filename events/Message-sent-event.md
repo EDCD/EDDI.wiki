@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI messag
   * `{TXT:EDDI message sent message}` The message
   * `{TXT:EDDI message sent to}` The name of the player to which the message was sent
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

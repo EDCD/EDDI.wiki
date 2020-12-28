@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI npc ca
 
   * `{TXT:EDDI npc cargo scan commenced by}` Who the cargo scan is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

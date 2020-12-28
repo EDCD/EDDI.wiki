@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
   * `{TXT:EDDI carrier cooldown shortname}` The short name of the nearest body, if any, after a successful jump
   * `{TXT:EDDI carrier cooldown systemname}` The name of the system in which the carrier is located after a successful jump
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

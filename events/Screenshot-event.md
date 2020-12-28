@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI screen
   * `{TXT:EDDI screenshot system}` The name of the system where the screenshot was taken
   * `{INT:EDDI screenshot width}` The width in pixels of the screenshot
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

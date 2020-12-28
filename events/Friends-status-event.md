@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI friend
   * `{TXT:EDDI friends status name}` the friend's commander name
   * `{TXT:EDDI friends status status}` Status: one of the following: Requested, Declined, Added, Lost, Offline, Online
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

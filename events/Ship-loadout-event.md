@@ -52,3 +52,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship l
   * `{DEC:EDDI ship loadout unladenmass}` The unladen mass of the ship
   * `{DEC:EDDI ship loadout value}` The total value of the ship (hull + modules)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

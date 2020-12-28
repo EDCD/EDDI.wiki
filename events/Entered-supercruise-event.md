@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
 
   * `{TXT:EDDI entered supercruise system}` The system at which the commander has entered supercruise
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

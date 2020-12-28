@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
   * `{TXT:EDDI power defected frompower}` The name of the power that the commander has defected from
   * `{TXT:EDDI power defected topower}` The name of the power that the commander has defected to
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

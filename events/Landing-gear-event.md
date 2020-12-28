@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI landin
 
   * `{BOOL:EDDI landing gear deployed}` A boolean value. True if your landing gear is deployed.
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

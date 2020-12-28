@@ -135,3 +135,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI body s
   * `{BOOL:EDDI body scanned tidallylocked}` True if the body is tidally locked (only available if DSS equipped)
   * `{DEC:EDDI body scanned tilt}` Axial tilt for the body, in degrees (only available if DSS equipped)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

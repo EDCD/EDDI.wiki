@@ -21,3 +21,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fine i
   * `{DEC:EDDI fine incurred fine}` The number of credits issued as the fine
   * `{TXT:EDDI fine incurred victim}` The name of the victim of the crime
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

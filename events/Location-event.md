@@ -84,3 +84,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
   * `{DEC:EDDI location y}` The Y co-ordinate of the system in which the commander resides
   * `{DEC:EDDI location z}` The Z co-ordinate of the system in which the commander resides
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

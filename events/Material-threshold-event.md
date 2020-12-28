@@ -20,3 +20,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
   * `{TXT:EDDI material threshold level}` The level that has been triggered (Minimum/Desired/Maximum)
   * `{INT:EDDI material threshold limit}` The amount of the limit that has been passed
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

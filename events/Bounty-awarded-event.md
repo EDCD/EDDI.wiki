@@ -20,3 +20,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
   * `{BOOL:EDDI bounty awarded shared}` True if the rewards have been shared with wing-mates
   * `{TXT:EDDI bounty awarded target}` The name of the pilot or ship you destroyed (if applicable)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

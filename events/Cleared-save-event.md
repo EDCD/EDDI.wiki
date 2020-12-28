@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cleare
 
   * `{TXT:EDDI cleared save name}` The name of the player whose save has been cleared
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

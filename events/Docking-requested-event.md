@@ -14,3 +14,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI dockin
   * `{TXT:EDDI docking requested station}` The station at which the commander has requested docking
   * `{TXT:EDDI docking requested stationtype}` The localized model / type of the station at which the commander has requested docking
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

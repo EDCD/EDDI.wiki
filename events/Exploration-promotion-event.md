@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI explor
 
   * `{TXT:EDDI exploration promotion rating}` The commander's new exploration rating
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
   * `{INT:EDDI power salary claimed amount}` The salary claimed
   * `{TXT:EDDI power salary claimed power}` The name of the power for which the commander is claiming salary
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

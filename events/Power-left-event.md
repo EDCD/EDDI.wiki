@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 
   * `{TXT:EDDI power left power}` The name of the power that the commander has left
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

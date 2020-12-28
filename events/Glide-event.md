@@ -18,3 +18,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI glide)
   * `{BOOL:EDDI glide gliding}` The glide status (either true or false, true if entering a glide)
   * `{TXT:EDDI glide systemname}` The system at which the commander is currently located
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

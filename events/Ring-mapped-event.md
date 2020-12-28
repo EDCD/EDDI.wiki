@@ -27,3 +27,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ring m
   * `{TXT:EDDI ring mapped reserves}` The reserve level of the ring that was mapped, if the parent body has already been scanned
   * `{TXT:EDDI ring mapped ringname}` The name of the ring that was mapped
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

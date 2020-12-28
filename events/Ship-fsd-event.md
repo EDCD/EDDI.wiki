@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship f
 
   * `{TXT:EDDI ship fsd fsd_status}` The status of your ship's fsd ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

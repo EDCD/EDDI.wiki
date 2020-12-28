@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
   * `{INT:EDDI power commodity fast tracked amount}` The number of credits spent fast tracking
   * `{TXT:EDDI power commodity fast tracked power}` The name of the power for which the commander is fast tracking the commodity
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

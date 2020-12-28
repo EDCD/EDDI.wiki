@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{TXT:EDDI commander started name}` The name of the new commander
   * `{TXT:EDDI commander started package}` The starting package of the new commander
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

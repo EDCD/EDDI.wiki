@@ -12,3 +12,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI squadr
   * `{TXT:EDDI squadron startup name}` The squadron name
   * `{INT:EDDI squadron startup rank}` The current rank
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

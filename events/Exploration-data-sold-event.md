@@ -17,3 +17,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI explor
   * `{DEC:EDDI exploration data sold reward}` The reward for selling the exploration data
   * `{DEC:EDDI exploration data sold total}` The total credits received (after any wages paid to crew and including for example the 200% bonus if rank 5 with Li Yong Rui)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

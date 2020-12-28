@@ -24,3 +24,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship s
   * `{TXT:EDDI ship swapped storedship}` The ship that was stored as part of the swap
   * `{INT:EDDI ship swapped storedshipid}` The ID of the ship that was stored as part of the swap
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

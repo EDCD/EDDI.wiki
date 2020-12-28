@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI combat
 
   * `{TXT:EDDI combat promotion rating}` The commander's new combat rating
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

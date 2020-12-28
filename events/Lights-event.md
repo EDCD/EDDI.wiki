@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI lights
 
   * `{BOOL:EDDI lights lightson}` A boolean value. True if your lights are on.
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

@@ -9,3 +9,6 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI astero
 
   * `{TXT:EDDI asteroid cracked bodyname}` The name of the nearest body (normally the ring where the asteroid was found)
 
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+
