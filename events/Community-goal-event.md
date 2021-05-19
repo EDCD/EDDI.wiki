@@ -1,38 +1,60 @@
-Triggered when checking the status of a community goal.
+Triggered when the status of a community goal changes.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
-  * `cgid` the unique id of the goal (this is a list containing values for all active goals)
+  * `updates` a list of objects with sub-properties "type" (either "Tier" or "Percentile") and direction (either "Increase" or "Decrease")
 
-  * `name` The description of the goal (this is a list containing values for all active goals)
+  * `cgid` the unique id of the goal
 
-  * `system` The system where the goal is located (this is a list containing values for all active goals)
+  * `name` The description of the goal
 
-  * `station` The station where the goal is located (this is a list containing values for all active goals)
+  * `system` The star system where the goal is located
 
-  * `expiry` The expiration time for the goal in seconds (this is a list containing values for all active goals)
+  * `station` The station where the goal is located
 
-  * `iscomplete` The completion status of the goal (true/false) (this is a list containing values for all active goals)
+  * `expiry` The expiration time for the goal in seconds
 
-  * `total` The community's current total contributions (this is a list containing values for all active goals)
+  * `iscomplete` The completion status of the goal (true/false)
 
-  * `contribution` The commander's contribution (this is a list containing values for all active goals)
+  * `total` The community's current total contributions
 
-  * `contributors` The number of commanders participating (this is a list containing values for all active goals)
+  * `contribution` The commander's contribution
 
-  * `percentileband` the commander's current rewards percentile (this is a list containing values for all active goals)
+  * `contributors` The number of commanders participating
 
-  * `topranksize` The number of commanders in the top rank (only for goals with a fixed size top rank) (this is a list containing values for all active goals)
+  * `percentileband` the commander's current rewards percentile
 
-  * `toprank` Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank) (this is a list containing values for all active goals)
+  * `topranksize` The number of commanders in the top rank (only for goals with a fixed size top rank)
 
-  * `tier` The current tier of the goal (only once the 1st tier is reached) (this is a list containing values for all active goals)
+  * `toprank` Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank)
 
-  * `tierreward` The reward on offer for the current tier (this is a list containing values for all active goals)
+  * `tier` The current tier of the goal (only once the 1st tier is reached)
+
+  * `tierreward` The reward on offer for the current tier
+
+  * `toptier` The top tier of the goal
+
+  * `toptierreward` The reward on offer for the top tier
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI community goal)). The event information can be accessed using the following VoiceAttack variables
 
 
+  * `{DEC:EDDI community goal cgid}` the unique id of the goal
+  * `{DEC:EDDI community goal contribution}` The commander's contribution
+  * `{INT:EDDI community goal contributors}` The number of commanders participating
+  * `{DEC:EDDI community goal expiry}` The expiration time for the goal in seconds
+  * `{BOOL:EDDI community goal iscomplete}` The completion status of the goal (true/false)
+  * `{TXT:EDDI community goal name}` The description of the goal
+  * `{INT:EDDI community goal percentileband}` the commander's current rewards percentile
+  * `{TXT:EDDI community goal station}` The station where the goal is located
+  * `{TXT:EDDI community goal system}` The star system where the goal is located
+  * `{INT:EDDI community goal tier}` The current tier of the goal (only once the 1st tier is reached)
+  * `{DEC:EDDI community goal tierreward}` The reward on offer for the current tier
+  * `{BOOL:EDDI community goal toprank}` Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank)
+  * `{INT:EDDI community goal topranksize}` The number of commanders in the top rank (only for goals with a fixed size top rank)
+  * `{INT:EDDI community goal toptier}` The top tier of the goal
+  * `{TXT:EDDI community goal toptierreward}` The reward on offer for the top tier
+  * `{DEC:EDDI community goal total}` The community's current total contributions
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

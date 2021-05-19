@@ -13,8 +13,9 @@ Details of the objects available are as follows:
 Information on game state is available at the top level i.e. these values can be accessed directly.
 
     - `environment` the commander's current environment.  Can be one of "Docked", "Landed", "Normal space", "Supercruise" or "Witch space"
-    - `horizons` true when the game version is 'Horizons'
-    - `vehicle` the vehicle that is under the commander's control.  Can be one of "Ship", "SRV" or "Fighter"
+    - `horizons` true when the game version includes 'Horizons' content
+    - `odyssey` true when the game version includes 'Odyssey' content
+    - `vehicle` the vehicle that is under the commander's control.  Can be one of "Ship", "SRV", "Fighter", "Taxi", "Multicrew", or "On Foot"
 
 ## EDDI states
 
@@ -56,6 +57,8 @@ Any values might be missing, depending on EDDI's configuration.
 An engineer object
 
     - `name` the name of the engineer
+    - `systemname` the name of the star system at which the engineer resides
+    - `stationname` the name of the station at which the engineer resides
     - `rank` the rank of your relationship with the engineer
     - `stage` the current stage of your relations with the engineer (e.g. Invited/Known/Unlocked/Barred)
     - `rankprogress` the percentage towards your next rank with the engineer
@@ -471,6 +474,8 @@ Any values might be missing, depending on EDDI's configuration and the informati
     - `isgold` true if bodies in this starsystem contain all elements available from surface prospecting
     - `estimatedvalue` the estimated exploration value of the starsystem (includes bonuses for fully scanning and mapping)
     - `totalbodies` the total number of discoverable bodies within the system (only available after a discovery scan)
+    - `scannedbodies` the total number of bodies you have scanned within the system
+    - `mappedbodies` the total number of bodies you have mapped within the system
     - `scoopable` true if a fuel scoop equipped ship can refuel at at least one star in this starsystem
 
 #### Last starsystem
@@ -717,7 +722,7 @@ Information about your current status is available under the `status` object.
 
 Any values might be missing, depending on EDDI's configuration.
 
-    - `vehicle` the vehicle that is under the commander's control.  Can be one of "Ship", "SRV" or "Fighter"
+    - `vehicle` the vehicle that is under the commander's control.  Can be one of "Ship", "SRV", "Fighter", "On Foot", "Taxi", and "Multicrew"
     - `being_interdicted` a boolean value indicating whether the commander is currently being interdicted
     - `in_danger` a boolean value indicating whether the commander is currently in danger
     - `near_surface` a boolean value indicating whether the commander is near a landable surface (within it's gravity well)
@@ -779,8 +784,14 @@ Any values might be missing, depending on EDDI's configuration.
     - `bodyname` the name of the current body (if landed or in an srv)
     - `planetradius` the radius of the current body (if landed or in an srv)
     - `altitude_from_average_radius` true if the altitude is computed relative to the average radius (which is used at higher altitudes) rather than surface directly below the srv
-    - `hyperspace` true if jumping between star systems
+    - `hyperspace` true if jumping between star systems.
     - `srv_highbeam` true if the lights in your SRV are set to the high beam mode.
+    - `on_foot_in_station` true if you've disembarked at a station.
+    - `on_foot_on_planet` true if you've disembarked on a planet surface.
+    - `true` if you are on foot and aiming through a scope.
+    - `low_oxygen` true if you are on foot and oxygen is running low.
+    - `low_health` true if you are on foot and health is running low.
+    - `on_foot_temperature` the environment temperature when on foot. May be one of "very cold", "cold", "temperate", "hot", or "very hot".
 
 ---
 ## Traffic

@@ -9,6 +9,9 @@ Triggered when you break up a 'Motherlode' asteroid for mining.
 ## [Asteroid prospected](Asteroid-prospected-event)
 Triggered when using a prospecting drone.
 
+## [Backpack materials](Backpack-materials-event)
+Lists the contents of your backpack when you disembark.
+
 ## [Body mapped](Body-mapped-event)
 Triggered after mapping a body with the Surface Area Analysis scanner.
 
@@ -21,6 +24,9 @@ Triggered when you are awarded a combat bond.
 ## [Bond redeemed](Bond-redeemed-event)
 Triggered when you redeem a combat bond.
 
+## [Book transport](Book-transport-event)
+Triggered when booking a taxi or deployment for on foot combat.
+
 ## [Bounty awarded](Bounty-awarded-event)
 Triggered when you are awarded a bounty.
 
@@ -32,6 +38,9 @@ Triggered when you pay a bounty.
 
 ## [Bounty redeemed](Bounty-redeemed-event)
 Triggered when you redeem a bounty voucher.
+
+## [Cancel transport](Cancel-transport-event)
+Triggered when canceling a taxi or deployment for on foot combat.
 
 ## [Cargo](Cargo-event)
 Triggered when a vehicle cargo inventory is updated.
@@ -106,7 +115,10 @@ Triggered when you refine a commodity from the refinery.
 Triggered when you sell a commodity to the markets.
 
 ## [Community goal](Community-goal-event)
-Triggered when checking the status of a community goal.
+Triggered when the status of a community goal changes.
+
+## [Community goals](Community-goals-event)
+Triggered when checking the status of community goals.
 
 ## [Controlling fighter](Controlling-fighter-event)
 Triggered when you switch control from your ship to your fighter.
@@ -171,6 +183,9 @@ Triggered when you have died.
 ## [Discovery scan](Discovery-scan-event)
 Triggered when performing a full system scan (honk).
 
+## [Disembark](Disembark-event)
+Triggered when you transition from a ship or SRV to on foot.
+
 ## [Docked](Docked-event)
 Triggered when your ship docks at a station or outpost.
 
@@ -188,6 +203,9 @@ Triggered when your ship requests docking at a station or outpost.
 
 ## [Docking timed out](Docking-timed-out-event)
 Triggered when your docking request times out.
+
+## [Embark](Embark-event)
+Triggered when you transition from on foot to a ship or SRV.
 
 ## [Empire promotion](Empire-promotion-event)
 Triggered when your rank increases with the Empire.
@@ -338,6 +356,9 @@ Triggered when you receive a message.
 
 ## [Message sent](Message-sent-event)
 Triggered when you send a message.
+
+## [Micro resources purchased](Micro-resources-purchased-event)
+Triggered when you buy micro resources.
 
 ## [Mission abandoned](Mission-abandoned-event)
 Triggered when you abandon a mission.

@@ -4,7 +4,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commander` The commander's name
 
-  * `horizons` The game version is 'Horizons'
+  * `horizons` The game version includes the 'Horizons' DLC
+
+  * `odyssey` The game version includes the 'Odyssey' DLC
 
   * `ship` The commander's ship
 
@@ -34,11 +36,12 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
   * `{DEC:EDDI commander continued fuel}` The current fuel level of the commander's vehicle
   * `{DEC:EDDI commander continued fuelcapacity}` The total fuel capacity of the commander's vehicle
   * `{TXT:EDDI commander continued group}` The name of the group (only if mode == Group)
-  * `{BOOL:EDDI commander continued horizons}` The game version is 'Horizons'
+  * `{BOOL:EDDI commander continued horizons}` The game version includes the 'Horizons' DLC
   * `{DEC:EDDI commander continued loan}` The current loan the commander has
   * `{TXT:EDDI commander continued mode}` The game mode (Open, Group or Solo)
+  * `{BOOL:EDDI commander continued odyssey}` The game version includes the 'Odyssey' DLC
   * `{TXT:EDDI commander continued ship}` The commander's ship
-  * `{INT:EDDI commander continued shipid}` The ID of the commander's ship
+  * `{DEC:EDDI commander continued shipid}` The ID of the commander's ship
   * `{BOOL:EDDI commander continued startdead}` True if the commander is starting dead / at the rebuy screen
   * `{BOOL:EDDI commander continued startlanded}` True if the commander is starting landed
 

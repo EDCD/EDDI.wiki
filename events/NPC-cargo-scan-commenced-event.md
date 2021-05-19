@@ -2,12 +2,15 @@ Triggered when a cargo scan on your ship by an NPC is detected.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
 
 
-  * `by` Who the cargo scan is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+  * `by` The localized source of the cargo scan (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+
+  * `by_invariant` The invariant source of the cargo scan (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI npc cargo scan commenced)). The event information can be accessed using the following VoiceAttack variables
 
 
-  * `{TXT:EDDI npc cargo scan commenced by}` Who the cargo scan is by (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+  * `{TXT:EDDI npc cargo scan commenced by}` The localized source of the cargo scan (Pirate, Military, Bounty hunter, Cargo hunter, etc)
+  * `{TXT:EDDI npc cargo scan commenced by_invariant}` The invariant source of the cargo scan (Pirate, Military, Bounty hunter, Cargo hunter, etc)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

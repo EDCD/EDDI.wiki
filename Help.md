@@ -139,9 +139,9 @@ Common usage of this is to provide further information about your rating, for ex
 
 ### EngineerDetails()
 
-This function will provide full information for an Engineer given its name (including current progress information if you are in game).
+This function will provide full information for an Engineer given either the engineer's name or the star system where the engineer resides (including current progress information if you are in game).
 
-EngineerDetails() takes a single argument of the engineer for which you want more information and returns an Engineer object.
+EngineerDetails() takes a single argument of either the engineer's name for which you want more information or the star system where the engineer resides. It returns an Engineer object.
 
 ### ExplorationRatingDetails()
 
@@ -499,7 +499,11 @@ This function will provide your ship's callsign in the same way that Elite provi
 
 ShipCallsign() takes an optional ship ID for which to provide the callsign. If no argument is supplied then it provides the callsign for your current ship.
 
-This will only work if EDDI is connected to the Frontier API.
+ShipCallsign() takes an optional second argument to permit variations in callsign format. If no second argument is provided then it will provide a callsign from the ship manufacturer and the commander name. Variations are specified in integer format, as follows:
+- 1: a callsign from the ship manufacturer and the ship name.
+- 2: a callsign from the ship manufacturer and the ship id.
+
+This works best if EDDI is connected to the Frontier API.
 
 ### ShipDetails()
 
@@ -518,6 +522,8 @@ This function will provide the name of your ship.
 If you have set up a phonetic name for your ship it will return that, otherwise if you have set up a name for your ship it will return that. The phonetic name uses SSML tags.
 
 ShipName() takes an optional ship ID for which to provide the name. If no argument is supplied then it provides the name for your current ship.
+
+ShipName() also takes an optional ship model. If the optional ship ID is not found then this provides a ship name based on the ship model.
 
 If you have not set up a name for your ship it will just return "your ship".
 
