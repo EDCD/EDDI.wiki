@@ -1,0 +1,20 @@
+Triggered when you buy a space suit.
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+
+  * `suit` The name of the space suit
+
+  * `suit_invariant` The invariant name of the space suit
+
+  * `price` The price paid for the space suit
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI suit purchased)). The event information can be accessed using the following VoiceAttack variables
+
+
+  * `{INT:EDDI suit purchased price}` The price paid for the space suit
+  * `{TXT:EDDI suit purchased suit}` The name of the space suit
+  * `{TXT:EDDI suit purchased suit_invariant}` The invariant name of the space suit
+
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

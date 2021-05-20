@@ -612,6 +612,9 @@ Triggered when the `Outfitting` screen is opened, providing a list of all stored
 ## [Stored ships](Stored-ships-event)
 Triggered when the `Shipyard` screen is opened, providing a list of all stored ships.
 
+## [Suit purchased](Suit-purchased-event)
+Triggered when you buy a space suit.
+
 ## [Surface signals detected](Surface-signals-detected-event)
 Triggered when surface signal sources are detected.
 
