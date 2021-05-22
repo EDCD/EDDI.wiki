@@ -78,9 +78,6 @@ Triggered when you clear your save.
 ## [Cockpit breached](Cockpit-breached-event)
 Triggered when your ship's cockpit is broken.
 
-## [Combat promotion](Combat-promotion-event)
-Triggered when your combat rank increases.
-
 ## [Commander continued](Commander-continued-event)
 Triggered when you continue an existing game.
 
@@ -89,6 +86,9 @@ Triggered at the very beginning of loading a game.
 
 ## [Commander progress](Commander-progress-event)
 Triggered when your progress is reported.
+
+## [Commander promotion](Commander-promotion-event)
+Triggered when one of your commander ranks increases.
 
 ## [Commander ratings](Commander-ratings-event)
 Triggered when your ratings are reported.
@@ -207,9 +207,6 @@ Triggered when your docking request times out.
 ## [Embark](Embark-event)
 Triggered when you transition from on foot to a ship or SRV.
 
-## [Empire promotion](Empire-promotion-event)
-Triggered when your rank increases with the Empire.
-
 ## [Engineer contributed](Engineer-contributed-event)
 Triggered when contributing resources to an engineer in exchange for access.
 
@@ -233,12 +230,6 @@ Triggered when you purchase exploration data.
 
 ## [Exploration data sold](Exploration-data-sold-event)
 Triggered when you sell exploration data.
-
-## [Exploration promotion](Exploration-promotion-event)
-Triggered when your exploration rank increases.
-
-## [Federation promotion](Federation-promotion-event)
-Triggered when your rank increases with the Federation.
 
 ## [Fighter docked](Fighter-docked-event)
 Triggered when you dock a fighter with your ship.
@@ -638,9 +629,6 @@ Triggered when your ship touches down on a planet's surface.
 
 ## [Trade data purchased](Trade-data-purchased-event)
 Triggered when you purchase trade data.
-
-## [Trade promotion](Trade-promotion-event)
-Triggered when your trade rank increases.
 
 ## [Trade voucher redeemed](Trade-voucher-redeemed-event)
 Triggered when you redeem a trade voucher.
