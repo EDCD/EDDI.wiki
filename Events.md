@@ -9,8 +9,11 @@ Triggered when you break up a 'Motherlode' asteroid for mining.
 ## [Asteroid prospected](Asteroid-prospected-event)
 Triggered when using a prospecting drone.
 
-## [Backpack materials](Backpack-materials-event)
+## [Backpack](Backpack-event)
 Lists the contents of your backpack when you disembark.
+
+## [Backpack changed](Backpack-changed-event)
+Triggered when there is any change to the contents of the suit backpack.
 
 ## [Body mapped](Body-mapped-event)
 Triggered after mapping a body with the Surface Area Analysis scanner.
@@ -203,6 +206,9 @@ Triggered when your ship requests docking at a station or outpost.
 
 ## [Docking timed out](Docking-timed-out-event)
 Triggered when your docking request times out.
+
+## [Dropship deployment](Dropship-deployment-event)
+Triggered when exiting a military dropship at an on-foot conflict zone.
 
 ## [Embark](Embark-event)
 Triggered when you transition from on foot to a ship or SRV.
@@ -512,6 +518,9 @@ Triggered when you interdict another ship.
 
 ## [Ship loadout](Ship-loadout-event)
 Triggered when you obtain the loadout of your ship.
+
+## [Ship locker](Ship-locker-event)
+Triggered when you obtain the contents of your ship's micro-resource materials locker.
 
 ## [Ship purchased](Ship-purchased-event)
 Triggered when you purchase a ship.

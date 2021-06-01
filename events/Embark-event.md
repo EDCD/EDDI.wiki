@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `tosrv` True if embarking to an SRV
 
-  * `totaxi` True if embarking to a taxi transport ship
+  * `totransport` True if embarking to a transport ship (e.g. taxi or dropship)
 
   * `systemname` The name of the star system in which the commander is embarking
 
@@ -34,7 +34,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI embark
   * `{BOOL:EDDI embark tomulticrew}` True if embarking to another player's ship
   * `{BOOL:EDDI embark toship}` True if embarking to your own ship
   * `{BOOL:EDDI embark tosrv}` True if embarking to an SRV
-  * `{BOOL:EDDI embark totaxi}` True if embarking to a taxi transport ship
+  * `{BOOL:EDDI embark totransport}` True if embarking to a transport ship (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

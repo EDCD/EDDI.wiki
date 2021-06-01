@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `fromsrv` True if disembarking from an SRV
 
-  * `fromtaxi` True if disembarking from a taxi transport ship
+  * `fromtransport` True if disembarking from a transport ship (e.g. taxi or dropship)
 
   * `systemname` The name of the star system where the commander is disembarking
 
@@ -29,7 +29,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI disemb
   * `{BOOL:EDDI disembark frommulticrew}` True if disembarking from another player's ship
   * `{BOOL:EDDI disembark fromship}` True if disembarking from your own ship
   * `{BOOL:EDDI disembark fromsrv}` True if disembarking from an SRV
-  * `{BOOL:EDDI disembark fromtaxi}` True if disembarking from a taxi transport ship
+  * `{BOOL:EDDI disembark fromtransport}` True if disembarking from a transport ship (e.g. taxi or dropship)
   * `{BOOL:EDDI disembark onplanet}` True if disembarking to a planet
   * `{BOOL:EDDI disembark onstation}` True if disembarking to a station
   * `{TXT:EDDI disembark station}` The name of the station where the commander is disembarking (if any)

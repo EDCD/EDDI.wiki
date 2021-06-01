@@ -16,7 +16,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   * `commodity` The commodity involved in the mission (if applicable)
 
-  * `amount` The amount of the commodity,  passengers or targets involved in the mission (if applicable)
+  * `microresource` The micro-resource (on foot item) involved in the mission (if applicable)
+
+  * `amount` The amount of the commodity or micro-resource, passengers, or targets involved in the mission (if applicable)
 
   * `wing` True if the mission allows wing-mates
 
@@ -49,7 +51,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 To respond to this event in VoiceAttack, create a command entitled ((EDDI mission accepted)). The event information can be accessed using the following VoiceAttack variables
 
 
-  * `{INT:EDDI mission accepted amount}` The amount of the commodity,  passengers or targets involved in the mission (if applicable)
+  * `{INT:EDDI mission accepted amount}` The amount of the commodity or micro-resource, passengers, or targets involved in the mission (if applicable)
   * `{TXT:EDDI mission accepted commodity}` The commodity involved in the mission (if applicable)
   * `{BOOL:EDDI mission accepted communal}` True if the mission is a community goal
   * `{TXT:EDDI mission accepted destinationstation}` The destination station for the mission (if applicable)
@@ -57,6 +59,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
   * `{TXT:EDDI mission accepted faction}` The faction issuing the mission
   * `{TXT:EDDI mission accepted influence}` The increase in the faction's influence in the system gained when completing this mission, if any
   * `{TXT:EDDI mission accepted localisedname}` The localised name of the mission
+  * `{TXT:EDDI mission accepted microresource}` The micro-resource (on foot item) involved in the mission (if applicable)
   * `{DEC:EDDI mission accepted missionid}` The ID of the mission
   * `{TXT:EDDI mission accepted name}` The name of the mission
   * `{TXT:EDDI mission accepted passengertype}` The type of passengers in the mission (if applicable)
