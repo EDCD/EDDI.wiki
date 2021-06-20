@@ -1,21 +1,53 @@
 Triggered when delivering items to a Search and Rescue contact.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `commodity` The commodity (object) recovered
+  - *{event.amount}*  - The amount of the item recovered
 
-  * `localizedcommodityname` The localized name of the commodity recovered
+  - *{event.commodity}*  - The commodity (object) recovered
 
-  * `amount` The amount of the item recovered
+  - *{event.commodity.avgprice}* 
 
-  * `reward` The monetary reward for completing the search and rescue
+  - *{event.commodity.Category}* 
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI search and rescue)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.commodity.Category.invariantName}* 
+
+  - *{event.commodity.Category.name}* 
+
+  - *{event.commodity.invariantName}* 
+
+  - *{event.commodity.name}* 
+
+  - *{event.commodity.rare}* 
+
+  - *{event.localizedcommodityname}*  - The localized name of the commodity recovered
+
+  - *{event.reward}*  - The monetary reward for completing the search and rescue
 
 
-  * `{INT:EDDI search and rescue amount}` The amount of the item recovered
-  * `{TXT:EDDI search and rescue localizedcommodityname}` The localized name of the commodity recovered
-  * `{DEC:EDDI search and rescue reward}` The monetary reward for completing the search and rescue
+To respond to this event in VoiceAttack, create a command entitled ((EDDI search and rescue)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{INT:EDDI search and rescue amount}*  - The amount of the item recovered
+
+  - *{DEC:EDDI search and rescue commodity avgprice}* 
+
+  - *{TXT:EDDI search and rescue commodity category invariant name}* 
+
+  - *{TXT:EDDI search and rescue commodity category name}* 
+
+  - *{TXT:EDDI search and rescue commodity invariant name}* 
+
+  - *{TXT:EDDI search and rescue commodity name}* 
+
+  - *{BOOL:EDDI search and rescue commodity rare}* 
+
+  - *{TXT:EDDI search and rescue localizedcommodityname}*  - The localized name of the commodity recovered
+
+  - *{DEC:EDDI search and rescue reward}*  - The monetary reward for completing the search and rescue
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

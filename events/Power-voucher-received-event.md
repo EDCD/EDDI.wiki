@@ -1,15 +1,28 @@
 Triggered when a commander turns in combat vouchers against an opposing power.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `power` The name of the power against which this commander is turning in the vouchers
+  - *{event.power}*  - The name of the power against which this commander is turning in the vouchers
 
-  * `systems` The systems for which the commander is turning in the vouchers
+  - *{event.systems}*  - The systems for which the commander is turning in the vouchers
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI power voucher received)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.systems[\<index\>]}* 
 
 
-  * `{TXT:EDDI power voucher received power}` The name of the power against which this commander is turning in the vouchers
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power voucher received)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI power voucher received power}*  - The name of the power against which this commander is turning in the vouchers
+
+  - *{INT:EDDI power voucher received systems}*  - The systems for which the commander is turning in the vouchers
+
+  - *{TXT:EDDI power voucher received systems \<index\>}* 
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

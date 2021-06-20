@@ -1,13 +1,17 @@
 Triggered when you join a power.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `power` The name of the power that the commander has joined
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI power joined)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.power}*  - The name of the power that the commander has joined
 
 
-  * `{TXT:EDDI power joined power}` The name of the power that the commander has joined
+To respond to this event in VoiceAttack, create a command entitled ((EDDI power joined)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI power joined power}*  - The name of the power that the commander has joined
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

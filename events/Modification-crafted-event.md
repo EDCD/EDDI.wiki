@@ -1,32 +1,80 @@
 Triggered when you craft a modification to a module.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `engineer` The name of the engineer crafting the modification
+  - *{event.blueprint}*  - The blueprint being crafted
 
-  * `blueprint` The blueprint being crafted
+  - *{event.commodities}*  - The commodities and quantities used in the crafting (as objects)
 
-  * `module` The module being crafted
+  - *{event.commodities[\<index\>].amount}* 
 
-  * `level` The level of the blueprint being crafted
+  - *{event.commodities[\<index\>].commodity}* 
 
-  * `quality` The progression of the blueprint at the current level, expressed as a percentage
+  - *{event.engineer}*  - The name of the engineer crafting the modification
 
-  * `experimentaleffect` The experimental effect being crafted, if applicable
+  - *{event.experimentaleffect}*  - The experimental effect being crafted, if applicable
 
-  * `materials` The materials and quantities used in the crafting (MaterialAmount object)
+  - *{event.level}*  - The level of the blueprint being crafted
 
-  * `commodities` The commodities and quantities used in the crafting (CommodityAmount object)
+  - *{event.materials}*  - The materials and quantities used in the crafting (as objects)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI modification crafted)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.materials[\<index\>].amount}* 
+
+  - *{event.materials[\<index\>].category}* 
+
+  - *{event.materials[\<index\>].desired}* 
+
+  - *{event.materials[\<index\>].material}* 
+
+  - *{event.materials[\<index\>].maximum}* 
+
+  - *{event.materials[\<index\>].minimum}* 
+
+  - *{event.module}*  - The module being crafted
+
+  - *{event.quality}*  - The progression of the blueprint at the current level, expressed as a percentage
 
 
-  * `{TXT:EDDI modification crafted blueprint}` The blueprint being crafted
-  * `{TXT:EDDI modification crafted engineer}` The name of the engineer crafting the modification
-  * `{TXT:EDDI modification crafted experimentaleffect}` The experimental effect being crafted, if applicable
-  * `{INT:EDDI modification crafted level}` The level of the blueprint being crafted
-  * `{TXT:EDDI modification crafted module}` The module being crafted
-  * `{DEC:EDDI modification crafted quality}` The progression of the blueprint at the current level, expressed as a percentage
+To respond to this event in VoiceAttack, create a command entitled ((EDDI modification crafted)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI modification crafted blueprint}*  - The blueprint being crafted
+
+  - *{INT:EDDI modification crafted commodities}*  - The commodities and quantities used in the crafting (as objects)
+
+  - *{INT:EDDI modification crafted commodities \<index\> amount}* 
+
+  - *{TXT:EDDI modification crafted commodities \<index\> commodity}* 
+
+  - *{TXT:EDDI modification crafted engineer}*  - The name of the engineer crafting the modification
+
+  - *{TXT:EDDI modification crafted experimentaleffect}*  - The experimental effect being crafted, if applicable
+
+  - *{INT:EDDI modification crafted level}*  - The level of the blueprint being crafted
+
+  - *{INT:EDDI modification crafted materials}*  - The materials and quantities used in the crafting (as objects)
+
+  - *{INT:EDDI modification crafted materials \<index\> amount}* 
+
+  - *{TXT:EDDI modification crafted materials \<index\> category}* 
+
+  - *{INT:EDDI modification crafted materials \<index\> desired}* 
+
+  - *{TXT:EDDI modification crafted materials \<index\> material}* 
+
+  - *{INT:EDDI modification crafted materials \<index\> maximum}* 
+
+  - *{INT:EDDI modification crafted materials \<index\> minimum}* 
+
+  - *{TXT:EDDI modification crafted module}*  - The module being crafted
+
+  - *{DEC:EDDI modification crafted quality}*  - The progression of the blueprint at the current level, expressed as a percentage
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

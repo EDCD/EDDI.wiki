@@ -1,40 +1,53 @@
 Triggered when you transition from on foot to a ship or SRV.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `tomulticrew` True if embarking to another player's ship
+  - *{event.bodyname}*  - The name of the body from which the commander is embarking (if any)
 
-  * `toship` True if embarking to your own ship
+  - *{event.onplanet}*  - True if embarking from a planet
 
-  * `tosrv` True if embarking to an SRV
+  - *{event.onstation}*  - True if embarking from a station
 
-  * `totransport` True if embarking to a transport ship (e.g. taxi or dropship)
+  - *{event.station}*  - The name of the station from which the commander is embarking (if any)
 
-  * `systemname` The name of the star system in which the commander is embarking
+  - *{event.stationtype}*  - The type of station from which the commander is embarking (if any)
 
-  * `bodyname` The name of the body from which the commander is embarking (if any)
+  - *{event.systemname}*  - The name of the star system in which the commander is embarking
 
-  * `station` The name of the station from which the commander is embarking (if any)
+  - *{event.tomulticrew}*  - True if embarking to another player's ship
 
-  * `stationtype` The type of station from which the commander is embarking (if any)
+  - *{event.toship}*  - True if embarking to your own ship
 
-  * `onstation` True if embarking from a station
+  - *{event.tosrv}*  - True if embarking to an SRV
 
-  * `onplanet` True if embarking from a planet
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI embark)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.totransport}*  - True if embarking to a transport ship (e.g. taxi or dropship)
 
 
-  * `{TXT:EDDI embark bodyname}` The name of the body from which the commander is embarking (if any)
-  * `{BOOL:EDDI embark onplanet}` True if embarking from a planet
-  * `{BOOL:EDDI embark onstation}` True if embarking from a station
-  * `{TXT:EDDI embark station}` The name of the station from which the commander is embarking (if any)
-  * `{TXT:EDDI embark stationtype}` The type of station from which the commander is embarking (if any)
-  * `{TXT:EDDI embark systemname}` The name of the star system in which the commander is embarking
-  * `{BOOL:EDDI embark tomulticrew}` True if embarking to another player's ship
-  * `{BOOL:EDDI embark toship}` True if embarking to your own ship
-  * `{BOOL:EDDI embark tosrv}` True if embarking to an SRV
-  * `{BOOL:EDDI embark totransport}` True if embarking to a transport ship (e.g. taxi or dropship)
+To respond to this event in VoiceAttack, create a command entitled ((EDDI embark)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI embark bodyname}*  - The name of the body from which the commander is embarking (if any)
+
+  - *{BOOL:EDDI embark onplanet}*  - True if embarking from a planet
+
+  - *{BOOL:EDDI embark onstation}*  - True if embarking from a station
+
+  - *{TXT:EDDI embark station}*  - The name of the station from which the commander is embarking (if any)
+
+  - *{TXT:EDDI embark stationtype}*  - The type of station from which the commander is embarking (if any)
+
+  - *{TXT:EDDI embark systemname}*  - The name of the star system in which the commander is embarking
+
+  - *{BOOL:EDDI embark tomulticrew}*  - True if embarking to another player's ship
+
+  - *{BOOL:EDDI embark toship}*  - True if embarking to your own ship
+
+  - *{BOOL:EDDI embark tosrv}*  - True if embarking to an SRV
+
+  - *{BOOL:EDDI embark totransport}*  - True if embarking to a transport ship (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

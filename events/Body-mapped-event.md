@@ -1,142 +1,282 @@
 Triggered after mapping a body with the Surface Area Analysis scanner.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `bodyname` The name of the body that has been scanned
+  - *{event.alreadydiscovered}*  - Whether this body's scan data has already been registered with Universal Cartographics
 
-  * `systemname` The name of the system containing the scanned body
+  - *{event.alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
 
-  * `shortname` The short name of the body, less the system name
+  - *{event.atmosphere}*  - The atmosphere of the body that has been scanned (only available if DSS equipped)
 
-  * `planettype` The type of body that has been scanned (High metal content body etc)
+  - *{event.atmospherecompositions}*  - The composition of the atmosphere of the body that has been scanned (array of objects) (only available if DSS equipped)
 
-  * `gravity` The surface gravity of the body that has been scanned, relative to Earth's gravity
+  - *{event.atmospherecompositions[\<index\>].composition}* 
 
-  * `gravityprobability` The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
+  - *{event.atmospherecompositions[\<index\>].invariantName}* 
 
-  * `earthmass` The mass of the body that has been scanned, relative to Earth's mass
+  - *{event.atmospherecompositions[\<index\>].name}* 
 
-  * `massprobability` The cumulative probability describing the body's mass, relative to other bodies of the same planet type
+  - *{event.atmospherecompositions[\<index\>].percent}* 
 
-  * `radius` The radius of the body that has been scanned, in kilometres
+  - *{event.bodyname}*  - The name of the body that has been scanned
 
-  * `radiusprobability` The cumulative probability describing the body's radius, relative to other bodies of the same planet type
+  - *{event.bodytype}*  - The body type of the body that has been scanned (e.g. 'Planet', 'Moon', 'Star' etc.)
 
-  * `temperature` The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
+  - *{event.density}*  - The average density of the body, in kg per cubic meter
 
-  * `tempprobability` The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
+  - *{event.densityprobability}*  - The cumulative probability describing the body's density, relative to other bodies of the same planet type
 
-  * `pressure` The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
+  - *{event.distance}*  - The distance in LS from the main star
 
-  * `pressureprobability` The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
+  - *{event.earthmass}*  - The mass of the body that has been scanned, relative to Earth's mass
 
-  * `tidallylocked` True if the body is tidally locked (only available if DSS equipped)
+  - *{event.eccentricity}*  - The orbital eccentricity of the body
 
-  * `landable` True if the body is landable (only available if DSS equipped)
+  - *{event.eccentricityprobability}*  - The cumulative probability describing the body's orbital eccentricity, relative to other bodies of the same planet type
 
-  * `atmosphere` The atmosphere of the body that has been scanned (only available if DSS equipped)
+  - *{event.efficiencytarget}*  - The efficiency target for the number of probes used to map the body
 
-  * `atmospherecompositions` The composition of the atmosphere of the body that has been scanned (array of AtmosphereComposition objects) (only available if DSS equipped)
+  - *{event.estimatedvalue}*  - The estimated value of the current scan
 
-  * `solidcompositions` The composition of the body's solids that has been scanned (array of SolidComposition objects) (only available if DSS equipped)
+  - *{event.gravity}*  - The surface gravity of the body that has been scanned, relative to Earth's gravity
 
-  * `volcanism` The volcanism of the body that has been scanned (only available if DSS equipped)
+  - *{event.gravityprobability}*  - The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
 
-  * `density` The average density of the body, in kg per cubic meter
+  - *{event.inclination}*  - The orbital inclination of the body, in degrees
 
-  * `densityprobability` The cumulative probability describing the body's density, relative to other bodies of the same planet type
+  - *{event.inclinationprobability}*  - The cumulative probability describing the body's orbital inclination, relative to other bodies of the same planet type
 
-  * `distance` The distance in LS from the main star
+  - *{event.landable}*  - True if the body is landable (only available if DSS equipped)
 
-  * `orbitalperiod` The number of days taken for a full orbit of the main star
+  - *{event.massprobability}*  - The cumulative probability describing the body's mass, relative to other bodies of the same planet type
 
-  * `orbitalperiodprobability` The cumulative probability describing the body's orbital period, relative to other bodies of the same planettype
+  - *{event.materials}*  - A list of materials present on the body that has been scanned
 
-  * `rotationalperiod` The number of days taken for a full rotation
+  - *{event.materials[\<index\>].category}* 
 
-  * `rotationalperiodprobability` The cumulative probability describing the body's rotational period, relative to other bodies of the same planettype
+  - *{event.materials[\<index\>].name}* 
 
-  * `semimajoraxis` The semi major axis of the body's orbit, in light seconds
+  - *{event.materials[\<index\>].percentage}* 
 
-  * `semimajoraxisprobability` The cumulative probability describing the body's semi-major axis, relative to other bodies of the same planet type
+  - *{event.materials[\<index\>].rarity}* 
 
-  * `eccentricity` The orbital eccentricity of the body
+  - *{event.orbitalperiod}*  - The number of days taken for a full orbit of the main star
 
-  * `eccentricityprobability` The cumulative probability describing the body's orbital eccentricity, relative to other bodies of the same planet type
+  - *{event.orbitalperiodprobability}*  - The cumulative probability describing the body's orbital period, relative to other bodies of the same planettype
 
-  * `inclination` The orbital inclination of the body, in degrees
+  - *{event.periapsis}*  - The argument of periapsis of the body, in degrees
 
-  * `inclinationprobability` The cumulative probability describing the body's orbital inclination, relative to other bodies of the same planet type
+  - *{event.periapsisprobability}*  - The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
 
-  * `periapsis` The argument of periapsis of the body, in degrees
+  - *{event.planettype}*  - The type of body that has been scanned (High metal content body etc)
 
-  * `periapsisprobability` The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
+  - *{event.pressure}*  - The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
 
-  * `rings` A list of the body's rings (as ring objects)
+  - *{event.pressureprobability}*  - The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
 
-  * `reserves` The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
+  - *{event.probesused}*  - The number of probes used to map the body
 
-  * `materials` A list of materials present on the body that has been scanned
+  - *{event.radius}*  - The radius of the body that has been scanned, in kilometres
 
-  * `terraformstate` Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
+  - *{event.radiusprobability}*  - The cumulative probability describing the body's radius, relative to other bodies of the same planet type
 
-  * `tilt` Axial tilt for the body, in degrees (only available if DSS equipped)
+  - *{event.reserves}*  - The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
 
-  * `tiltprobability` The cumulative probability describing the body's orbital tilt, relative to other bodies of the same planet type
+  - *{event.rings}*  - A list of the body's rings (as ring objects)
 
-  * `estimatedvalue` The estimated value of the current scan
+  - *{event.rings[\<index\>].composition}* 
 
-  * `alreadydiscovered` Whether this body's scan data has already been registered with Universal Cartographics
+  - *{event.rings[\<index\>].innerradius}* 
 
-  * `alreadymapped` Whether this body's map data has already been registered with Universal Cartographics
+  - *{event.rings[\<index\>].mass}* 
 
-  * `probesused` The number of probes used to map the body
+  - *{event.rings[\<index\>].name}* 
 
-  * `efficiencytarget` The efficiency target for the number of probes used to map the body
+  - *{event.rings[\<index\>].outerradius}* 
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI body mapped)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.rotationalperiod}*  - The number of days taken for a full rotation
+
+  - *{event.rotationalperiodprobability}*  - The cumulative probability describing the body's rotational period, relative to other bodies of the same planettype
+
+  - *{event.semimajoraxis}*  - The semi major axis of the body's orbit, in light seconds
+
+  - *{event.semimajoraxisprobability}*  - The cumulative probability describing the body's semi-major axis, relative to other bodies of the same planet type
+
+  - *{event.shortname}*  - The short name of the body, less the system name
+
+  - *{event.solidcompositions}*  - The composition of the body's solids that has been scanned (array of objects) (only available if DSS equipped)
+
+  - *{event.solidcompositions[\<index\>].composition}* 
+
+  - *{event.solidcompositions[\<index\>].invariantName}* 
+
+  - *{event.solidcompositions[\<index\>].name}* 
+
+  - *{event.solidcompositions[\<index\>].percent}* 
+
+  - *{event.systemname}*  - The name of the system containing the scanned body
+
+  - *{event.temperature}*  - The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
+
+  - *{event.tempprobability}*  - The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
+
+  - *{event.terraformstate}*  - Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
+
+  - *{event.tidallylocked}*  - True if the body is tidally locked (only available if DSS equipped)
+
+  - *{event.tilt}*  - Axial tilt for the body, in degrees (only available if DSS equipped)
+
+  - *{event.tiltprobability}*  - The cumulative probability describing the body's orbital tilt, relative to other bodies of the same planet type
+
+  - *{event.volcanism}*  - The volcanism of the body that has been scanned (only available if DSS equipped)
+
+  - *{event.volcanism.amount}* 
+
+  - *{event.volcanism.composition}* 
+
+  - *{event.volcanism.type}* 
 
 
-  * `{BOOL:EDDI body mapped alreadydiscovered}` Whether this body's scan data has already been registered with Universal Cartographics
-  * `{BOOL:EDDI body mapped alreadymapped}` Whether this body's map data has already been registered with Universal Cartographics
-  * `{TXT:EDDI body mapped atmosphere}` The atmosphere of the body that has been scanned (only available if DSS equipped)
-  * `{TXT:EDDI body mapped bodyname}` The name of the body that has been scanned
-  * `{DEC:EDDI body mapped density}` The average density of the body, in kg per cubic meter
-  * `{DEC:EDDI body mapped densityprobability}` The cumulative probability describing the body's density, relative to other bodies of the same planet type
-  * `{DEC:EDDI body mapped distance}` The distance in LS from the main star
-  * `{DEC:EDDI body mapped earthmass}` The mass of the body that has been scanned, relative to Earth's mass
-  * `{DEC:EDDI body mapped eccentricity}` The orbital eccentricity of the body
-  * `{DEC:EDDI body mapped eccentricityprobability}` The cumulative probability describing the body's orbital eccentricity, relative to other bodies of the same planet type
-  * `{INT:EDDI body mapped efficiencytarget}` The efficiency target for the number of probes used to map the body
-  * `{DEC:EDDI body mapped estimatedvalue}` The estimated value of the current scan
-  * `{DEC:EDDI body mapped gravity}` The surface gravity of the body that has been scanned, relative to Earth's gravity
-  * `{DEC:EDDI body mapped gravityprobability}` The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
-  * `{DEC:EDDI body mapped inclination}` The orbital inclination of the body, in degrees
-  * `{DEC:EDDI body mapped inclinationprobability}` The cumulative probability describing the body's orbital inclination, relative to other bodies of the same planet type
-  * `{BOOL:EDDI body mapped landable}` True if the body is landable (only available if DSS equipped)
-  * `{DEC:EDDI body mapped massprobability}` The cumulative probability describing the body's mass, relative to other bodies of the same planet type
-  * `{DEC:EDDI body mapped orbitalperiod}` The number of days taken for a full orbit of the main star
-  * `{DEC:EDDI body mapped orbitalperiodprobability}` The cumulative probability describing the body's orbital period, relative to other bodies of the same planettype
-  * `{DEC:EDDI body mapped periapsis}` The argument of periapsis of the body, in degrees
-  * `{DEC:EDDI body mapped periapsisprobability}` The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
-  * `{TXT:EDDI body mapped planettype}` The type of body that has been scanned (High metal content body etc)
-  * `{DEC:EDDI body mapped pressure}` The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
-  * `{DEC:EDDI body mapped pressureprobability}` The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
-  * `{INT:EDDI body mapped probesused}` The number of probes used to map the body
-  * `{DEC:EDDI body mapped radius}` The radius of the body that has been scanned, in kilometres
-  * `{DEC:EDDI body mapped radiusprobability}` The cumulative probability describing the body's radius, relative to other bodies of the same planet type
-  * `{TXT:EDDI body mapped reserves}` The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
-  * `{DEC:EDDI body mapped rotationalperiod}` The number of days taken for a full rotation
-  * `{DEC:EDDI body mapped rotationalperiodprobability}` The cumulative probability describing the body's rotational period, relative to other bodies of the same planettype
-  * `{DEC:EDDI body mapped semimajoraxis}` The semi major axis of the body's orbit, in light seconds
-  * `{DEC:EDDI body mapped semimajoraxisprobability}` The cumulative probability describing the body's semi-major axis, relative to other bodies of the same planet type
-  * `{TXT:EDDI body mapped shortname}` The short name of the body, less the system name
-  * `{TXT:EDDI body mapped systemname}` The name of the system containing the scanned body
-  * `{DEC:EDDI body mapped temperature}` The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
-  * `{DEC:EDDI body mapped tempprobability}` The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
-  * `{TXT:EDDI body mapped terraformstate}` Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
-  * `{BOOL:EDDI body mapped tidallylocked}` True if the body is tidally locked (only available if DSS equipped)
-  * `{DEC:EDDI body mapped tilt}` Axial tilt for the body, in degrees (only available if DSS equipped)
+To respond to this event in VoiceAttack, create a command entitled ((EDDI body mapped)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{BOOL:EDDI body mapped alreadydiscovered}*  - Whether this body's scan data has already been registered with Universal Cartographics
+
+  - *{BOOL:EDDI body mapped alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
+
+  - *{TXT:EDDI body mapped atmosphere}*  - The atmosphere of the body that has been scanned (only available if DSS equipped)
+
+  - *{INT:EDDI body mapped atmospherecompositions}*  - The composition of the atmosphere of the body that has been scanned (array of objects) (only available if DSS equipped)
+
+  - *{TXT:EDDI body mapped atmospherecompositions \<index\> composition}* 
+
+  - *{TXT:EDDI body mapped atmospherecompositions \<index\> invariant name}* 
+
+  - *{TXT:EDDI body mapped atmospherecompositions \<index\> name}* 
+
+  - *{DEC:EDDI body mapped atmospherecompositions \<index\> percent}* 
+
+  - *{TXT:EDDI body mapped bodyname}*  - The name of the body that has been scanned
+
+  - *{TXT:EDDI body mapped bodytype}*  - The body type of the body that has been scanned (e.g. 'Planet', 'Moon', 'Star' etc.)
+
+  - *{DEC:EDDI body mapped density}*  - The average density of the body, in kg per cubic meter
+
+  - *{DEC:EDDI body mapped densityprobability}*  - The cumulative probability describing the body's density, relative to other bodies of the same planet type
+
+  - *{DEC:EDDI body mapped distance}*  - The distance in LS from the main star
+
+  - *{DEC:EDDI body mapped earthmass}*  - The mass of the body that has been scanned, relative to Earth's mass
+
+  - *{DEC:EDDI body mapped eccentricity}*  - The orbital eccentricity of the body
+
+  - *{DEC:EDDI body mapped eccentricityprobability}*  - The cumulative probability describing the body's orbital eccentricity, relative to other bodies of the same planet type
+
+  - *{INT:EDDI body mapped efficiencytarget}*  - The efficiency target for the number of probes used to map the body
+
+  - *{DEC:EDDI body mapped estimatedvalue}*  - The estimated value of the current scan
+
+  - *{DEC:EDDI body mapped gravity}*  - The surface gravity of the body that has been scanned, relative to Earth's gravity
+
+  - *{DEC:EDDI body mapped gravityprobability}*  - The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
+
+  - *{DEC:EDDI body mapped inclination}*  - The orbital inclination of the body, in degrees
+
+  - *{DEC:EDDI body mapped inclinationprobability}*  - The cumulative probability describing the body's orbital inclination, relative to other bodies of the same planet type
+
+  - *{BOOL:EDDI body mapped landable}*  - True if the body is landable (only available if DSS equipped)
+
+  - *{DEC:EDDI body mapped massprobability}*  - The cumulative probability describing the body's mass, relative to other bodies of the same planet type
+
+  - *{INT:EDDI body mapped materials}*  - A list of materials present on the body that has been scanned
+
+  - *{TXT:EDDI body mapped materials \<index\> category}* 
+
+  - *{TXT:EDDI body mapped materials \<index\> name}* 
+
+  - *{DEC:EDDI body mapped materials \<index\> percentage}* 
+
+  - *{TXT:EDDI body mapped materials \<index\> rarity}* 
+
+  - *{DEC:EDDI body mapped orbitalperiod}*  - The number of days taken for a full orbit of the main star
+
+  - *{DEC:EDDI body mapped orbitalperiodprobability}*  - The cumulative probability describing the body's orbital period, relative to other bodies of the same planettype
+
+  - *{DEC:EDDI body mapped periapsis}*  - The argument of periapsis of the body, in degrees
+
+  - *{DEC:EDDI body mapped periapsisprobability}*  - The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
+
+  - *{TXT:EDDI body mapped planettype}*  - The type of body that has been scanned (High metal content body etc)
+
+  - *{DEC:EDDI body mapped pressure}*  - The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
+
+  - *{DEC:EDDI body mapped pressureprobability}*  - The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
+
+  - *{INT:EDDI body mapped probesused}*  - The number of probes used to map the body
+
+  - *{DEC:EDDI body mapped radius}*  - The radius of the body that has been scanned, in kilometres
+
+  - *{DEC:EDDI body mapped radiusprobability}*  - The cumulative probability describing the body's radius, relative to other bodies of the same planet type
+
+  - *{TXT:EDDI body mapped reserves}*  - The level of reserves in the rings if applicable (Pristine/Major/Common/Low/Depleted)
+
+  - *{INT:EDDI body mapped rings}*  - A list of the body's rings (as ring objects)
+
+  - *{TXT:EDDI body mapped rings \<index\> composition}* 
+
+  - *{DEC:EDDI body mapped rings \<index\> innerradius}* 
+
+  - *{DEC:EDDI body mapped rings \<index\> mass}* 
+
+  - *{TXT:EDDI body mapped rings \<index\> name}* 
+
+  - *{DEC:EDDI body mapped rings \<index\> outerradius}* 
+
+  - *{DEC:EDDI body mapped rotationalperiod}*  - The number of days taken for a full rotation
+
+  - *{DEC:EDDI body mapped rotationalperiodprobability}*  - The cumulative probability describing the body's rotational period, relative to other bodies of the same planettype
+
+  - *{DEC:EDDI body mapped semimajoraxis}*  - The semi major axis of the body's orbit, in light seconds
+
+  - *{DEC:EDDI body mapped semimajoraxisprobability}*  - The cumulative probability describing the body's semi-major axis, relative to other bodies of the same planet type
+
+  - *{TXT:EDDI body mapped shortname}*  - The short name of the body, less the system name
+
+  - *{INT:EDDI body mapped solidcompositions}*  - The composition of the body's solids that has been scanned (array of objects) (only available if DSS equipped)
+
+  - *{TXT:EDDI body mapped solidcompositions \<index\> composition}* 
+
+  - *{TXT:EDDI body mapped solidcompositions \<index\> invariant name}* 
+
+  - *{TXT:EDDI body mapped solidcompositions \<index\> name}* 
+
+  - *{DEC:EDDI body mapped solidcompositions \<index\> percent}* 
+
+  - *{TXT:EDDI body mapped systemname}*  - The name of the system containing the scanned body
+
+  - *{DEC:EDDI body mapped temperature}*  - The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
+
+  - *{DEC:EDDI body mapped tempprobability}*  - The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
+
+  - *{TXT:EDDI body mapped terraformstate}*  - Whether the body can be, is in the process of, or has been terraformed (only available if DSS equipped)
+
+  - *{BOOL:EDDI body mapped tidallylocked}*  - True if the body is tidally locked (only available if DSS equipped)
+
+  - *{DEC:EDDI body mapped tilt}*  - Axial tilt for the body, in degrees (only available if DSS equipped)
+
+  - *{DEC:EDDI body mapped tiltprobability}*  - The cumulative probability describing the body's orbital tilt, relative to other bodies of the same planet type
+
+  - *{TXT:EDDI body mapped volcanism amount}* 
+
+  - *{TXT:EDDI body mapped volcanism composition}* 
+
+  - *{TXT:EDDI body mapped volcanism type}* 
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

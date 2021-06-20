@@ -1,33 +1,45 @@
 Triggered when a route has been generated or updated.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `routetype` Type of route query
+  - *{event.count}*  - Count of missions, systems, or expiry seconds, depending on route type
 
-  * `system` The destination system
+  - *{event.distance}*  - The distance to the destination system
 
-  * `station` The destination station, if applicable
+  - *{event.missionids}*  - The mission ID(s) associated with the destination system, if applicable
 
-  * `route` Delimited systems list, if applicable
+  - *{event.route}*  - Delimited systems list, if applicable
 
-  * `count` Count of missions, systems, or expiry seconds, depending on route type
+  - *{event.routedistance}*  - The remaining distance of the missions route, if applicable
 
-  * `distance` The distance to the destination system
+  - *{event.routetype}*  - Type of route query
 
-  * `routedistance` The remaining distance of the missions route, if applicable
+  - *{event.station}*  - The destination station, if applicable
 
-  * `missionids` The mission ID(s) associated with the destination system, if applicable
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI route details)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.system}*  - The destination system
 
 
-  * `{DEC:EDDI route details count}` Count of missions, systems, or expiry seconds, depending on route type
-  * `{DEC:EDDI route details distance}` The distance to the destination system
-  * `{TXT:EDDI route details route}` Delimited systems list, if applicable
-  * `{DEC:EDDI route details routedistance}` The remaining distance of the missions route, if applicable
-  * `{TXT:EDDI route details routetype}` Type of route query
-  * `{TXT:EDDI route details station}` The destination station, if applicable
-  * `{TXT:EDDI route details system}` The destination system
+To respond to this event in VoiceAttack, create a command entitled ((EDDI route details)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{DEC:EDDI route details count}*  - Count of missions, systems, or expiry seconds, depending on route type
+
+  - *{DEC:EDDI route details distance}*  - The distance to the destination system
+
+  - *{INT:EDDI route details missionids}*  - The mission ID(s) associated with the destination system, if applicable
+
+  - *{TXT:EDDI route details route}*  - Delimited systems list, if applicable
+
+  - *{DEC:EDDI route details routedistance}*  - The remaining distance of the missions route, if applicable
+
+  - *{TXT:EDDI route details routetype}*  - Type of route query
+
+  - *{TXT:EDDI route details station}*  - The destination station, if applicable
+
+  - *{TXT:EDDI route details system}*  - The destination system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

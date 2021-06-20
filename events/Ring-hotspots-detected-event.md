@@ -1,15 +1,32 @@
 Triggered when hotspots are detected in a ring.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `bodyname` The body where surface signals were detected
+  - *{event.bodyname}*  - The body where surface signals were detected
 
-  * `hotspots` A list of CommodityAmount objects (with properties 'commodity' and 'amount')
+  - *{event.hotspots}*  - A list of hotspots (as objects)
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI ring hotspots detected)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.hotspots[\<index\>].amount}* 
+
+  - *{event.hotspots[\<index\>].commodity}* 
 
 
-  * `{TXT:EDDI ring hotspots detected bodyname}` The body where surface signals were detected
+To respond to this event in VoiceAttack, create a command entitled ((EDDI ring hotspots detected)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI ring hotspots detected bodyname}*  - The body where surface signals were detected
+
+  - *{INT:EDDI ring hotspots detected hotspots}*  - A list of hotspots (as objects)
+
+  - *{INT:EDDI ring hotspots detected hotspots \<index\> amount}* 
+
+  - *{TXT:EDDI ring hotspots detected hotspots \<index\> commodity}* 
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

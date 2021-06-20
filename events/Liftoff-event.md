@@ -1,33 +1,45 @@
 Triggered when your ship lifts off from a planet's surface.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `starsystem` The name of the star system from where the ship has lifted off
+  - *{event.bodyname}*  - The name of the body from where the ship has lifted off
 
-  * `bodyname` The name of the body from where the ship has lifted off
+  - *{event.latitude}*  - The latitude from where the ship has lifted off
 
-  * `longitude` The longitude from where the ship has lifted off
+  - *{event.longitude}*  - The longitude from where the ship has lifted off
 
-  * `latitude` The latitude from where the ship has lifted off
+  - *{event.multicrew}*  - True if the ship is belongs to another player
 
-  * `playercontrolled` True if the ship is controlled by the player
+  - *{event.nearestdestination}*  - The nearest location from where the ship has lifted off
 
-  * `taxi` True if the ship is an Apex taxi
+  - *{event.playercontrolled}*  - True if the ship is controlled by the player
 
-  * `multicrew` True if the ship is belongs to another player
+  - *{event.systemname}*  - The name of the star system from where the ship has lifted off
 
-  * `nearestdestination` The nearest location from where the ship has lifted off
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI liftoff)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
 
-  * `{TXT:EDDI liftoff bodyname}` The name of the body from where the ship has lifted off
-  * `{DEC:EDDI liftoff latitude}` The latitude from where the ship has lifted off
-  * `{DEC:EDDI liftoff longitude}` The longitude from where the ship has lifted off
-  * `{BOOL:EDDI liftoff multicrew}` True if the ship is belongs to another player
-  * `{TXT:EDDI liftoff nearestdestination}` The nearest location from where the ship has lifted off
-  * `{BOOL:EDDI liftoff playercontrolled}` True if the ship is controlled by the player
-  * `{BOOL:EDDI liftoff taxi}` True if the ship is an Apex taxi
+To respond to this event in VoiceAttack, create a command entitled ((EDDI liftoff)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI liftoff bodyname}*  - The name of the body from where the ship has lifted off
+
+  - *{DEC:EDDI liftoff latitude}*  - The latitude from where the ship has lifted off
+
+  - *{DEC:EDDI liftoff longitude}*  - The longitude from where the ship has lifted off
+
+  - *{BOOL:EDDI liftoff multicrew}*  - True if the ship is belongs to another player
+
+  - *{TXT:EDDI liftoff nearestdestination}*  - The nearest location from where the ship has lifted off
+
+  - *{BOOL:EDDI liftoff playercontrolled}*  - True if the ship is controlled by the player
+
+  - *{TXT:EDDI liftoff systemname}*  - The name of the star system from where the ship has lifted off
+
+  - *{BOOL:EDDI liftoff taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

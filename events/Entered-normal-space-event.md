@@ -1,28 +1,37 @@
 Triggered when your ship enters normal space.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `systemname` The system at which the commander has entered normal space
+  - *{event.bodyname}*  - The nearest body to the commander when entering normal space
 
-  * `bodyname` The nearest body to the commander when entering normal space
+  - *{event.bodytype}*  - The localized type of the nearest body to the commander when entering normal space
 
-  * `bodytype` The localized type of the nearest body to the commander when entering normal space
+  - *{event.bodytype_invariant}*  - The invariant type of the nearest body to the commander when entering normal space
 
-  * `bodytype_invariant` The invariant type of the nearest body to the commander when entering normal space
+  - *{event.multicrew}*  - True if the ship is belongs to another player
 
-  * `taxi` True if the ship is an Apex taxi
+  - *{event.systemname}*  - The system at which the commander has entered normal space
 
-  * `multicrew` True if the ship is belongs to another player
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI entered normal space)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.taxi}*  - True if the ship is an transport (e.g. taxi or dropship)
 
 
-  * `{TXT:EDDI entered normal space bodyname}` The nearest body to the commander when entering normal space
-  * `{TXT:EDDI entered normal space bodytype}` The localized type of the nearest body to the commander when entering normal space
-  * `{TXT:EDDI entered normal space bodytype_invariant}` The invariant type of the nearest body to the commander when entering normal space
-  * `{BOOL:EDDI entered normal space multicrew}` True if the ship is belongs to another player
-  * `{TXT:EDDI entered normal space systemname}` The system at which the commander has entered normal space
-  * `{BOOL:EDDI entered normal space taxi}` True if the ship is an Apex taxi
+To respond to this event in VoiceAttack, create a command entitled ((EDDI entered normal space)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI entered normal space bodyname}*  - The nearest body to the commander when entering normal space
+
+  - *{TXT:EDDI entered normal space bodytype}*  - The localized type of the nearest body to the commander when entering normal space
+
+  - *{TXT:EDDI entered normal space bodytype invariant}*  - The invariant type of the nearest body to the commander when entering normal space
+
+  - *{BOOL:EDDI entered normal space multicrew}*  - True if the ship is belongs to another player
+
+  - *{TXT:EDDI entered normal space systemname}*  - The system at which the commander has entered normal space
+
+  - *{BOOL:EDDI entered normal space taxi}*  - True if the ship is an transport (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -1,13 +1,17 @@
 Triggered upon completion of Datalink scan.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `message` Datalink message
-
-To respond to this event in VoiceAttack, create a command entitled ((EDDI datalink message)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.message}*  - Datalink message
 
 
-  * `{TXT:EDDI datalink message message}` Datalink message
+To respond to this event in VoiceAttack, create a command entitled ((EDDI datalink message)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{TXT:EDDI datalink message}*  - Datalink message
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

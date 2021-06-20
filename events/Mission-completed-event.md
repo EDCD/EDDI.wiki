@@ -1,66 +1,148 @@
 Triggered when you complete a mission.
-When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows
+
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  * `missionid` The ID of the mission
+  - *{event.amount}*  - The amount of the commodity or micro-resource involved in the mission (if applicable)
 
-  * `name` The name of the mission
+  - *{event.commodity}*  - The commodity involved in the mission (if applicable)
 
-  * `faction` The faction receiving the mission
+  - *{event.commodityrewards}*  - The commodity rewarded for completing the mission
 
-  * `communal` True if the mission is a community goal
+  - *{event.commodityrewards[\<index\>].amount}* 
 
-  * `commodity` The commodity involved in the mission (if applicable)
+  - *{event.commodityrewards[\<index\>].commodity}* 
 
-  * `microresource` The micro-resource (on foot item) involved in the mission (if applicable)
+  - *{event.communal}*  - True if the mission is a community goal
 
-  * `amount` The amount of the commodity involved in the mission (if applicable)
+  - *{event.donation}*  - The monetary donation when completing the mission
 
-  * `reward` The monetary reward for completing the mission
+  - *{event.faction}*  - The faction receiving the mission
 
-  * `permitsawarded` The permits rewarded for completing the mission
+  - *{event.materialsrewards}*  - The materials rewarded for completing the mission
 
-  * `commodityrewards` The commodity rewarded for completing the mission
+  - *{event.materialsrewards[\<index\>].amount}* 
 
-  * `materialsrewards` The materials rewarded for completing the mission
+  - *{event.materialsrewards[\<index\>].category}* 
 
-  * `microresourcerewards` The micro-resource (on foot items) rewarded for completing the mission
+  - *{event.materialsrewards[\<index\>].desired}* 
 
-  * `donation` The monetary donation when completing the mission
+  - *{event.materialsrewards[\<index\>].material}* 
 
-  * `rewardPermit` The permit reward name (if applicable)
+  - *{event.materialsrewards[\<index\>].maximum}* 
 
-  * `rewardCommodity` The commodity reward name (if applicable)
+  - *{event.materialsrewards[\<index\>].minimum}* 
 
-  * `rewardCommodityAmount` The amount of the commodity reward (if applicable)
+  - *{event.microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
 
-  * `rewardMaterial` The material reward name (if applicable)
+  - *{event.microresourcerewards}*  - The micro-resource (on foot items) rewarded for completing the mission
 
-  * `rewardMaterialAmount` The amount of the material reward (if applicable)
+  - *{event.microresourcerewards[\<index\>].amount}* 
 
-  * `rewardMicroResource` The micro-resource (on foot item) reward name (if applicable)
+  - *{event.microresourcerewards[\<index\>].category}* 
 
-  * `rewardMicroResourceAmount` The amount of the micro-resource (on foot item) reward (if applicable)
+  - *{event.microresourcerewards[\<index\>].name}* 
 
-To respond to this event in VoiceAttack, create a command entitled ((EDDI mission completed)). The event information can be accessed using the following VoiceAttack variables
+  - *{event.microresourcerewards[\<index\>].price}* 
+
+  - *{event.missionid}*  - The ID of the mission
+
+  - *{event.name}*  - The name of the mission
+
+  - *{event.permitsawarded}*  - The permits rewarded for completing the mission
+
+  - *{event.permitsawarded[\<index\>]}* 
+
+  - *{event.reward}*  - The monetary reward for completing the mission
+
+  - *{event.rewardCommodity}*  - The commodity reward name (if applicable)
+
+  - *{event.rewardCommodityAmount}*  - The amount of the commodity reward (if applicable)
+
+  - *{event.rewardMaterial}*  - The material reward name (if applicable)
+
+  - *{event.rewardMaterialAmount}*  - The amount of the material reward (if applicable)
+
+  - *{event.rewardMicroResource}*  - The micro-resource (on foot item) reward name (if applicable)
+
+  - *{event.rewardMicroResourceAmount}*  - The amount of the micro-resource (on foot item) reward (if applicable)
+
+  - *{event.rewardPermit}*  - The permit reward name (if applicable)
 
 
-  * `{INT:EDDI mission completed amount}` The amount of the commodity involved in the mission (if applicable)
-  * `{TXT:EDDI mission completed commodity}` The commodity involved in the mission (if applicable)
-  * `{BOOL:EDDI mission completed communal}` True if the mission is a community goal
-  * `{DEC:EDDI mission completed donation}` The monetary donation when completing the mission
-  * `{TXT:EDDI mission completed faction}` The faction receiving the mission
-  * `{TXT:EDDI mission completed microresource}` The micro-resource (on foot item) involved in the mission (if applicable)
-  * `{DEC:EDDI mission completed missionid}` The ID of the mission
-  * `{TXT:EDDI mission completed name}` The name of the mission
-  * `{DEC:EDDI mission completed reward}` The monetary reward for completing the mission
-  * `{TXT:EDDI mission completed rewardCommodity}` The commodity reward name (if applicable)
-  * `{INT:EDDI mission completed rewardCommodityAmount}` The amount of the commodity reward (if applicable)
-  * `{TXT:EDDI mission completed rewardMaterial}` The material reward name (if applicable)
-  * `{INT:EDDI mission completed rewardMaterialAmount}` The amount of the material reward (if applicable)
-  * `{TXT:EDDI mission completed rewardMicroResource}` The micro-resource (on foot item) reward name (if applicable)
-  * `{INT:EDDI mission completed rewardMicroResourceAmount}` The amount of the micro-resource (on foot item) reward (if applicable)
-  * `{TXT:EDDI mission completed rewardPermit}` The permit reward name (if applicable)
+To respond to this event in VoiceAttack, create a command entitled ((EDDI mission completed)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{INT:EDDI mission completed amount}*  - The amount of the commodity or micro-resource involved in the mission (if applicable)
+
+  - *{TXT:EDDI mission completed commodity}*  - The commodity involved in the mission (if applicable)
+
+  - *{INT:EDDI mission completed commodityrewards}*  - The commodity rewarded for completing the mission
+
+  - *{INT:EDDI mission completed commodityrewards \<index\> amount}* 
+
+  - *{TXT:EDDI mission completed commodityrewards \<index\> commodity}* 
+
+  - *{BOOL:EDDI mission completed communal}*  - True if the mission is a community goal
+
+  - *{DEC:EDDI mission completed donation}*  - The monetary donation when completing the mission
+
+  - *{TXT:EDDI mission completed faction}*  - The faction receiving the mission
+
+  - *{INT:EDDI mission completed materialsrewards}*  - The materials rewarded for completing the mission
+
+  - *{INT:EDDI mission completed materialsrewards \<index\> amount}* 
+
+  - *{TXT:EDDI mission completed materialsrewards \<index\> category}* 
+
+  - *{INT:EDDI mission completed materialsrewards \<index\> desired}* 
+
+  - *{TXT:EDDI mission completed materialsrewards \<index\> material}* 
+
+  - *{INT:EDDI mission completed materialsrewards \<index\> maximum}* 
+
+  - *{INT:EDDI mission completed materialsrewards \<index\> minimum}* 
+
+  - *{TXT:EDDI mission completed microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
+
+  - *{INT:EDDI mission completed microresourcerewards}*  - The micro-resource (on foot items) rewarded for completing the mission
+
+  - *{INT:EDDI mission completed microresourcerewards \<index\> amount}* 
+
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> category}* 
+
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> name}* 
+
+  - *{INT:EDDI mission completed microresourcerewards \<index\> price}* 
+
+  - *{DEC:EDDI mission completed missionid}*  - The ID of the mission
+
+  - *{TXT:EDDI mission completed name}*  - The name of the mission
+
+  - *{INT:EDDI mission completed permitsawarded}*  - The permits rewarded for completing the mission
+
+  - *{TXT:EDDI mission completed permitsawarded \<index\>}* 
+
+  - *{DEC:EDDI mission completed reward}*  - The monetary reward for completing the mission
+
+  - *{TXT:EDDI mission completed reward commodity}*  - The commodity reward name (if applicable)
+
+  - *{INT:EDDI mission completed reward commodity amount}*  - The amount of the commodity reward (if applicable)
+
+  - *{TXT:EDDI mission completed reward material}*  - The material reward name (if applicable)
+
+  - *{INT:EDDI mission completed reward material amount}*  - The amount of the material reward (if applicable)
+
+  - *{TXT:EDDI mission completed reward micro resource}*  - The micro-resource (on foot item) reward name (if applicable)
+
+  - *{INT:EDDI mission completed reward micro resource amount}*  - The amount of the micro-resource (on foot item) reward (if applicable)
+
+  - *{TXT:EDDI mission completed reward permit}*  - The permit reward name (if applicable)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
