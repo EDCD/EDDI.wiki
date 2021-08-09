@@ -11,7 +11,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.faction}*  - The faction to which the fine was paid (if the payment does not cover all current fines)
 
-  - *{event.shipid}*  - The ship id of the ship associated with the fine
+  - *{event.shipid}*  - The ship id of the ship associated with the fine (if any)
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI fine paid)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -27,7 +27,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI fine paid faction}*  - The faction to which the fine was paid (if the payment does not cover all current fines)
 
-  - *{INT:EDDI fine paid shipid}*  - The ship id of the ship associated with the fine
+  - *{INT:EDDI fine paid shipid}*  - The ship id of the ship associated with the fine (if any)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

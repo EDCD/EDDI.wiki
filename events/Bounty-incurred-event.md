@@ -5,7 +5,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bounty}*  - The number of credits issued as the bounty
 
-  - *{event.crime}*  - The decription of the crime committed
+  - *{event.crime}*  - The description of the crime committed
 
   - *{event.crimetype}*  - The type of crime committed
 
@@ -21,7 +21,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI bounty incurred bounty}*  - The number of credits issued as the bounty
 
-  - *{TXT:EDDI bounty incurred crime}*  - The decription of the crime committed
+  - *{TXT:EDDI bounty incurred crime}*  - The description of the crime committed
 
   - *{TXT:EDDI bounty incurred crimetype}*  - The type of crime committed
 

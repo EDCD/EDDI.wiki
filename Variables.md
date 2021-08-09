@@ -193,7 +193,8 @@ Details of an individual mission in the commander's mission log.
   - *missionid* - unique identifier ID of the mission
   - *name* - name of mission
   - *localisedname* - localised name of the mission
-  - *type* - localized type (altruism, delivery, massacre, etc) of the mission
+  - *tags* - localized tags (altruism, delivery, massacre, etc) describing the mission, as a list
+  - *invariantTags* - invariant tags (altruism, delivery, massacre, etc) describing the mission, as a list
   - *status* - localized status (active, complete, failed) of the mission
   - *faction* - name of the faction issuing the mission
   - *originsystem* - origin system of the mission
@@ -481,6 +482,7 @@ Any values might be missing, depending on EDDI's configuration and the informati
   - *scannedbodies* - the total number of bodies you have scanned within the system
   - *mappedbodies* - the total number of bodies you have mapped within the system
   - *scoopable* - true if a fuel scoop equipped ship can refuel at at least one star in this starsystem
+  - *reserves* - the reserve level of the system
 
 #### Last starsystem
 
@@ -565,6 +567,7 @@ All bodies have the following data:
   - *rotationalperiodprobability* - the cumulative probability describing the body's rotational period, relative to other bodies of the same planet type or stellar class.
   - *tiltprobability* - the cumulative probability describing the body's orbital tilt, relative to other bodies of the same planet type or stellar class.
   - *densityprobability* - the cumulative probability describing the body's density, relative to other bodies of the same planet type or stellar class.
+  - *reserves* - the reserve level of the body
 
 In addition, stars have the following data:
 

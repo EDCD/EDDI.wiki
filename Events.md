@@ -474,6 +474,9 @@ Triggered periodically when pledged to a power.
 ## [Repair drone](Repair-drone-event)
 Triggered when your ship is repaired via a repair limpet controller.
 
+## [Respawned](Respawned-event)
+Triggered when you respawn (either after injury or after handing yourself in to local authorities).
+
 ## [Ring hotspots detected](Ring-hotspots-detected-event)
 Triggered when hotspots are detected in a ring.
 
@@ -482,6 +485,9 @@ Triggered after mapping a ring with the Surface Area Analysis scanner.
 
 ## [Route details](Route-details-event)
 Triggered when a route has been generated or updated.
+
+## [Safe](Safe-event)
+Triggered when you are no longer in danger.
 
 ## [Screenshot](Screenshot-event)
 Triggered when you take a screenshot.
@@ -536,9 +542,6 @@ Triggered when you rename a ship.
 
 ## [Ship repaired](Ship-repaired-event)
 Triggered when you repair your ship.
-
-## [Ship repurchased](Ship-repurchased-event)
-Triggered when you repurchase your ship.
 
 ## [Ship restocked](Ship-restocked-event)
 Triggered when you restock your ship's ammunition.

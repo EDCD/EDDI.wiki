@@ -22,6 +22,18 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.faction}*  - The faction receiving the mission
 
+  - *{event.factionEffects}*  - The faction effects from completing the mission, as a list
+
+  - *{event.factionEffects[\<index\>].faction}*  - The influenced faction
+
+  - *{event.factionEffects[\<index\>].influences}*  - Influences, as a list
+
+  - *{event.factionEffects[\<index\>].influences[\<index\>].influence}*  - The influence impact (in plusses)
+
+  - *{event.factionEffects[\<index\>].influences[\<index\>].systemAddress}*  - The system address of the influenced system
+
+  - *{event.factionEffects[\<index\>].reputation}*  - The reputation impact (in plusses)
+
   - *{event.materialsrewards}*  - The materials rewarded for completing the mission
 
   - *{event.materialsrewards[\<index\>].amount}* 
@@ -93,6 +105,18 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI mission completed donation}*  - The monetary donation when completing the mission
 
   - *{TXT:EDDI mission completed faction}*  - The faction receiving the mission
+
+  - *{INT:EDDI mission completed faction effects}*  - The faction effects from completing the mission, as a list
+
+  - *{TXT:EDDI mission completed faction effects \<index\> faction}*  - The influenced faction
+
+  - *{INT:EDDI mission completed faction effects \<index\> influences}*  - Influences, as a list
+
+  - *{TXT:EDDI mission completed faction effects \<index\> influences \<index\> influence}*  - The influence impact (in plusses)
+
+  - *{DEC:EDDI mission completed faction effects \<index\> influences \<index\> system address}*  - The system address of the influenced system
+
+  - *{TXT:EDDI mission completed faction effects \<index\> reputation}*  - The reputation impact (in plusses)
 
   - *{INT:EDDI mission completed materialsrewards}*  - The materials rewarded for completing the mission
 
