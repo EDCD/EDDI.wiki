@@ -10,6 +10,9 @@ Details of how EDDI works:
 FAQ:
 
   * [Customising the "Message Received" script](Customising-the-Message-Received-script)
+  * [Help](Help) - how to use the Speech Responder and documentation of customized functions available in the Speech Responder
+  * [Variables](Variables) - variables available from the Speech Responder
+  * [Lexicons](Lexicons) - (for advanced users) how to customize the pronunciation of words with lexicons
 
 If something is not working right:
 
