@@ -1,6 +1,8 @@
 This page assumes that you are familiar with C#/.NET development.
 
-Download and extract the [latest source code](https://github.com/EDCD/EDDI/releases) (or fork and clone if you're comfortable with using Git). This will build and run just fine, except that to optionally use Frontier's Companion API ("cAPI") you will need to take some additional steps.
+Download and install [Git](https://git-scm.com/). This is currently required to provide detailed versioning data for telemetry.
+
+Download and extract the [latest source code](https://github.com/EDCD/EDDI/releases) (or fork and clone if you're comfortable with using Git). Set `Eddi` as the starting project. This will build and run just fine, except that to optionally use Frontier's Companion API ("cAPI") you will need to take some additional steps.
 
 It is perfectly fine to omit the following steps and do without the cAPI.
 
