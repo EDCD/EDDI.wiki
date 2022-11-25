@@ -74,6 +74,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.materials[\<index\>].minimum}* 
 
+  - *{event.materials[\<index\>].Rarity}* 
+
+  - *{event.materials[\<index\>].Rarity.invariantName}* 
+
+  - *{event.materials[\<index\>].Rarity.level}* 
+
+  - *{event.materials[\<index\>].Rarity.name}* 
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI technology broker)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -147,6 +155,12 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI technology broker materials \<index\> maximum}* 
 
   - *{INT:EDDI technology broker materials \<index\> minimum}* 
+
+  - *{TXT:EDDI technology broker materials \<index\> rarity invariant name}* 
+
+  - *{INT:EDDI technology broker materials \<index\> rarity level}* 
+
+  - *{TXT:EDDI technology broker materials \<index\> rarity name}* 
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

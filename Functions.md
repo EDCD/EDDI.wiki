@@ -42,6 +42,7 @@ Cottle's library is extended with several functions listed below ([detailed docu
 * RouteDetails()
 * SecondsSince()
 * SecurityLevelDetails()
+* SetClipboard()
 * SetState()
 * ShipCallsign()
 * ShipDetails()

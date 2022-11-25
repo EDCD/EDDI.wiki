@@ -219,3 +219,5 @@ Documentation.chw
 
 # AxoCover
 .axoCover/runs
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json

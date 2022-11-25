@@ -20,6 +20,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.inventory[\<index\>].minimum}* 
 
+  - *{event.inventory[\<index\>].Rarity}* 
+
+  - *{event.inventory[\<index\>].Rarity.invariantName}* 
+
+  - *{event.inventory[\<index\>].Rarity.level}* 
+
+  - *{event.inventory[\<index\>].Rarity.name}* 
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI material inventory)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -39,6 +47,12 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI material inventory \<index\> maximum}* 
 
   - *{INT:EDDI material inventory \<index\> minimum}* 
+
+  - *{TXT:EDDI material inventory \<index\> rarity invariant name}* 
+
+  - *{INT:EDDI material inventory \<index\> rarity level}* 
+
+  - *{TXT:EDDI material inventory \<index\> rarity name}* 
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

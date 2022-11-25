@@ -1,11 +1,34 @@
 Triggered when the commander's location is reported, usually when they reload their game..
 
+Where values are indexed (the compartments on a ship for example), the index will be represented by '*\<index\>*'.
+For VoiceAttack, a variable with the root name of the indexed array shall identify the total number of entries in the array. For example, if compartments 1 and 2 are available then the value of the corresponding 'compartments' variable will be 2.
+
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
   - *{event.bodyname}*  - The nearest body to the commander
 
   - *{event.bodytype}*  - The type of the nearest body to the commander
+
+  - *{event.conflicts}*  - A list of conflict objects describing any conflicts between factions in the system, if any
+
+  - *{event.conflicts[\<index\>].conflictdays}* 
+
+  - *{event.conflicts[\<index\>].faction1}* 
+
+  - *{event.conflicts[\<index\>].faction1dayswon}* 
+
+  - *{event.conflicts[\<index\>].faction2}* 
+
+  - *{event.conflicts[\<index\>].faction2dayswon}* 
+
+  - *{event.conflicts[\<index\>].margin}* 
+
+  - *{event.conflicts[\<index\>].stake}* 
+
+  - *{event.conflicts[\<index\>].state}* 
+
+  - *{event.conflicts[\<index\>].status}* 
 
   - *{event.distancefromstar}*  - The distance of the nearest body (when close) from the main star
 
@@ -14,6 +37,54 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.economy}*  - The economy of the system in which the commander resides
 
   - *{event.economy2}*  - The secondary economy of the system in which the commander resides, if any
+
+  - *{event.factions}*  - A list of faction objects describing the factions in the system, if any
+
+  - *{event.factions[\<index\>].allegiance}* 
+
+  - *{event.factions[\<index\>].government}* 
+
+  - *{event.factions[\<index\>].myreputation}* 
+
+  - *{event.factions[\<index\>].name}* 
+
+  - *{event.factions[\<index\>].presences}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].invariantName}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].name}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].happiness}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].influence}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.invariantName}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.name}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].trend}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.invariantName}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.name}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].trend}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].state}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].systemName}* 
+
+  - *{event.factions[\<index\>].squadronfaction}* 
 
   - *{event.latitude}*  - The latitude of the commander (if on the ground)
 
@@ -67,6 +138,26 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI location bodytype}*  - The type of the nearest body to the commander
 
+  - *{INT:EDDI location conflicts}*  - A list of conflict objects describing any conflicts between factions in the system, if any
+
+  - *{INT:EDDI location conflicts \<index\> conflictdays}* 
+
+  - *{TXT:EDDI location conflicts \<index\> faction1}* 
+
+  - *{INT:EDDI location conflicts \<index\> faction1dayswon}* 
+
+  - *{TXT:EDDI location conflicts \<index\> faction2}* 
+
+  - *{INT:EDDI location conflicts \<index\> faction2dayswon}* 
+
+  - *{INT:EDDI location conflicts \<index\> margin}* 
+
+  - *{TXT:EDDI location conflicts \<index\> stake}* 
+
+  - *{TXT:EDDI location conflicts \<index\> state}* 
+
+  - *{TXT:EDDI location conflicts \<index\> status}* 
+
   - *{DEC:EDDI location distancefromstar}*  - The distance of the nearest body (when close) from the main star
 
   - *{BOOL:EDDI location docked}*  - True if the commander is docked
@@ -74,6 +165,50 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI location economy}*  - The economy of the system in which the commander resides
 
   - *{TXT:EDDI location economy2}*  - The secondary economy of the system in which the commander resides, if any
+
+  - *{INT:EDDI location factions}*  - A list of faction objects describing the factions in the system, if any
+
+  - *{TXT:EDDI location factions \<index\> allegiance}* 
+
+  - *{TXT:EDDI location factions \<index\> government}* 
+
+  - *{DEC:EDDI location factions \<index\> myreputation}* 
+
+  - *{TXT:EDDI location factions \<index\> name}* 
+
+  - *{INT:EDDI location factions \<index\> presences}* 
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> active states}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> active states \<index\> invariant name}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> active states \<index\> name}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> happiness}* 
+
+  - *{DEC:EDDI location factions \<index\> presences \<index\> influence}* 
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> pending states}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> pending states \<index\> faction state invariant name}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> pending states \<index\> faction state name}* 
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> pending states \<index\> trend}* 
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> recovering states}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> recovering states \<index\> faction state invariant name}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> recovering states \<index\> faction state name}* 
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> recovering states \<index\> trend}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> state}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> system name}* 
+
+  - *{BOOL:EDDI location factions \<index\> squadronfaction}* 
 
   - *{DEC:EDDI location latitude}*  - The latitude of the commander (if on the ground)
 

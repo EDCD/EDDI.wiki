@@ -34,6 +34,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.materials[\<index\>].minimum}* 
 
+  - *{event.materials[\<index\>].Rarity}* 
+
+  - *{event.materials[\<index\>].Rarity.invariantName}* 
+
+  - *{event.materials[\<index\>].Rarity.level}* 
+
+  - *{event.materials[\<index\>].Rarity.name}* 
+
   - *{event.module}*  - The module being crafted
 
   - *{event.quality}*  - The progression of the blueprint at the current level, expressed as a percentage
@@ -71,6 +79,12 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI modification crafted materials \<index\> maximum}* 
 
   - *{INT:EDDI modification crafted materials \<index\> minimum}* 
+
+  - *{TXT:EDDI modification crafted materials \<index\> rarity invariant name}* 
+
+  - *{INT:EDDI modification crafted materials \<index\> rarity level}* 
+
+  - *{TXT:EDDI modification crafted materials \<index\> rarity name}* 
 
   - *{TXT:EDDI modification crafted module}*  - The module being crafted
 

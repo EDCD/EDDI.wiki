@@ -5,6 +5,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodyname}*  - The name of the destination body, if any
 
+  - *{event.docked}*  - True if docked with the carrier as it jumps
+
   - *{event.shortname}*  - The short name of the destination body, if any
 
   - *{event.systemname}*  - The name of the destination star system
@@ -16,6 +18,8 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{TXT:EDDI carrier jump engaged bodyname}*  - The name of the destination body, if any
+
+  - *{BOOL:EDDI carrier jump engaged docked}*  - True if docked with the carrier as it jumps
 
   - *{TXT:EDDI carrier jump engaged shortname}*  - The short name of the destination body, if any
 

@@ -6,9 +6,9 @@ For VoiceAttack, a variable with the root name of the indexed array shall identi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  - *{event.bodyname}*  - The body where surface signals were detected
+  - *{event.bodyname}*  - The ring where hotspots were detected
 
-  - *{event.hotspots}*  - A list of hotspots (as objects)
+  - *{event.hotspots}*  - A list of ring hotspots (as objects with properties 'commodity' and 'amount')
 
   - *{event.hotspots[\<index\>].amount}* 
 
@@ -20,9 +20,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ring h
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI ring hotspots detected bodyname}*  - The body where surface signals were detected
+  - *{TXT:EDDI ring hotspots detected bodyname}*  - The ring where hotspots were detected
 
-  - *{INT:EDDI ring hotspots detected hotspots}*  - A list of hotspots (as objects)
+  - *{INT:EDDI ring hotspots detected hotspots}*  - A list of ring hotspots (as objects with properties 'commodity' and 'amount')
 
   - *{INT:EDDI ring hotspots detected hotspots \<index\> amount}* 
 

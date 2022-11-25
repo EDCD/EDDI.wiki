@@ -9,7 +9,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.contribution}*  - The resource contributed
 
-  - *{event.contributiontype}*  - The type of contribution (Commodity, Material)
+  - *{event.contributiontype}*  - The type of contribution (Commodity, Materials)
 
   - *{event.engineer}*  - The name of the engineer with whom you have progressed
 
@@ -27,7 +27,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI engineer contributed contribution}*  - The resource contributed
 
-  - *{TXT:EDDI engineer contributed contributiontype}*  - The type of contribution (Commodity, Material)
+  - *{TXT:EDDI engineer contributed contributiontype}*  - The type of contribution (Commodity, Materials)
 
   - *{TXT:EDDI engineer contributed engineer}*  - The name of the engineer with whom you have progressed
 

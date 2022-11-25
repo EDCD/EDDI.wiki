@@ -30,6 +30,9 @@ Triggered when you redeem a combat bond.
 ## [Book transport](Book-transport-event)
 Triggered when booking a taxi or deployment for on foot combat.
 
+## [Bookmark details](Bookmark-details-event)
+Triggered when a bookmark has been added or updated.
+
 ## [Bounty awarded](Bounty-awarded-event)
 Triggered when you are awarded a bounty.
 
@@ -57,8 +60,26 @@ Triggered when you deploy or retract your cargo scoop.
 ## [Cargo wingupdate](Cargo-wingupdate-event)
 Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
+## [Carrier bank transfer](Carrier-bank-transfer-event)
+Triggered when you transfer money to or from your fleet carrier.
+
 ## [Carrier cooldown](Carrier-cooldown-event)
 Triggered when you either were docked at a fleet carrier during a jump or are the fleet carrier owner and it completes its cooldown.
+
+## [Carrier decommission cancelled](Carrier-decommission-cancelled-event)
+Triggered when you cancel the decommissioning of your fleet carrier.
+
+## [Carrier decommission scheduled](Carrier-decommission-scheduled-event)
+Triggered when you request the decommissioning of your fleet carrier.
+
+## [Carrier docking permission](Carrier-docking-permission-event)
+Triggered when changing the docking permission criteria at your fleet carrier.
+
+## [Carrier finance](Carrier-finance-event)
+Triggered when changing tax rates or reserve funds at your fleet carrier.
+
+## [Carrier fuel deposit](Carrier-fuel-deposit-event)
+Triggered when depositing fuel at your fleet carrier.
 
 ## [Carrier jump cancelled](Carrier-jump-cancelled-event)
 Triggered when you cancel a scheduled fleet carrier jump.
@@ -72,8 +93,20 @@ Triggered when you request that your fleet carrier performs a jump.
 ## [Carrier jumped](Carrier-jumped-event)
 Triggered when you are docked at a fleet carrier as it completes a jump.
 
+## [Carrier name changed](Carrier-name-changed-event)
+Triggered when your fleet carrier’s name is changed.
+
 ## [Carrier pads locked](Carrier-pads-locked-event)
 Triggered when your fleet carrier locks landing pads prior to jumping.
+
+## [Carrier purchased](Carrier-purchased-event)
+Triggered when you purchase a fleet carrier.
+
+## [Carrier service changed](Carrier-service-changed-event)
+Triggered when you change the services available at your fleet carrier.
+
+## [Carrier stats](Carrier-stats-event)
+Triggered when you open the carrier management screen.
 
 ## [Cleared save](Cleared-save-event)
 Triggered when you clear your save.
@@ -168,6 +201,9 @@ Triggered when crewmember combat rank increases.
 ## [Crew role changed](Crew-role-changed-event)
 Triggered when your role in the crew changes.
 
+## [Crew session ended](Crew-session-ended-event)
+Triggered when you disband your crew and end the multicrew session.
+
 ## [Data scanned](Data-scanned-event)
 Triggered when scanning some types of data links.
 
@@ -254,6 +290,9 @@ Triggered when you incur a fine.
 
 ## [Fine paid](Fine-paid-event)
 Triggered when you pay a fine.
+
+## [Fleet carrier materials](Fleet-carrier-materials-event)
+Triggered when the FCMaterials.json file has been updated.
 
 ## [Flight assist](Flight-assist-event)
 Triggered when flight assist is toggled.
@@ -420,8 +459,17 @@ Triggered when the game music 'mood' changes.
 ## [Nav beacon scan](Nav-beacon-scan-event)
 Triggered when you scan a nav beacon, before the scan data for all the bodies in the system is written into the journal.
 
+## [Nav route](Nav-route-event)
+Triggered when the navigation route is updated.
+
+## [Near bookmark](Near-bookmark-event)
+Triggered when entering or departing the nearby radius of a bookmark.
+
 ## [Near surface](Near-surface-event)
 Triggered when you enter or depart the gravity well around a surface.
+
+## [Next destination](Next-destination-event)
+Triggered when selecting an in-system destination.
 
 ## [Next jump](Next-jump-event)
 Triggered when selecting a star system to jump to.
@@ -440,6 +488,9 @@ Triggered when the Outfitting.json file has been updated.
 
 ## [Passengers](Passengers-event)
 Triggered at startup, with basic information of the Passenger Manifest.
+
+## [Permit acquired](Permit-acquired-event)
+Triggered when you acquire a permit from the mission board.
 
 ## [Power commodity delivered](Power-commodity-delivered-event)
 Triggered when a commander delivers a commodity to a power.
@@ -624,8 +675,14 @@ Triggered when surface signal sources are detected.
 ## [Synthesised](Synthesised-event)
 Triggered when you synthesise something from materials.
 
+## [System faction changed](System-faction-changed-event)
+Triggered when there is a change in the controlling faction of a watched system.
+
 ## [System scan complete](System-scan-complete-event)
 Triggered after having identified all bodies in the system.
+
+## [System state changed](System-state-changed-event)
+Triggered when there is a change in the state of a watched system.
 
 ## [Technology broker](Technology-broker-event)
 Triggered when using the Technology Broker to unlock new purchasable technology.

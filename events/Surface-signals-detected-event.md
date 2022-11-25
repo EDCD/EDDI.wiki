@@ -8,6 +8,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodyname}*  - The body where surface signals were detected
 
+  - *{event.detectionType}*  - The signal detection type (either 'FSS' or 'SAA'
+
   - *{event.surfacesignals}*  - A list of signals (as objects)
 
   - *{event.surfacesignals[\<index\>].amount}* 
@@ -21,6 +23,8 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{TXT:EDDI surface signals detected bodyname}*  - The body where surface signals were detected
+
+  - *{TXT:EDDI surface signals detected detection type}*  - The signal detection type (either 'FSS' or 'SAA'
 
   - *{INT:EDDI surface signals detected surfacesignals}*  - A list of signals (as objects)
 

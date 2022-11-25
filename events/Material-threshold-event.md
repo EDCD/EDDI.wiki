@@ -36,6 +36,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.material.blueprints[\<index\>].materials[\<index\>].minimum}* 
 
+  - *{event.material.blueprints[\<index\>].materials[\<index\>].Rarity}* 
+
+  - *{event.material.blueprints[\<index\>].materials[\<index\>].Rarity.invariantName}* 
+
+  - *{event.material.blueprints[\<index\>].materials[\<index\>].Rarity.level}* 
+
+  - *{event.material.blueprints[\<index\>].materials[\<index\>].Rarity.name}* 
+
   - *{event.material.blueprints[\<index\>].name}* 
 
   - *{event.material.bodyname}* 
@@ -91,6 +99,12 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI material threshold material blueprints \<index\> materials \<index\> maximum}* 
 
   - *{INT:EDDI material threshold material blueprints \<index\> materials \<index\> minimum}* 
+
+  - *{TXT:EDDI material threshold material blueprints \<index\> materials \<index\> rarity invariant name}* 
+
+  - *{INT:EDDI material threshold material blueprints \<index\> materials \<index\> rarity level}* 
+
+  - *{TXT:EDDI material threshold material blueprints \<index\> materials \<index\> rarity name}* 
 
   - *{TXT:EDDI material threshold material blueprints \<index\> name}* 
 

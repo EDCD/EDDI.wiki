@@ -1,0 +1,30 @@
+Triggered when you transfer money to or from your fleet carrier.
+
+When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
+
+
+  - *{event.bankBalance}*  - The fleet carrier's updated credit balance
+
+  - *{event.cmdrBalance}*  - Your updated credit balance
+
+  - *{event.deposit}*  - The amount deposited with the fleet carrier
+
+  - *{event.withdrawal}*  - The amount withdrawn from the fleet carrier
+
+
+To respond to this event in VoiceAttack, create a command entitled ((EDDI carrier bank transfer)). VoiceAttack variables will be generated to allow you to access the event information.
+
+The following VoiceAttack variables are available for this event:
+
+
+  - *{DEC:EDDI carrier bank transfer bank balance}*  - The fleet carrier's updated credit balance
+
+  - *{DEC:EDDI carrier bank transfer cmdr balance}*  - Your updated credit balance
+
+  - *{DEC:EDDI carrier bank transfer deposit}*  - The amount deposited with the fleet carrier
+
+  - *{DEC:EDDI carrier bank transfer withdrawal}*  - The amount withdrawn from the fleet carrier
+
+
+For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
+

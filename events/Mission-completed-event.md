@@ -48,6 +48,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.materialsrewards[\<index\>].minimum}* 
 
+  - *{event.materialsrewards[\<index\>].Rarity}* 
+
+  - *{event.materialsrewards[\<index\>].Rarity.invariantName}* 
+
+  - *{event.materialsrewards[\<index\>].Rarity.level}* 
+
+  - *{event.materialsrewards[\<index\>].Rarity.name}* 
+
   - *{event.microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
 
   - *{event.microresourcerewards}*  - The micro-resource (on foot items) rewarded for completing the mission
@@ -131,6 +139,12 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI mission completed materialsrewards \<index\> maximum}* 
 
   - *{INT:EDDI mission completed materialsrewards \<index\> minimum}* 
+
+  - *{TXT:EDDI mission completed materialsrewards \<index\> rarity invariant name}* 
+
+  - *{INT:EDDI mission completed materialsrewards \<index\> rarity level}* 
+
+  - *{TXT:EDDI mission completed materialsrewards \<index\> rarity name}* 
 
   - *{TXT:EDDI mission completed microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
 

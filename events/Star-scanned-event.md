@@ -64,7 +64,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.rings[\<index\>].composition}* 
 
+  - *{event.rings[\<index\>].hotspots}* 
+
+  - *{event.rings[\<index\>].hotspots[\<index\>].amount}* 
+
+  - *{event.rings[\<index\>].hotspots[\<index\>].commodity}* 
+
   - *{event.rings[\<index\>].innerradius}* 
+
+  - *{event.rings[\<index\>].mapped}* 
 
   - *{event.rings[\<index\>].mass}* 
 
@@ -164,7 +172,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI star scanned rings \<index\> composition}* 
 
+  - *{INT:EDDI star scanned rings \<index\> hotspots}* 
+
+  - *{INT:EDDI star scanned rings \<index\> hotspots \<index\> amount}* 
+
+  - *{TXT:EDDI star scanned rings \<index\> hotspots \<index\> commodity}* 
+
   - *{DEC:EDDI star scanned rings \<index\> innerradius}* 
+
+  - *{DATE:EDDI star scanned rings \<index\> mapped}* 
 
   - *{DEC:EDDI star scanned rings \<index\> mass}* 
 
