@@ -13,6 +13,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.player}*  - True if the sender is a player
 
+  - *{event.seed}*  - A seed number generated from the sender information. This can be used with the VoiceDetails() function to assign a voice to a message sender.
+
   - *{event.source}*  - The localized source of the transmission
 
   - *{event.source_invariant}*  - The invariant source of the transmission
@@ -32,6 +34,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI message received message}*  - The message
 
   - *{BOOL:EDDI message received player}*  - True if the sender is a player
+
+  - *{INT:EDDI message received seed}*  - A seed number generated from the sender information. This can be used with the VoiceDetails() function to assign a voice to a message sender.
 
   - *{TXT:EDDI message received source}*  - The localized source of the transmission
 
