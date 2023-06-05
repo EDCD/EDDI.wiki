@@ -1,4 +1,4 @@
-Triggered when the player selects a target.
+Triggered when the player selects a non-Thargoid target.
 
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 

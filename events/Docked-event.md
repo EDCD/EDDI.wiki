@@ -28,7 +28,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.secondeconomy}*  - The secondary economy of the station at which the commander has docked
 
-  - *{event.state}*  - The special state of the station, if applicable (e.g. "Damaged", "UnderAttack", "UnderRepairs")
+  - *{event.state}*  - The state of the station (e.g. "Abandoned", "Damaged", "Normal Operation", "Under Attack", "Under Repairs")
 
   - *{event.station}*  - The station at which the commander has docked
 
@@ -68,7 +68,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI docked secondeconomy}*  - The secondary economy of the station at which the commander has docked
 
-  - *{TXT:EDDI docked state}*  - The special state of the station, if applicable (e.g. "Damaged", "UnderAttack", "UnderRepairs")
+  - *{TXT:EDDI docked state}*  - The state of the station (e.g. "Abandoned", "Damaged", "Normal Operation", "Under Attack", "Under Repairs")
 
   - *{TXT:EDDI docked station}*  - The station at which the commander has docked
 

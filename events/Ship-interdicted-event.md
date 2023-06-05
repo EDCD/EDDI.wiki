@@ -9,6 +9,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.iscommander}*  - If the player carrying out the interdiction is a commander (as opposed to an NPC)
 
+  - *{event.isthargoid}*  - If a Thargoid is carrying out the interdiction
+
   - *{event.power}*  - The power of the NPC carrying out the interdiction
 
   - *{event.rating}*  - The combat rating of the commander or NPC carrying out the interdiction
@@ -28,6 +30,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI ship interdicted interdictor}*  - The name of the commander or NPC carrying out the interdiction
 
   - *{BOOL:EDDI ship interdicted iscommander}*  - If the player carrying out the interdiction is a commander (as opposed to an NPC)
+
+  - *{BOOL:EDDI ship interdicted isthargoid}*  - If a Thargoid is carrying out the interdiction
 
   - *{TXT:EDDI ship interdicted power}*  - The power of the NPC carrying out the interdiction
 

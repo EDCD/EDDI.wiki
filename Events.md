@@ -358,7 +358,7 @@ Triggered when you sell limpets to a station.
 Triggered when the commander's location is reported, usually when they reload their game..
 
 ## [Low fuel](Low-fuel-event)
-Triggered when your fuel level falls below 25%.
+Triggered when your fuel level falls below 25% and in 5% increments thereafter.
 
 ## [Market](Market-event)
 Triggered when the Market.json file has been updated.
@@ -598,7 +598,10 @@ Triggered when you repair your ship.
 Triggered when you restock your ship's ammunition.
 
 ## [Ship shutdown](Ship-shutdown-event)
-Triggered when your ship's system are shutdown.
+Triggered when your ship's system is forced to shutdown.
+
+## [Ship shutdown reboot](Ship-shutdown-reboot-event)
+Triggered when your ship's system reboots after a forced shutdown.
 
 ## [Ship sold](Ship-sold-event)
 Triggered when you sell a ship.
@@ -610,7 +613,7 @@ Triggered when you sell a ship to raise funds on the rebuy screen.
 Triggered when you swap a ship.
 
 ## [Ship targeted](Ship-targeted-event)
-Triggered when the player selects a target.
+Triggered when the player selects a non-Thargoid target.
 
 ## [Ship transfer initiated](Ship-transfer-initiated-event)
 Triggered when you initiate a ship transfer.

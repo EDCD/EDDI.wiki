@@ -108,6 +108,34 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
+  - *{event.ThargoidWar}*  - Thargoid war data, when applicable
+
+  - *{event.ThargoidWar.CurrentState}*  - The current phase of the Thargoid war, as a localizable object.
+
+  - *{event.ThargoidWar.CurrentState.invariantName}* 
+
+  - *{event.ThargoidWar.CurrentState.name}* 
+
+  - *{event.ThargoidWar.FailureState}*  - The next phase of the Thargoid war, if success is not achieved, as a localizable object.
+
+  - *{event.ThargoidWar.FailureState.invariantName}* 
+
+  - *{event.ThargoidWar.FailureState.name}* 
+
+  - *{event.ThargoidWar.progress}*  - Percent progress in achieving a success state in the current phase of the Thargoid war. Progress can decrease if success is not reached before the weekly 'tick'.
+
+  - *{event.ThargoidWar.remainingDays}*  - The number of remaining days in the current phase of the Thargoid war.
+
+  - *{event.ThargoidWar.remainingPorts}*  - The number of ports which have not yet fallen into Thargoid control.
+
+  - *{event.ThargoidWar.succeeded}*  - True if commanders have achieved a success state in the current phase of the Thargoid war.
+
+  - *{event.ThargoidWar.SuccessState}*  - The next phase of the Thargoid war, if success is achieved, as a localizable object.
+
+  - *{event.ThargoidWar.SuccessState.invariantName}* 
+
+  - *{event.ThargoidWar.SuccessState.name}* 
+
   - *{event.x}*  - The X co-ordinate of the system to which the commander has jumped
 
   - *{event.y}*  - The Y co-ordinate of the system to which the commander has jumped
@@ -217,6 +245,26 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI jumped system}*  - The name of the system to which the commander has jumped
 
   - *{BOOL:EDDI jumped taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
+
+  - *{TXT:EDDI jumped thargoid war current state invariant name}* 
+
+  - *{TXT:EDDI jumped thargoid war current state name}* 
+
+  - *{TXT:EDDI jumped thargoid war failure state invariant name}* 
+
+  - *{TXT:EDDI jumped thargoid war failure state name}* 
+
+  - *{DEC:EDDI jumped thargoid war progress}*  - Percent progress in achieving a success state in the current phase of the Thargoid war. Progress can decrease if success is not reached before the weekly 'tick'.
+
+  - *{INT:EDDI jumped thargoid war remaining days}*  - The number of remaining days in the current phase of the Thargoid war.
+
+  - *{INT:EDDI jumped thargoid war remaining ports}*  - The number of ports which have not yet fallen into Thargoid control.
+
+  - *{BOOL:EDDI jumped thargoid war succeeded}*  - True if commanders have achieved a success state in the current phase of the Thargoid war.
+
+  - *{TXT:EDDI jumped thargoid war success state invariant name}* 
+
+  - *{TXT:EDDI jumped thargoid war success state name}* 
 
   - *{DEC:EDDI jumped x}*  - The X co-ordinate of the system to which the commander has jumped
 

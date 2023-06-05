@@ -9,6 +9,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.target}*  - The target frame (Supercruise/Hyperspace)
 
+  - *{event.taxijump}*  - True if traveling via taxi
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI fsd engaged)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -20,6 +22,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI fsd engaged system}*  - The destination system (only if type is Hyperspace)
 
   - *{TXT:EDDI fsd engaged target}*  - The target frame (Supercruise/Hyperspace)
+
+  - *{BOOL:EDDI fsd engaged taxijump}*  - True if traveling via taxi
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

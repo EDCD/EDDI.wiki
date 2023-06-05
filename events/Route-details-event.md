@@ -12,6 +12,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
 
+  - *{event.missionids[\<index\>]}* 
+
   - *{event.route}*  - A list of the system names which are visited during the route, if applicable
 
   - *{event.route[\<index\>]}* 
@@ -37,6 +39,8 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI route details distance}*  - The distance to the next star system waypoint
 
   - *{INT:EDDI route details missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
+
+  - *{DEC:EDDI route details missionids \<index\>}* 
 
   - *{INT:EDDI route details route}*  - A list of the system names which are visited during the route, if applicable
 
