@@ -14,9 +14,9 @@ If EDDI is installed in the correct location and plugin support is enabled you s
 
 ## EDDI's VoiceAttack Profile
 
-EDDI provides a VoiceAttack profile with some basic commands.  This is not a control profile, in that it does not provide you with the ability to control the ship, it does allow the user to interact with EDDI with phrases such as "please could you repeat that" and questions such as "what use is decoded emission data?"  It also allows you to bring up EDDI's configuration UI with the "Configure EDDI" command.
+EDDI provides a VoiceAttack profile with some basic commands to get you started.  This is not a control profile in that it does not provide you with the ability to control the ship.  It allows you to display and manipulate EDDI's User Interface with commands like "Configure EDDI" and demonstrates how you can interact with EDDI via the plugin using command phrases such as "please could you repeat that" and questions such as "what use is decoded emission data?"
 
-The profile is available in the EDDI installation directory as EDDI.vap.
+The profile is available in the EDDI installation directory (normally "C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack\Apps\EDDI" or "C:\Program Files (x86)\VoiceAttack\Apps\EDDI") as EDDI.vap. To make the commands in this profile both available and easily updateable, we recommend [importing the profile into VoiceAttack](https://voiceattack.com/VoiceAttackHelp.pdf#page=134) and supplementing your base profile with EDDI profile commands via the ['Include commands from other profiles'](https://voiceattack.com/VoiceAttackHelp.pdf#page=8) profile option.
 
 **_Disclaimer: We recommend that users check the terms and conditions of third party licensing agreements prior to linking or using EDDI's VoiceAttack profile with any licensed third party product. We shall not be held responsible for any third party licensing claims that arise from breaches of third party licensing agreements._**
 
@@ -29,6 +29,7 @@ Where values are indexed (the compartments on a ship for example), the zero-base
 ## Commander Variables
 
   * {TXT:Name}: the name of the commander
+  * {INT:Inara id}: the Inara ID of the commander (if set)
   * {INT:Combat rating}: the combat rating of the commander, with 0 being Harmless and 8 being Elite
   * {TXT:Combat rank}: the combat rank of the commander, from Harmless to Elite
   * {INT:Trade rating}: the trade rating of the commander, with 0 being Penniless and 8 being Elite
@@ -297,24 +298,24 @@ Note: "Tiny" hardpoints are utility slots.
   * {DEC:Ship compartment *\<index\>* module station cost}: the purchase cost of this module at this station (not set if not for sale at the station)
   * {DEC:Ship compartment *\<index\>* module station discount}: the number of credits discount of the module over that currently fitted (not set if no additional discount)
   * {TXT:Ship compartment *\<index\>* module station discount (spoken)}: the number of credits discount of the module over that currently fitted as would be spoken (not set if no additional discount)
-  * {TXT:Last station name}: the name of the last station the commander docked at
-  * {TXT:Last station faction}: the name of the controlling faction of the last station
-  * {TXT:Last station government}: the name of the government of the last station
-  * {TXT:Last station allegiance}: the name of the allegiance of the last station (Federation, Empire, etc.)
-  * {TXT:Last station state}: the name of the state of the last station (boom, outbreak, etc.)
-  * {DEC:Last station distance from star}: the distance from the primary star to this station, in light seconds
-  * {TXT:Last station primary economy}: the primary economy of this station (extraction, prison colony, etc.)
-  * {BOOL:Last station has refuel}: true if this station has refuel capability
-  * {BOOL:Last station has rearm}: true if this station has rearm capability
-  * {BOOL:Last station has repair}: true if this station has repair capability
-  * {BOOL:Last station has market}: true if this station has a commodities market
-  * {BOOL:Last station has black market}: true if this station has a black market
-  * {BOOL:Last station has outfitting}: true if this station has outfitting
-  * {BOOL:Last station has shipyard}: true if this station has a shipyard
+  * {TXT:Current station name}: the name of the current station where the commander is docked
+  * {TXT:Current station faction}: the name of the controlling faction of the current station
+  * {TXT:Current station government}: the name of the government of the current station
+  * {TXT:Current station allegiance}: the name of the allegiance of the current station (Federation, Empire, etc.)
+  * {TXT:Current station state}: the name of the state of the current station (boom, outbreak, etc.)
+  * {DEC:Current station distance from star}: the distance from the primary star to this station, in light seconds
+  * {TXT:Current station primary economy}: the primary economy of this station (extraction, prison colony, etc.)
+  * {BOOL:Current station has refuel}: true if this station has refuel capability
+  * {BOOL:Current station has rearm}: true if this station has rearm capability
+  * {BOOL:Current station has repair}: true if this station has repair capability
+  * {BOOL:Current station has market}: true if this station has a commodities market
+  * {BOOL:Current station has black market}: true if this station has a black market
+  * {BOOL:Current station has outfitting}: true if this station has outfitting
+  * {BOOL:Current station has shipyard}: true if this station has a shipyard
 
 ### Home Station Variables
 
-  * Like "Current Station Variables", except prefixed with `Home station` rather than `Last station`
+  * Like "Current Station Variables", except prefixed with `Home station` rather than `Current station`
 
 ## Shipyard Variables
 
@@ -456,7 +457,7 @@ To use this function in your own commands set the 'Volume' parameter then use th
 
 ## Information functions
 
-### coriolis, edshipyard, eddbsystem, or eddbstation
+### coriolis, edshipyard, inaracarrier, inaraprofile, inarasystem, or inarastation
 
 Looks up the current ship, the current starsystem, or the current station (as applicable). A web uri is written to '\{TXT: EDDI uri\}' and, unless '\{BOOL:EDDI open uri in browser\}' has been set to false, the uri is opened in the default browser.
 
