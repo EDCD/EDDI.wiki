@@ -56,7 +56,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.periapsisprobability}*  - The cumulative probability describing the stars's argument of periapsis, relative to other stars of the same stellar class
 
-  - *{event.radius}*  - The radius of the star that has been scanned, in metres
+  - *{event.radius}*  - The radius of the star that has been scanned, in kilometres
 
   - *{event.radiusprobability}*  - The probablility of finding a star of this class with this radius
 
@@ -164,7 +164,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI star scanned periapsisprobability}*  - The cumulative probability describing the stars's argument of periapsis, relative to other stars of the same stellar class
 
-  - *{DEC:EDDI star scanned radius}*  - The radius of the star that has been scanned, in metres
+  - *{DEC:EDDI star scanned radius}*  - The radius of the star that has been scanned, in kilometres
 
   - *{DEC:EDDI star scanned radiusprobability}*  - The probablility of finding a star of this class with this radius
 

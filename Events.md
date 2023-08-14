@@ -313,10 +313,10 @@ Triggered when your ship enters or exits glide.
 Triggered when you deploy or retract your hardpoints.
 
 ## [Heat damage](Heat-damage-event)
-Triggered when your ship is taking damage from excessive heat.
+Triggered when you begin to take hull damage due to excessive heat..
 
 ## [Heat warning](Heat-warning-event)
-Triggered when your ship's heat exceeds 100%.
+Triggered when your ship's heat exceeds 100% and you begin to take module damage..
 
 ## [Hull damaged](Hull-damaged-event)
 Triggered when your hull is damaged to a certain extent.
