@@ -8,23 +8,27 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.added}*  - The items added to your backpack (as a list of objects)
 
-  - *{event.added[\<index\>].amount}* 
+  - *{event.added[\<index\>].amount}*  - The amount of the micro resource
 
-  - *{event.added[\<index\>].category}* 
+  - *{event.added[\<index\>].category}*  - The localized category of the micro resource
 
-  - *{event.added[\<index\>].name}* 
+  - *{event.added[\<index\>].invariantCategory}*  - The invariant category of the micro resource
 
-  - *{event.added[\<index\>].price}* 
+  - *{event.added[\<index\>].invariantName}*  - The invariant name of the micro resource
+
+  - *{event.added[\<index\>].name}*  - The localized name of the micro resource
 
   - *{event.removed}*  - The items added to your backpack (as a list of objects)
 
-  - *{event.removed[\<index\>].amount}* 
+  - *{event.removed[\<index\>].amount}*  - The amount of the micro resource
 
-  - *{event.removed[\<index\>].category}* 
+  - *{event.removed[\<index\>].category}*  - The localized category of the micro resource
 
-  - *{event.removed[\<index\>].name}* 
+  - *{event.removed[\<index\>].invariantCategory}*  - The invariant category of the micro resource
 
-  - *{event.removed[\<index\>].price}* 
+  - *{event.removed[\<index\>].invariantName}*  - The invariant name of the micro resource
+
+  - *{event.removed[\<index\>].name}*  - The localized name of the micro resource
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI backpack changed)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -34,23 +38,27 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI backpack changed added}*  - The items added to your backpack (as a list of objects)
 
-  - *{INT:EDDI backpack changed added \<index\> amount}* 
+  - *{INT:EDDI backpack changed added \<index\> amount}*  - The amount of the micro resource
 
-  - *{TXT:EDDI backpack changed added \<index\> category}* 
+  - *{TXT:EDDI backpack changed added \<index\> category}*  - The localized category of the micro resource
 
-  - *{TXT:EDDI backpack changed added \<index\> name}* 
+  - *{TXT:EDDI backpack changed added \<index\> invariant category}*  - The invariant category of the micro resource
 
-  - *{INT:EDDI backpack changed added \<index\> price}* 
+  - *{TXT:EDDI backpack changed added \<index\> invariant name}*  - The invariant name of the micro resource
+
+  - *{TXT:EDDI backpack changed added \<index\> name}*  - The localized name of the micro resource
 
   - *{INT:EDDI backpack changed removed}*  - The items added to your backpack (as a list of objects)
 
-  - *{INT:EDDI backpack changed removed \<index\> amount}* 
+  - *{INT:EDDI backpack changed removed \<index\> amount}*  - The amount of the micro resource
 
-  - *{TXT:EDDI backpack changed removed \<index\> category}* 
+  - *{TXT:EDDI backpack changed removed \<index\> category}*  - The localized category of the micro resource
 
-  - *{TXT:EDDI backpack changed removed \<index\> name}* 
+  - *{TXT:EDDI backpack changed removed \<index\> invariant category}*  - The invariant category of the micro resource
 
-  - *{INT:EDDI backpack changed removed \<index\> price}* 
+  - *{TXT:EDDI backpack changed removed \<index\> invariant name}*  - The invariant name of the micro resource
+
+  - *{TXT:EDDI backpack changed removed \<index\> name}*  - The localized name of the micro resource
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

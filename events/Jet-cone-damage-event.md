@@ -45,8 +45,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module.priority}* 
 
-  - *{event.module.ShipId}* 
-
   - *{event.module.value}* 
 
   - *{event.modulename}*  - the name of the module that was damaged
@@ -96,8 +94,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI jet cone damage module price}* 
 
   - *{INT:EDDI jet cone damage module priority}* 
-
-  - *{INT:EDDI jet cone damage module ship id}* 
 
   - *{DEC:EDDI jet cone damage module value}* 
 

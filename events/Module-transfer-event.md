@@ -45,8 +45,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module.priority}* 
 
-  - *{event.module.ShipId}* 
-
   - *{event.module.value}* 
 
   - *{event.ship}*  - The ship you are in when you request the transfer
@@ -102,8 +100,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module transfer module price}* 
 
   - *{INT:EDDI module transfer module priority}* 
-
-  - *{INT:EDDI module transfer module ship id}* 
 
   - *{DEC:EDDI module transfer module value}* 
 

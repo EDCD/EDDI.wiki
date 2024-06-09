@@ -216,6 +216,9 @@ Triggered when you redeem a data voucher.
 ## [Datalink message](Datalink-message-event)
 Triggered upon completion of Datalink scan.
 
+## [Destination arrived](Destination-arrived-event)
+Triggered when you drop into normal space at your selected destination.
+
 ## [Died](Died-event)
 Triggered when you have died.
 
@@ -260,9 +263,6 @@ Triggered when you enter CQC.
 
 ## [Entered normal space](Entered-normal-space-event)
 Triggered when your ship enters normal space.
-
-## [Entered signal source](Entered-signal-source-event)
-Triggered when your ship enters a signal source.
 
 ## [Entered supercruise](Entered-supercruise-event)
 Triggered when your ship enters supercruise.
@@ -320,6 +320,9 @@ Triggered when your ship's heat exceeds 100% and you begin to take module damage
 
 ## [Hull damaged](Hull-damaged-event)
 Triggered when your hull is damaged to a certain extent.
+
+## [Hyperdicted](Hyperdicted-event)
+Triggered when your ship is hyperdicted by a Thargoid.
 
 ## [Jet cone boost](Jet-cone-boost-event)
 Triggered when enough material has been collected from a solar jet cone (at a white dwarf or neutron star) for a jump boost.
@@ -653,6 +656,9 @@ Triggered when your SRV enters or leaves the restriction zone around a ship..
 
 ## [Star scanned](Star-scanned-event)
 Triggered when you complete a scan of a stellar body.
+
+## [Station mailslot](Station-mailslot-event)
+Triggered when your ship enters through a station's mailslot without the aid of a docking computer.
 
 ## [Station no fire zone entered](Station-no-fire-zone-entered-event)
 Triggered when your ship enters a station's no fire zone.

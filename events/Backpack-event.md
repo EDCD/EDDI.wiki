@@ -8,13 +8,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.inventory}*  - The backpack items that you are carrying (as a list of objects with `name`, `category`, and `amount` properties)
 
-  - *{event.inventory[\<index\>].amount}* 
+  - *{event.inventory[\<index\>].amount}*  - The amount of the micro resource
 
-  - *{event.inventory[\<index\>].category}* 
+  - *{event.inventory[\<index\>].category}*  - The localized category of the micro resource
 
-  - *{event.inventory[\<index\>].name}* 
+  - *{event.inventory[\<index\>].invariantCategory}*  - The invariant category of the micro resource
 
-  - *{event.inventory[\<index\>].price}* 
+  - *{event.inventory[\<index\>].invariantName}*  - The invariant name of the micro resource
+
+  - *{event.inventory[\<index\>].name}*  - The localized name of the micro resource
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI backpack)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -24,13 +26,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI backpack inventory}*  - The backpack items that you are carrying (as a list of objects with `name`, `category`, and `amount` properties)
 
-  - *{INT:EDDI backpack inventory \<index\> amount}* 
+  - *{INT:EDDI backpack inventory \<index\> amount}*  - The amount of the micro resource
 
-  - *{TXT:EDDI backpack inventory \<index\> category}* 
+  - *{TXT:EDDI backpack inventory \<index\> category}*  - The localized category of the micro resource
 
-  - *{TXT:EDDI backpack inventory \<index\> name}* 
+  - *{TXT:EDDI backpack inventory \<index\> invariant category}*  - The invariant category of the micro resource
 
-  - *{INT:EDDI backpack inventory \<index\> price}* 
+  - *{TXT:EDDI backpack inventory \<index\> invariant name}*  - The invariant name of the micro resource
+
+  - *{TXT:EDDI backpack inventory \<index\> name}*  - The localized name of the micro resource
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

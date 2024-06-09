@@ -60,13 +60,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.microresourcerewards}*  - The micro-resource (on foot items) rewarded for completing the mission
 
-  - *{event.microresourcerewards[\<index\>].amount}* 
+  - *{event.microresourcerewards[\<index\>].amount}*  - The amount of the micro resource
 
-  - *{event.microresourcerewards[\<index\>].category}* 
+  - *{event.microresourcerewards[\<index\>].category}*  - The localized category of the micro resource
 
-  - *{event.microresourcerewards[\<index\>].name}* 
+  - *{event.microresourcerewards[\<index\>].invariantCategory}*  - The invariant category of the micro resource
 
-  - *{event.microresourcerewards[\<index\>].price}* 
+  - *{event.microresourcerewards[\<index\>].invariantName}*  - The invariant name of the micro resource
+
+  - *{event.microresourcerewards[\<index\>].name}*  - The localized name of the micro resource
 
   - *{event.missionid}*  - The ID of the mission
 
@@ -150,13 +152,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI mission completed microresourcerewards}*  - The micro-resource (on foot items) rewarded for completing the mission
 
-  - *{INT:EDDI mission completed microresourcerewards \<index\> amount}* 
+  - *{INT:EDDI mission completed microresourcerewards \<index\> amount}*  - The amount of the micro resource
 
-  - *{TXT:EDDI mission completed microresourcerewards \<index\> category}* 
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> category}*  - The localized category of the micro resource
 
-  - *{TXT:EDDI mission completed microresourcerewards \<index\> name}* 
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> invariant category}*  - The invariant category of the micro resource
 
-  - *{INT:EDDI mission completed microresourcerewards \<index\> price}* 
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> invariant name}*  - The invariant name of the micro resource
+
+  - *{TXT:EDDI mission completed microresourcerewards \<index\> name}*  - The localized name of the micro resource
 
   - *{DEC:EDDI mission completed missionid}*  - The ID of the mission
 

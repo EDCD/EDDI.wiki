@@ -8,7 +8,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.count}*  - A count of missions, systems, or mission expiry seconds, depending on the route type
 
-  - *{event.distance}*  - The distance to the next star system waypoint
+  - *{event.distance}*  - The distance to the next star system waypoint in ly
 
   - *{event.missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
 
@@ -18,7 +18,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.route[\<index\>]}* 
 
-  - *{event.routedistance}*  - The total distance of the route, if applicable
+  - *{event.routedistance}*  - The total distance of the route in ly, if applicable
 
   - *{event.routetype}*  - Type of route query
 
@@ -36,7 +36,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI route details count}*  - A count of missions, systems, or mission expiry seconds, depending on the route type
 
-  - *{DEC:EDDI route details distance}*  - The distance to the next star system waypoint
+  - *{DEC:EDDI route details distance}*  - The distance to the next star system waypoint in ly
 
   - *{INT:EDDI route details missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
 
@@ -46,7 +46,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI route details route \<index\>}* 
 
-  - *{DEC:EDDI route details routedistance}*  - The total distance of the route, if applicable
+  - *{DEC:EDDI route details routedistance}*  - The total distance of the route in ly, if applicable
 
   - *{TXT:EDDI route details routetype}*  - Type of route query
 

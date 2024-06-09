@@ -3,7 +3,7 @@ Triggered when collecting or delivering cargo for a wing mission.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  - *{event.amount}*  - The amount of cargo collected or delivered for this event
+  - *{event.amount}*  - The amount of cargo being collected or delivered for this event
 
   - *{event.collected}*  - The total amount of cargo collected
 
@@ -27,7 +27,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI cargo depot amount}*  - The amount of cargo collected or delivered for this event
+  - *{INT:EDDI cargo depot amount}*  - The amount of cargo being collected or delivered for this event
 
   - *{INT:EDDI cargo depot collected}*  - The total amount of cargo collected
 

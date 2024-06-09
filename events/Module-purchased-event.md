@@ -45,8 +45,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.buymodule.priority}* 
 
-  - *{event.buymodule.ShipId}* 
-
   - *{event.buymodule.value}* 
 
   - *{event.buyprice}*  - The price of the module being purchased
@@ -92,8 +90,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.sellmodule.price}* 
 
   - *{event.sellmodule.priority}* 
-
-  - *{event.sellmodule.ShipId}* 
 
   - *{event.sellmodule.value}* 
 
@@ -147,8 +143,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.storedmodule.priority}* 
 
-  - *{event.storedmodule.ShipId}* 
-
   - *{event.storedmodule.value}* 
 
 
@@ -197,8 +191,6 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI module purchased buymodule priority}* 
 
-  - *{INT:EDDI module purchased buymodule ship id}* 
-
   - *{DEC:EDDI module purchased buymodule value}* 
 
   - *{DEC:EDDI module purchased buyprice}*  - The price of the module being purchased
@@ -242,8 +234,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module purchased sellmodule price}* 
 
   - *{INT:EDDI module purchased sellmodule priority}* 
-
-  - *{INT:EDDI module purchased sellmodule ship id}* 
 
   - *{DEC:EDDI module purchased sellmodule value}* 
 
@@ -294,8 +284,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module purchased storedmodule price}* 
 
   - *{INT:EDDI module purchased storedmodule priority}* 
-
-  - *{INT:EDDI module purchased storedmodule ship id}* 
 
   - *{DEC:EDDI module purchased storedmodule value}* 
 

@@ -45,8 +45,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module.priority}* 
 
-  - *{event.module.ShipId}* 
-
   - *{event.module.value}* 
 
   - *{event.price}*  - The price of the module being sold
@@ -102,8 +100,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module sold module price}* 
 
   - *{INT:EDDI module sold module priority}* 
-
-  - *{INT:EDDI module sold module ship id}* 
 
   - *{DEC:EDDI module sold module value}* 
 

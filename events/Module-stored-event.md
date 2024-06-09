@@ -49,8 +49,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module.priority}* 
 
-  - *{event.module.ShipId}* 
-
   - *{event.module.value}* 
 
   - *{event.replacementmodule}*  - The module (object) replacement (if a core module)
@@ -94,8 +92,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.replacementmodule.price}* 
 
   - *{event.replacementmodule.priority}* 
-
-  - *{event.replacementmodule.ShipId}* 
 
   - *{event.replacementmodule.value}* 
 
@@ -155,8 +151,6 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI module stored module priority}* 
 
-  - *{INT:EDDI module stored module ship id}* 
-
   - *{DEC:EDDI module stored module value}* 
 
   - *{INT:EDDI module stored replacementmodule ammoinclip}* 
@@ -198,8 +192,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module stored replacementmodule price}* 
 
   - *{INT:EDDI module stored replacementmodule priority}* 
-
-  - *{INT:EDDI module stored replacementmodule ship id}* 
 
   - *{DEC:EDDI module stored replacementmodule value}* 
 

@@ -30,6 +30,76 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
 
+  - *{event.Mission}*  - The mission object
+
+  - *{event.Mission.amount}* 
+
+  - *{event.Mission.commodity}* 
+
+  - *{event.Mission.communal}* 
+
+  - *{event.Mission.destinationstation}* 
+
+  - *{event.Mission.destinationsystem}* 
+
+  - *{event.Mission.destinationsystems}* 
+
+  - *{event.Mission.expiry}* 
+
+  - *{event.Mission.expiryseconds}* 
+
+  - *{event.Mission.faction}* 
+
+  - *{event.Mission.influence}* 
+
+  - *{event.Mission.invariantTags}* 
+
+  - *{event.Mission.invariantTags[\<index\>]}* 
+
+  - *{event.Mission.legal}* 
+
+  - *{event.Mission.localisedname}* 
+
+  - *{event.Mission.microresource}* 
+
+  - *{event.Mission.missionid}* 
+
+  - *{event.Mission.name}* 
+
+  - *{event.Mission.originreturn}* 
+
+  - *{event.Mission.originstation}* 
+
+  - *{event.Mission.originsystem}* 
+
+  - *{event.Mission.passengertype}* 
+
+  - *{event.Mission.passengervips}* 
+
+  - *{event.Mission.passengerwanted}* 
+
+  - *{event.Mission.reputation}* 
+
+  - *{event.Mission.reward}* 
+
+  - *{event.Mission.shared}* 
+
+  - *{event.Mission.status}* 
+
+  - *{event.Mission.tags}* 
+
+  - *{event.Mission.tags[\<index\>]}* 
+
+  - *{event.Mission.target}* 
+
+  - *{event.Mission.targetfaction}* 
+
+  - *{event.Mission.targettype}* 
+
+  - *{event.Mission.type}*  - Obsolete: `type` has been deprecated in favor of tags
+
+  - *{event.Mission.wing}* 
+
   - *{event.missionid}*  - The ID of the mission
 
   - *{event.name}*  - The name of the mission
@@ -85,6 +155,74 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI mission accepted localisedname}*  - The localised name of the mission
 
   - *{TXT:EDDI mission accepted microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
+
+  - *{INT:EDDI mission accepted mission amount}* 
+
+  - *{TXT:EDDI mission accepted mission commodity}* 
+
+  - *{BOOL:EDDI mission accepted mission communal}* 
+
+  - *{TXT:EDDI mission accepted mission destinationstation}* 
+
+  - *{TXT:EDDI mission accepted mission destinationsystem}* 
+
+  - *{INT:EDDI mission accepted mission destinationsystems}* 
+
+  - *{DATE:EDDI mission accepted mission expiry}* 
+
+  - *{DEC:EDDI mission accepted mission expiryseconds}* 
+
+  - *{TXT:EDDI mission accepted mission faction}* 
+
+  - *{TXT:EDDI mission accepted mission influence}* 
+
+  - *{INT:EDDI mission accepted mission invariant tags}* 
+
+  - *{TXT:EDDI mission accepted mission invariant tags \<index\>}* 
+
+  - *{BOOL:EDDI mission accepted mission legal}* 
+
+  - *{TXT:EDDI mission accepted mission localisedname}* 
+
+  - *{TXT:EDDI mission accepted mission microresource}* 
+
+  - *{DEC:EDDI mission accepted mission missionid}* 
+
+  - *{TXT:EDDI mission accepted mission name}* 
+
+  - *{BOOL:EDDI mission accepted mission originreturn}* 
+
+  - *{TXT:EDDI mission accepted mission originstation}* 
+
+  - *{TXT:EDDI mission accepted mission originsystem}* 
+
+  - *{TXT:EDDI mission accepted mission passengertype}* 
+
+  - *{BOOL:EDDI mission accepted mission passengervips}* 
+
+  - *{BOOL:EDDI mission accepted mission passengerwanted}* 
+
+  - *{TXT:EDDI mission accepted mission reputation}* 
+
+  - *{DEC:EDDI mission accepted mission reward}* 
+
+  - *{BOOL:EDDI mission accepted mission shared}* 
+
+  - *{TXT:EDDI mission accepted mission status}* 
+
+  - *{INT:EDDI mission accepted mission tags}* 
+
+  - *{TXT:EDDI mission accepted mission tags \<index\>}* 
+
+  - *{TXT:EDDI mission accepted mission target}* 
+
+  - *{TXT:EDDI mission accepted mission targetfaction}* 
+
+  - *{TXT:EDDI mission accepted mission targettype}* 
+
+  - *{TXT:EDDI mission accepted mission type}*  - Obsolete: `type` has been deprecated in favor of tags
+
+  - *{BOOL:EDDI mission accepted mission wing}* 
 
   - *{DEC:EDDI mission accepted missionid}*  - The ID of the mission
 

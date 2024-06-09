@@ -49,8 +49,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module.priority}* 
 
-  - *{event.module.ShipId}* 
-
   - *{event.module.value}* 
 
   - *{event.ship}*  - The ship for which the module was retrieved
@@ -100,8 +98,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.swapoutmodule.price}* 
 
   - *{event.swapoutmodule.priority}* 
-
-  - *{event.swapoutmodule.ShipId}* 
 
   - *{event.swapoutmodule.value}* 
 
@@ -155,8 +151,6 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI module retrieved module priority}* 
 
-  - *{INT:EDDI module retrieved module ship id}* 
-
   - *{DEC:EDDI module retrieved module value}* 
 
   - *{TXT:EDDI module retrieved ship}*  - The ship for which the module was retrieved
@@ -204,8 +198,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module retrieved swapoutmodule price}* 
 
   - *{INT:EDDI module retrieved swapoutmodule priority}* 
-
-  - *{INT:EDDI module retrieved swapoutmodule ship id}* 
 
   - *{DEC:EDDI module retrieved swapoutmodule value}* 
 

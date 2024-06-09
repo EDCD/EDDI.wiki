@@ -9,6 +9,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.secondsremaining}*  - The time before the signal expires, in seconds
 
+  - *{event.signaltype}*  - The signal type
+
   - *{event.source}*  - The signal source
 
   - *{event.stationsignal}*  - True if the signal source is a station
@@ -28,6 +30,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI signal detected factionstate}*  - The faction state that triggered the signal source, if any
 
   - *{DEC:EDDI signal detected secondsremaining}*  - The time before the signal expires, in seconds
+
+  - *{TXT:EDDI signal detected signaltype}*  - The signal type
 
   - *{TXT:EDDI signal detected source}*  - The signal source
 

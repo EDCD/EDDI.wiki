@@ -48,8 +48,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.modules[\<index\>].priority}* 
 
-  - *{event.modules[\<index\>].ShipId}* 
-
   - *{event.modules[\<index\>].value}* 
 
   - *{event.ship}*  - The ship from which the modules were stored
@@ -107,8 +105,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI modules stored modules \<index\> price}* 
 
   - *{INT:EDDI modules stored modules \<index\> priority}* 
-
-  - *{INT:EDDI modules stored modules \<index\> ship id}* 
 
   - *{DEC:EDDI modules stored modules \<index\> value}* 
 

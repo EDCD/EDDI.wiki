@@ -45,8 +45,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.frommodule.priority}* 
 
-  - *{event.frommodule.ShipId}* 
-
   - *{event.frommodule.value}* 
 
   - *{event.fromslot}*  - The slot from which the swap was initiated
@@ -96,8 +94,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.tomodule.price}* 
 
   - *{event.tomodule.priority}* 
-
-  - *{event.tomodule.ShipId}* 
 
   - *{event.tomodule.value}* 
 
@@ -149,8 +145,6 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI module swapped frommodule priority}* 
 
-  - *{INT:EDDI module swapped frommodule ship id}* 
-
   - *{DEC:EDDI module swapped frommodule value}* 
 
   - *{TXT:EDDI module swapped fromslot}*  - The slot from which the swap was initiated
@@ -198,8 +192,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI module swapped tomodule price}* 
 
   - *{INT:EDDI module swapped tomodule priority}* 
-
-  - *{INT:EDDI module swapped tomodule ship id}* 
 
   - *{DEC:EDDI module swapped tomodule value}* 
 

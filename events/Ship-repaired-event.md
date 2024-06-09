@@ -52,8 +52,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.modules[\<index\>].priority}* 
 
-  - *{event.modules[\<index\>].ShipId}* 
-
   - *{event.modules[\<index\>].value}* 
 
   - *{event.price}*  - The price of the repair
@@ -109,8 +107,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI ship repaired modules \<index\> price}* 
 
   - *{INT:EDDI ship repaired modules \<index\> priority}* 
-
-  - *{INT:EDDI ship repaired modules \<index\> ship id}* 
 
   - *{DEC:EDDI ship repaired modules \<index\> value}* 
 

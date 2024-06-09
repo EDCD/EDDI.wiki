@@ -23,6 +23,7 @@ Information on game state is available at the top level i.e. these values can be
   - *icao_active* - true if ICAO is currently enabled
   - *ipa_active* - true if phonetic speech ssml tags are currently enabled
   - *va_active* - true when the Voice Attack plug-in is active
+  - *version* - the version level of EDDI which is currently running
 
 ---
 
@@ -129,7 +130,6 @@ Mission related details of haulage under the haulageData object, within the Carg
   - *amount* - amount of the commodity involved in the mission
   - *collected* - amount of the commodity collected in a wing mission
   - *delivered* - amount of the commodity delivered in a wing mission
-  - *expiry* - expiry date and time of the mission
 
 ### Commodity
 

@@ -8,6 +8,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.faction}*  - The name of the faction whose asset you destroyed
 
+  - *{event.pilot}*  - The pilot of the asset you destroyed (if applicable)
+
   - *{event.reward}*  - The total number of credits obtained for destroying the asset
 
   - *{event.rewards}*  - The rewards obtained for destroying the asset
@@ -27,6 +29,8 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{TXT:EDDI bounty awarded faction}*  - The name of the faction whose asset you destroyed
+
+  - *{TXT:EDDI bounty awarded pilot}*  - The pilot of the asset you destroyed (if applicable)
 
   - *{DEC:EDDI bounty awarded reward}*  - The total number of credits obtained for destroying the asset
 

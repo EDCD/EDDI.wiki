@@ -50,8 +50,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.compartments[\<index\>].module.priority}* 
 
-  - *{event.compartments[\<index\>].module.ShipId}* 
-
   - *{event.compartments[\<index\>].module.value}* 
 
   - *{event.compartments[\<index\>].size}* 
@@ -99,8 +97,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.hardpoints[\<index\>].module.price}* 
 
   - *{event.hardpoints[\<index\>].module.priority}* 
-
-  - *{event.hardpoints[\<index\>].module.ShipId}* 
 
   - *{event.hardpoints[\<index\>].module.value}* 
 
@@ -182,8 +178,6 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI ship loadout compartments \<index\> module priority}* 
 
-  - *{INT:EDDI ship loadout compartments \<index\> module ship id}* 
-
   - *{DEC:EDDI ship loadout compartments \<index\> module value}* 
 
   - *{INT:EDDI ship loadout compartments \<index\> size}* 
@@ -229,8 +223,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI ship loadout hardpoints \<index\> module price}* 
 
   - *{INT:EDDI ship loadout hardpoints \<index\> module priority}* 
-
-  - *{INT:EDDI ship loadout hardpoints \<index\> module ship id}* 
 
   - *{DEC:EDDI ship loadout hardpoints \<index\> module value}* 
 

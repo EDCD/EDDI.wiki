@@ -56,8 +56,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.items[\<index\>].priority}* 
 
-  - *{event.items[\<index\>].ShipId}* 
-
   - *{event.items[\<index\>].value}* 
 
   - *{event.materials}*  - The materials and quantities used in the crafting (as objects)
@@ -137,8 +135,6 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI technology broker items \<index\> price}* 
 
   - *{INT:EDDI technology broker items \<index\> priority}* 
-
-  - *{INT:EDDI technology broker items \<index\> ship id}* 
 
   - *{DEC:EDDI technology broker items \<index\> value}* 
 
