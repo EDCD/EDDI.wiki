@@ -7,7 +7,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.commodity}*  - The commodity (object) recovered
 
-  - *{event.commodity.avgprice}* 
+  - *{event.commodity.avgprice}*  - The latest known average market price for the commodity
 
   - *{event.commodity.Category}* 
 
@@ -15,11 +15,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.commodity.Category.name}* 
 
+  - *{event.commodity.corrosive}*  - True if the commodity is known to be corrosive
+
   - *{event.commodity.invariantName}* 
 
   - *{event.commodity.name}* 
 
-  - *{event.commodity.rare}* 
+  - *{event.commodity.rare}*  - True if the commodity is a rare market commodity
 
   - *{event.localizedcommodityname}*  - The localized name of the commodity recovered
 
@@ -33,17 +35,19 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI search and rescue amount}*  - The amount of the item recovered
 
-  - *{DEC:EDDI search and rescue commodity avgprice}* 
+  - *{DEC:EDDI search and rescue commodity avgprice}*  - The latest known average market price for the commodity
 
   - *{TXT:EDDI search and rescue commodity category invariant name}* 
 
   - *{TXT:EDDI search and rescue commodity category name}* 
 
+  - *{BOOL:EDDI search and rescue commodity corrosive}*  - True if the commodity is known to be corrosive
+
   - *{TXT:EDDI search and rescue commodity invariant name}* 
 
   - *{TXT:EDDI search and rescue commodity name}* 
 
-  - *{BOOL:EDDI search and rescue commodity rare}* 
+  - *{BOOL:EDDI search and rescue commodity rare}*  - True if the commodity is a rare market commodity
 
   - *{TXT:EDDI search and rescue localizedcommodityname}*  - The localized name of the commodity recovered
 

@@ -32,11 +32,35 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission}*  - The mission object
 
-  - *{event.Mission.amount}* 
+  - *{event.Mission.amount}*  - The amount of the commodity or micro-resource required to complete the mission.
 
-  - *{event.Mission.commodity}* 
+  - *{event.Mission.cargodepot}* 
+
+  - *{event.Mission.collected}*  - The quantity of mission cargo which has been collected at a cargo depot
+
+  - *{event.Mission.commodity}*  - The localized name of the commodity required to complete the mission, as applicable
+
+  - *{event.Mission.CommodityDefinition}*  - The commodity object for the commodity required to complete the mission, as applicable
+
+  - *{event.Mission.CommodityDefinition.avgprice}*  - The latest known average market price for the commodity
+
+  - *{event.Mission.CommodityDefinition.Category}* 
+
+  - *{event.Mission.CommodityDefinition.Category.invariantName}* 
+
+  - *{event.Mission.CommodityDefinition.Category.name}* 
+
+  - *{event.Mission.CommodityDefinition.corrosive}*  - True if the commodity is known to be corrosive
+
+  - *{event.Mission.CommodityDefinition.invariantName}* 
+
+  - *{event.Mission.CommodityDefinition.name}* 
+
+  - *{event.Mission.CommodityDefinition.rare}*  - True if the commodity is a rare market commodity
 
   - *{event.Mission.communal}* 
+
+  - *{event.Mission.delivered}*  - The quantity of mission cargo which has been delivered to a cargo depot
 
   - *{event.Mission.destinationstation}* 
 
@@ -60,11 +84,21 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission.localisedname}* 
 
-  - *{event.Mission.microresource}* 
+  - *{event.Mission.microresource}*  - The localized name of the micro-resource required to complete the mission, as applicable
+
+  - *{event.Mission.MicroResourceDefinition}*  - The micro-resource object for the micro-resource required to complete the mission, as applicable
+
+  - *{event.Mission.MicroResourceDefinition.category}*  - The localized category name
+
+  - *{event.Mission.MicroResourceDefinition.invariantName}* 
+
+  - *{event.Mission.MicroResourceDefinition.name}* 
 
   - *{event.Mission.missionid}* 
 
   - *{event.Mission.name}* 
+
+  - *{event.Mission.notes}*  - Notes you have recorded about the mission.
 
   - *{event.Mission.originreturn}* 
 
@@ -80,9 +114,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission.reputation}* 
 
-  - *{event.Mission.reward}* 
+  - *{event.Mission.reward}*  - Credits awarded upon successful completion
 
   - *{event.Mission.shared}* 
+
+  - *{event.Mission.sourcebody}*  - The body or station where the mission cargo has been found, as applicable
+
+  - *{event.Mission.sourcesystem}*  - The system where the mission cargo has been found, as applicable
 
   - *{event.Mission.status}* 
 
@@ -156,11 +194,31 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI mission accepted microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
 
-  - *{INT:EDDI mission accepted mission amount}* 
+  - *{INT:EDDI mission accepted mission amount}*  - The amount of the commodity or micro-resource required to complete the mission.
 
-  - *{TXT:EDDI mission accepted mission commodity}* 
+  - *{BOOL:EDDI mission accepted mission cargodepot}* 
+
+  - *{INT:EDDI mission accepted mission collected}*  - The quantity of mission cargo which has been collected at a cargo depot
+
+  - *{TXT:EDDI mission accepted mission commodity}*  - The localized name of the commodity required to complete the mission, as applicable
+
+  - *{DEC:EDDI mission accepted mission commodity definition avgprice}*  - The latest known average market price for the commodity
+
+  - *{TXT:EDDI mission accepted mission commodity definition category invariant name}* 
+
+  - *{TXT:EDDI mission accepted mission commodity definition category name}* 
+
+  - *{BOOL:EDDI mission accepted mission commodity definition corrosive}*  - True if the commodity is known to be corrosive
+
+  - *{TXT:EDDI mission accepted mission commodity definition invariant name}* 
+
+  - *{TXT:EDDI mission accepted mission commodity definition name}* 
+
+  - *{BOOL:EDDI mission accepted mission commodity definition rare}*  - True if the commodity is a rare market commodity
 
   - *{BOOL:EDDI mission accepted mission communal}* 
+
+  - *{INT:EDDI mission accepted mission delivered}*  - The quantity of mission cargo which has been delivered to a cargo depot
 
   - *{TXT:EDDI mission accepted mission destinationstation}* 
 
@@ -184,11 +242,19 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI mission accepted mission localisedname}* 
 
-  - *{TXT:EDDI mission accepted mission microresource}* 
+  - *{TXT:EDDI mission accepted mission micro resource definition category}*  - The localized category name
+
+  - *{TXT:EDDI mission accepted mission micro resource definition invariant name}* 
+
+  - *{TXT:EDDI mission accepted mission micro resource definition name}* 
+
+  - *{TXT:EDDI mission accepted mission microresource}*  - The localized name of the micro-resource required to complete the mission, as applicable
 
   - *{DEC:EDDI mission accepted mission missionid}* 
 
   - *{TXT:EDDI mission accepted mission name}* 
+
+  - *{TXT:EDDI mission accepted mission notes}*  - Notes you have recorded about the mission.
 
   - *{BOOL:EDDI mission accepted mission originreturn}* 
 
@@ -204,9 +270,13 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI mission accepted mission reputation}* 
 
-  - *{DEC:EDDI mission accepted mission reward}* 
+  - *{DEC:EDDI mission accepted mission reward}*  - Credits awarded upon successful completion
 
   - *{BOOL:EDDI mission accepted mission shared}* 
+
+  - *{TXT:EDDI mission accepted mission sourcebody}*  - The body or station where the mission cargo has been found, as applicable
+
+  - *{TXT:EDDI mission accepted mission sourcesystem}*  - The system where the mission cargo has been found, as applicable
 
   - *{TXT:EDDI mission accepted mission status}* 
 

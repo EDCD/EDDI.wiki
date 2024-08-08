@@ -5,7 +5,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.stellarclass}*  - The class of the destination primary star (only if type is Hyperspace)
 
-  - *{event.system}*  - The destination system (only if type is Hyperspace)
+  - *{event.systemname}*  - The destination system (only if type is Hyperspace)
 
   - *{event.target}*  - The target frame (Supercruise/Hyperspace)
 
@@ -19,7 +19,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI fsd engaged stellarclass}*  - The class of the destination primary star (only if type is Hyperspace)
 
-  - *{TXT:EDDI fsd engaged system}*  - The destination system (only if type is Hyperspace)
+  - *{TXT:EDDI fsd engaged systemname}*  - The destination system (only if type is Hyperspace)
 
   - *{TXT:EDDI fsd engaged target}*  - The target frame (Supercruise/Hyperspace)
 

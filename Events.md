@@ -57,6 +57,9 @@ Triggered when collecting or delivering cargo for a wing mission.
 ## [Cargo scoop](Cargo-scoop-event)
 Triggered when you deploy or retract your cargo scoop.
 
+## [Cargo transfer](Cargo-transfer-event)
+Triggered when transferring commodities between your ship, SRV, or carrier.
+
 ## [Cargo wingupdate](Cargo-wingupdate-event)
 Triggered when a wing-mate collects or delivers cargo for a wing mission.
 
