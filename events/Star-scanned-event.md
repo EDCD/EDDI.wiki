@@ -100,6 +100,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.stellarsubclass}*  - The stellar sub class of the star that has been scanned (0 - 9, with 0 being hotter and 9 being cooler)
 
+  - *{event.systemname}*  - The name of the system containing the scanned body
+
   - *{event.temperature}*  - The temperature of the star that has been scanned
 
   - *{event.tempprobability}*  - The probablility of finding a star of this class with this temperature
@@ -207,6 +209,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI star scanned stellarclass}*  - The stellar class of the star that has been scanned (O, G, etc)
 
   - *{INT:EDDI star scanned stellarsubclass}*  - The stellar sub class of the star that has been scanned (0 - 9, with 0 being hotter and 9 being cooler)
+
+  - *{TXT:EDDI star scanned systemname}*  - The name of the system containing the scanned body
 
   - *{DEC:EDDI star scanned temperature}*  - The temperature of the star that has been scanned
 

@@ -7,6 +7,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.name}*  - The name of the donated material
 
+  - *{event.total}*  - The total amount of the donated material remaining in your inventory
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI material donated)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -16,6 +18,8 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI material donated amount}*  - The amount of the donated material
 
   - *{TXT:EDDI material donated name}*  - The name of the donated material
+
+  - *{INT:EDDI material donated total}*  - The total amount of the donated material remaining in your inventory
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

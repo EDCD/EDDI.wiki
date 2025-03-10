@@ -30,6 +30,16 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.conflicts[\<index\>].status}* 
 
+  - *{event.contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+
+  - *{event.ContestingPowers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+
+  - *{event.contestingpowers[\<index\>]}* 
+
+  - *{event.ContestingPowers[\<index\>].invariantName}* 
+
+  - *{event.ContestingPowers[\<index\>].name}* 
+
   - *{event.distancefromstar}*  - The distance of the nearest body (when close) from the main star
 
   - *{event.docked}*  - True if the commander is docked
@@ -40,27 +50,51 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions}*  - A list of faction objects describing the factions in the system, if any
 
-  - *{event.factions[\<index\>].allegiance}* 
+  - *{event.factions[\<index\>].allegiance}*  - The localized allegiance of the faction, if known
 
-  - *{event.factions[\<index\>].government}* 
+  - *{event.factions[\<index\>].Allegiance}*  - The allegiance of the faction, if known, as an object
 
-  - *{event.factions[\<index\>].myreputation}* 
+  - *{event.factions[\<index\>].Allegiance.invariantName}* 
 
-  - *{event.factions[\<index\>].name}* 
+  - *{event.factions[\<index\>].Allegiance.name}* 
 
-  - *{event.factions[\<index\>].presences}* 
+  - *{event.factions[\<index\>].government}*  - The localized government of the faction, if known
 
-  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates}* 
+  - *{event.factions[\<index\>].Government}*  - The government of the faction, if known, as an object
+
+  - *{event.factions[\<index\>].Government.invariantName}* 
+
+  - *{event.factions[\<index\>].Government.name}* 
+
+  - *{event.factions[\<index\>].myreputation}*  - Your reputation with the faction, out of 100%
+
+  - *{event.factions[\<index\>].name}*  - The name of the faction
+
+  - *{event.factions[\<index\>].presences}*  - A list of FactionPresence objects. Unless called from the *FactionDetails()* function, only details from the current system will be included here
+
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates}*  - (For recently visited systems only) A list of FactionState objects
 
   - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].invariantName}* 
 
   - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].name}* 
 
-  - *{event.factions[\<index\>].presences[\<index\>].happiness}* 
+  - *{event.factions[\<index\>].presences[\<index\>].FactionState}*  - The faction's current dominant state in this system, as an object
 
-  - *{event.factions[\<index\>].presences[\<index\>].influence}* 
+  - *{event.factions[\<index\>].presences[\<index\>].FactionState.invariantName}* 
 
-  - *{event.factions[\<index\>].presences[\<index\>].PendingStates}* 
+  - *{event.factions[\<index\>].presences[\<index\>].FactionState.name}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].happiness}*  - (For recently visited systems only) The current localized happiness level of the faction within the system
+
+  - *{event.factions[\<index\>].presences[\<index\>].Happiness}*  - (For recently visited systems only) The current happiness level of the faction within the system, as an object
+
+  - *{event.factions[\<index\>].presences[\<index\>].Happiness.invariantName}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].Happiness.name}* 
+
+  - *{event.factions[\<index\>].presences[\<index\>].influence}*  - The faction's influence level within the system, as a percentage
+
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates}*  - (For recently visited systems only) A list of pending FactionState objects and trend values
 
   - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState}* 
 
@@ -70,7 +104,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].trend}* 
 
-  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates}* 
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates}*  - (For recently visited systems only) A list of recent prior FactionState objects and trend values
 
   - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState}* 
 
@@ -80,11 +114,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].trend}* 
 
-  - *{event.factions[\<index\>].presences[\<index\>].state}* 
+  - *{event.factions[\<index\>].presences[\<index\>].squadronhomesystem}*  - (For recently visited systems only) True if the faction is the pilot's current squadron faction
 
-  - *{event.factions[\<index\>].presences[\<index\>].systemName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].state}*  - The faction's current (localized) dominant state in this system
 
-  - *{event.factions[\<index\>].squadronfaction}* 
+  - *{event.factions[\<index\>].presences[\<index\>].systemAddress}*  - The unique 64 bit system address where this faction has a presence
+
+  - *{event.factions[\<index\>].presences[\<index\>].systemName}*  - The system name where this faction hasa presence
+
+  - *{event.factions[\<index\>].squadronfaction}*  - True if the faction is the pilot's current squadron faction
 
   - *{event.latitude}*  - The latitude of the commander (if on the ground)
 
@@ -94,9 +132,21 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.population}*  - The population of the system to which the commander has jumped
 
-  - *{event.power}*  - (Only when pledged) The powerplay power exerting influence over the star system. If the star system is `Contested`, this will be empty
+  - *{event.power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+
+  - *{event.Power}*  - (Only when pledged) The powerplay power controlling the star system, if any, as an object. If the star system is `Contested`, this will be empty
+
+  - *{event.Power.invariantName}* 
+
+  - *{event.Power.name}* 
 
   - *{event.powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
+
+  - *{event.PowerState}*  - (Only when pledged) The state of powerplay efforts within the star system, as an object
+
+  - *{event.PowerState.invariantName}* 
+
+  - *{event.PowerState.name}* 
 
   - *{event.security}*  - The security of the system in which the commander resides
 
@@ -186,6 +236,16 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI location conflicts \<index\> status}* 
 
+  - *{INT:EDDI location contesting powers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+
+  - *{TXT:EDDI location contesting powers \<index\> invariant name}* 
+
+  - *{TXT:EDDI location contesting powers \<index\> name}* 
+
+  - *{INT:EDDI location contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+
+  - *{TXT:EDDI location contestingpowers \<index\>}* 
+
   - *{DEC:EDDI location distancefromstar}*  - The distance of the nearest body (when close) from the main star
 
   - *{BOOL:EDDI location docked}*  - True if the commander is docked
@@ -196,27 +256,43 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI location factions}*  - A list of faction objects describing the factions in the system, if any
 
-  - *{TXT:EDDI location factions \<index\> allegiance}* 
+  - *{TXT:EDDI location factions \<index\> allegiance}*  - The localized allegiance of the faction, if known
 
-  - *{TXT:EDDI location factions \<index\> government}* 
+  - *{TXT:EDDI location factions \<index\> allegiance invariant name}* 
 
-  - *{DEC:EDDI location factions \<index\> myreputation}* 
+  - *{TXT:EDDI location factions \<index\> allegiance name}* 
 
-  - *{TXT:EDDI location factions \<index\> name}* 
+  - *{TXT:EDDI location factions \<index\> government}*  - The localized government of the faction, if known
 
-  - *{INT:EDDI location factions \<index\> presences}* 
+  - *{TXT:EDDI location factions \<index\> government invariant name}* 
 
-  - *{INT:EDDI location factions \<index\> presences \<index\> active states}* 
+  - *{TXT:EDDI location factions \<index\> government name}* 
+
+  - *{DEC:EDDI location factions \<index\> myreputation}*  - Your reputation with the faction, out of 100%
+
+  - *{TXT:EDDI location factions \<index\> name}*  - The name of the faction
+
+  - *{INT:EDDI location factions \<index\> presences}*  - A list of FactionPresence objects. Unless called from the *FactionDetails()* function, only details from the current system will be included here
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> active states}*  - (For recently visited systems only) A list of FactionState objects
 
   - *{TXT:EDDI location factions \<index\> presences \<index\> active states \<index\> invariant name}* 
 
   - *{TXT:EDDI location factions \<index\> presences \<index\> active states \<index\> name}* 
 
-  - *{TXT:EDDI location factions \<index\> presences \<index\> happiness}* 
+  - *{TXT:EDDI location factions \<index\> presences \<index\> faction state invariant name}* 
 
-  - *{DEC:EDDI location factions \<index\> presences \<index\> influence}* 
+  - *{TXT:EDDI location factions \<index\> presences \<index\> faction state name}* 
 
-  - *{INT:EDDI location factions \<index\> presences \<index\> pending states}* 
+  - *{TXT:EDDI location factions \<index\> presences \<index\> happiness}*  - (For recently visited systems only) The current localized happiness level of the faction within the system
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> happiness invariant name}* 
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> happiness name}* 
+
+  - *{DEC:EDDI location factions \<index\> presences \<index\> influence}*  - The faction's influence level within the system, as a percentage
+
+  - *{INT:EDDI location factions \<index\> presences \<index\> pending states}*  - (For recently visited systems only) A list of pending FactionState objects and trend values
 
   - *{TXT:EDDI location factions \<index\> presences \<index\> pending states \<index\> faction state invariant name}* 
 
@@ -224,7 +300,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI location factions \<index\> presences \<index\> pending states \<index\> trend}* 
 
-  - *{INT:EDDI location factions \<index\> presences \<index\> recovering states}* 
+  - *{INT:EDDI location factions \<index\> presences \<index\> recovering states}*  - (For recently visited systems only) A list of recent prior FactionState objects and trend values
 
   - *{TXT:EDDI location factions \<index\> presences \<index\> recovering states \<index\> faction state invariant name}* 
 
@@ -232,11 +308,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI location factions \<index\> presences \<index\> recovering states \<index\> trend}* 
 
-  - *{TXT:EDDI location factions \<index\> presences \<index\> state}* 
+  - *{BOOL:EDDI location factions \<index\> presences \<index\> squadronhomesystem}*  - (For recently visited systems only) True if the faction is the pilot's current squadron faction
 
-  - *{TXT:EDDI location factions \<index\> presences \<index\> system name}* 
+  - *{TXT:EDDI location factions \<index\> presences \<index\> state}*  - The faction's current (localized) dominant state in this system
 
-  - *{BOOL:EDDI location factions \<index\> squadronfaction}* 
+  - *{DEC:EDDI location factions \<index\> presences \<index\> system address}*  - The unique 64 bit system address where this faction has a presence
+
+  - *{TXT:EDDI location factions \<index\> presences \<index\> system name}*  - The system name where this faction hasa presence
+
+  - *{BOOL:EDDI location factions \<index\> squadronfaction}*  - True if the faction is the pilot's current squadron faction
 
   - *{DEC:EDDI location latitude}*  - The latitude of the commander (if on the ground)
 
@@ -246,7 +326,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI location population}*  - The population of the system to which the commander has jumped
 
-  - *{TXT:EDDI location power}*  - (Only when pledged) The powerplay power exerting influence over the star system. If the star system is `Contested`, this will be empty
+  - *{TXT:EDDI location power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+
+  - *{TXT:EDDI location power invariant name}* 
+
+  - *{TXT:EDDI location power name}* 
+
+  - *{TXT:EDDI location power state invariant name}* 
+
+  - *{TXT:EDDI location power state name}* 
 
   - *{TXT:EDDI location powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
 

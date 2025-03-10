@@ -306,6 +306,9 @@ Triggered when a friendly commander changes status.
 ## [FSD engaged](FSD-engaged-event)
 Triggered when your FSD has engaged.
 
+## [Fuel scoop](Fuel-scoop-event)
+Triggered when you activate or deactivate your fuel scoop.
+
 ## [Galnet news published](Galnet-news-published-event)
 Triggered when news is published on Galnet.
 
@@ -320,6 +323,9 @@ Triggered when you begin to take hull damage due to excessive heat..
 
 ## [Heat warning](Heat-warning-event)
 Triggered when your ship's heat exceeds 100% and you begin to take module damage..
+
+## [Holoscreen hacked](Holoscreen-hacked-event)
+Triggered when you hack a power's holoscreen..
 
 ## [Hull damaged](Hull-damaged-event)
 Triggered when your hull is damaged to a certain extent.
@@ -501,14 +507,8 @@ Triggered when you acquire a permit from the mission board.
 ## [Power commodity delivered](Power-commodity-delivered-event)
 Triggered when a commander delivers a commodity to a power.
 
-## [Power commodity fast tracked](Power-commodity-fast-tracked-event)
-Triggered when a commander fast tracks a commodity of a power.
-
 ## [Power commodity obtained](Power-commodity-obtained-event)
 Triggered when a commander obtains a commodity from a power.
-
-## [Power defected](Power-defected-event)
-Triggered when you defect from one power to another.
 
 ## [Power joined](Power-joined-event)
 Triggered when you join a power.
@@ -516,11 +516,11 @@ Triggered when you join a power.
 ## [Power left](Power-left-event)
 Triggered when you leave a power.
 
-## [Power preparation vote cast](Power-preparation-vote-cast-event)
-Triggered when a commander votes for system preparation.
+## [Power micro resources delivered](Power-micro-resources-delivered-event)
+Triggered when delivering micro resources to a Powerplay contact.
 
-## [Power salary claimed](Power-salary-claimed-event)
-Triggered when a commander claims salary from a power.
+## [Power micro resources requested](Power-micro-resources-requested-event)
+Triggered when collecting micro resources from a Powerplay contact.
 
 ## [Power voucher received](Power-voucher-received-event)
 Triggered when a commander turns in combat vouchers against an opposing power.

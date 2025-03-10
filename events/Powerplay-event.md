@@ -13,8 +13,6 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.timepledgedweeks}*  - The amount of time that you've been pledged, in weeks
 
-  - *{event.votes}*  - Your votes with the power
-
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI powerplay)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -30,8 +28,6 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI powerplay timepledgeddays}*  - The amount of time that you've been pledged, in days
 
   - *{DEC:EDDI powerplay timepledgedweeks}*  - The amount of time that you've been pledged, in weeks
-
-  - *{INT:EDDI powerplay votes}*  - Your votes with the power
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

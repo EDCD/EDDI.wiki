@@ -3,9 +3,13 @@ Triggered when a signal source is detected.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  - *{event.faction}*  - The faction affected by the signal source, if any
+  - *{event.faction}*  - The faction originating the signal source, if any
 
   - *{event.factionstate}*  - The faction state that triggered the signal source, if any
+
+  - *{event.opposingpower}*  - The powerplay power opposing the originating power, if any
+
+  - *{event.power}*  - The powerplay power originating the signal source, if any
 
   - *{event.secondsremaining}*  - The time before the signal expires, in seconds
 
@@ -25,9 +29,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI signal
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI signal detected faction}*  - The faction affected by the signal source, if any
+  - *{TXT:EDDI signal detected faction}*  - The faction originating the signal source, if any
 
   - *{TXT:EDDI signal detected factionstate}*  - The faction state that triggered the signal source, if any
+
+  - *{TXT:EDDI signal detected opposingpower}*  - The powerplay power opposing the originating power, if any
+
+  - *{TXT:EDDI signal detected power}*  - The powerplay power originating the signal source, if any
 
   - *{DEC:EDDI signal detected secondsremaining}*  - The time before the signal expires, in seconds
 
