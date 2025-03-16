@@ -7,6 +7,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.price}*  - The purchase price of the carrier
 
+  - *{event.systemAddress}*  - The numeric system address of the star system in which the carrier is located after purchase
+
   - *{event.systemname}*  - The name of the system in which the carrier is located after purchase
 
 
@@ -18,6 +20,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI carrier purchased callsign}*  - The callsign (alphanumeric designation) of the carrier
 
   - *{DEC:EDDI carrier purchased price}*  - The purchase price of the carrier
+
+  - *{DEC:EDDI carrier purchased system address}*  - The numeric system address of the star system in which the carrier is located after purchase
 
   - *{TXT:EDDI carrier purchased systemname}*  - The name of the system in which the carrier is located after purchase
 

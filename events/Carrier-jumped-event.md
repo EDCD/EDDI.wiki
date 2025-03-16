@@ -6,6 +6,8 @@ For VoiceAttack, a variable with the root name of the indexed array shall identi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.bodyId}*  - The numeric ID of the body nearest body to the carrier, if any
+
   - *{event.bodyname}*  - The nearest body to the carrier, if any
 
   - *{event.bodytype}*  - The type of the body nearest to the carrier, if any
@@ -144,6 +146,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.shortname}*  - The short name of the nearest body, if any
 
+  - *{event.systemAddress}*  - The numeric system address of the system into which the carrier has jumped
+
   - *{event.systemallegiance}*  - The allegiance of the system into which the carrier has jumped, if any
 
   - *{event.systemfaction}*  - The faction controlling the system into which the carrier has jumped, if any
@@ -193,6 +197,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI carrier jumped body id}*  - The numeric ID of the body nearest body to the carrier, if any
 
   - *{TXT:EDDI carrier jumped bodyname}*  - The nearest body to the carrier, if any
 
@@ -315,6 +321,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI carrier jumped security}*  - The security of the system into which the carrier has jumped, if any
 
   - *{TXT:EDDI carrier jumped shortname}*  - The short name of the nearest body, if any
+
+  - *{DEC:EDDI carrier jumped system address}*  - The numeric system address of the system into which the carrier has jumped
 
   - *{TXT:EDDI carrier jumped systemallegiance}*  - The allegiance of the system into which the carrier has jumped, if any
 

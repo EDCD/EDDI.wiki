@@ -6,6 +6,8 @@ For VoiceAttack, a variable with the root name of the indexed array shall identi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.bodyId}*  - The numeric ID of the body nearest to the commander (if any)
+
   - *{event.bodyname}*  - The nearest body to the commander
 
   - *{event.bodytype}*  - The type of the nearest body to the commander
@@ -162,6 +164,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.stationtype}*  - The type of the station at which the commander is docked
 
+  - *{event.systemAddress}*  - The numeric system address of the star system in which the commander is located
+
   - *{event.systemallegiance}*  - The super power allegiance of the star system in which the commander is located
 
   - *{event.systemfaction}*  - The faction controlling the system in which the commander is located
@@ -211,6 +215,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI location body id}*  - The numeric ID of the body nearest to the commander (if any)
 
   - *{TXT:EDDI location bodyname}*  - The nearest body to the commander
 
@@ -351,6 +357,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI location stationstate}*  - The state of the faction controlling the station, if the commander is docked
 
   - *{TXT:EDDI location stationtype}*  - The type of the station at which the commander is docked
+
+  - *{DEC:EDDI location system address}*  - The numeric system address of the star system in which the commander is located
 
   - *{TXT:EDDI location systemallegiance}*  - The super power allegiance of the star system in which the commander is located
 

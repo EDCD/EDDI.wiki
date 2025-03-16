@@ -10,9 +10,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
 
-  - *{event.atmosphere}*  - The atmosphere of the body that has been scanned (only available if DSS equipped)
+  - *{event.atmosphere}*  - The atmosphere of the body that has been mapped (only available if DSS equipped)
 
-  - *{event.atmospherecompositions}*  - The composition of the atmosphere of the body that has been scanned (array of objects) (only available if DSS equipped)
+  - *{event.atmospherecompositions}*  - The composition of the atmosphere of the body that has been mapped (array of objects) (only available if DSS equipped)
 
   - *{event.atmospherecompositions[\<index\>].composition}* 
 
@@ -22,9 +22,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.atmospherecompositions[\<index\>].percent}* 
 
-  - *{event.bodyname}*  - The name of the body that has been scanned
+  - *{event.bodyId}*  - The numeric ID of the body that has been mapped
 
-  - *{event.bodytype}*  - The body type of the body that has been scanned (e.g. 'Planet', 'Moon', 'Star' etc.)
+  - *{event.bodyname}*  - The name of the body that has been mapped
+
+  - *{event.bodytype}*  - The body type of the body that has been mapped (e.g. 'Planet', 'Moon', 'Star' etc.)
 
   - *{event.density}*  - The average density of the body, in kg per cubic meter
 
@@ -32,7 +34,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.distance}*  - The distance in LS from the main star
 
-  - *{event.earthmass}*  - The mass of the body that has been scanned, relative to Earth's mass
+  - *{event.earthmass}*  - The mass of the body that has been mapped, relative to Earth's mass
 
   - *{event.eccentricity}*  - The orbital eccentricity of the body
 
@@ -42,7 +44,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.estimatedvalue}*  - The estimated value of the current scan
 
-  - *{event.gravity}*  - The surface gravity of the body that has been scanned, relative to Earth's gravity
+  - *{event.gravity}*  - The surface gravity of the body that has been mapped, relative to Earth's gravity
 
   - *{event.gravityprobability}*  - The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
 
@@ -54,7 +56,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.massprobability}*  - The cumulative probability describing the body's mass, relative to other bodies of the same planet type
 
-  - *{event.materials}*  - A list of materials present on the body that has been scanned
+  - *{event.materials}*  - A list of materials present on the body that has been mapped
 
   - *{event.materials[\<index\>].category}* 
 
@@ -72,15 +74,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.periapsisprobability}*  - The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
 
-  - *{event.planettype}*  - The type of body that has been scanned (High metal content body etc)
+  - *{event.planettype}*  - The type of body that has been mapped (High metal content body etc)
 
-  - *{event.pressure}*  - The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
+  - *{event.pressure}*  - The surface pressure of the body that has been mapped, in Earth atmospheres (only available if DSS equipped)
 
   - *{event.pressureprobability}*  - The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
 
   - *{event.probesused}*  - The number of probes used to map the body
 
-  - *{event.radius}*  - The radius of the body that has been scanned, in kilometres
+  - *{event.radius}*  - The radius of the body that has been mapped, in kilometres
 
   - *{event.radiusprobability}*  - The cumulative probability describing the body's radius, relative to other bodies of the same planet type
 
@@ -116,7 +118,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.shortname}*  - The short name of the body, less the system name
 
-  - *{event.solidcompositions}*  - The composition of the body's solids that has been scanned (array of objects) (only available if DSS equipped)
+  - *{event.solidcompositions}*  - The composition of the body's solids that has been mapped (array of objects) (only available if DSS equipped)
 
   - *{event.solidcompositions[\<index\>].composition}* 
 
@@ -126,9 +128,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.solidcompositions[\<index\>].percent}* 
 
-  - *{event.systemname}*  - The name of the system containing the scanned body
+  - *{event.systemAddress}*  - The numeric system address of the system containing the mapped body
 
-  - *{event.temperature}*  - The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
+  - *{event.systemname}*  - The name of the system containing the mapped body
+
+  - *{event.temperature}*  - The surface temperature of the body that has been mapped, in Kelvin (only available if DSS equipped)
 
   - *{event.tempprobability}*  - The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
 
@@ -140,7 +144,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.tiltprobability}*  - The cumulative probability describing the body's orbital tilt, relative to other bodies of the same planet type
 
-  - *{event.volcanism}*  - The volcanism of the body that has been scanned (only available if DSS equipped)
+  - *{event.volcanism}*  - The volcanism of the body that has been mapped (only available if DSS equipped)
 
   - *{event.volcanism.amount}* 
 
@@ -158,9 +162,9 @@ The following VoiceAttack variables are available for this event:
 
   - *{BOOL:EDDI body mapped alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
 
-  - *{TXT:EDDI body mapped atmosphere}*  - The atmosphere of the body that has been scanned (only available if DSS equipped)
+  - *{TXT:EDDI body mapped atmosphere}*  - The atmosphere of the body that has been mapped (only available if DSS equipped)
 
-  - *{INT:EDDI body mapped atmospherecompositions}*  - The composition of the atmosphere of the body that has been scanned (array of objects) (only available if DSS equipped)
+  - *{INT:EDDI body mapped atmospherecompositions}*  - The composition of the atmosphere of the body that has been mapped (array of objects) (only available if DSS equipped)
 
   - *{TXT:EDDI body mapped atmospherecompositions \<index\> composition}* 
 
@@ -170,9 +174,11 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped atmospherecompositions \<index\> percent}* 
 
-  - *{TXT:EDDI body mapped bodyname}*  - The name of the body that has been scanned
+  - *{DEC:EDDI body mapped body id}*  - The numeric ID of the body that has been mapped
 
-  - *{TXT:EDDI body mapped bodytype}*  - The body type of the body that has been scanned (e.g. 'Planet', 'Moon', 'Star' etc.)
+  - *{TXT:EDDI body mapped bodyname}*  - The name of the body that has been mapped
+
+  - *{TXT:EDDI body mapped bodytype}*  - The body type of the body that has been mapped (e.g. 'Planet', 'Moon', 'Star' etc.)
 
   - *{DEC:EDDI body mapped density}*  - The average density of the body, in kg per cubic meter
 
@@ -180,7 +186,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped distance}*  - The distance in LS from the main star
 
-  - *{DEC:EDDI body mapped earthmass}*  - The mass of the body that has been scanned, relative to Earth's mass
+  - *{DEC:EDDI body mapped earthmass}*  - The mass of the body that has been mapped, relative to Earth's mass
 
   - *{DEC:EDDI body mapped eccentricity}*  - The orbital eccentricity of the body
 
@@ -190,7 +196,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped estimatedvalue}*  - The estimated value of the current scan
 
-  - *{DEC:EDDI body mapped gravity}*  - The surface gravity of the body that has been scanned, relative to Earth's gravity
+  - *{DEC:EDDI body mapped gravity}*  - The surface gravity of the body that has been mapped, relative to Earth's gravity
 
   - *{DEC:EDDI body mapped gravityprobability}*  - The cumulative probability describing the body's gravity, relative to other bodies of the same planet type
 
@@ -202,7 +208,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped massprobability}*  - The cumulative probability describing the body's mass, relative to other bodies of the same planet type
 
-  - *{INT:EDDI body mapped materials}*  - A list of materials present on the body that has been scanned
+  - *{INT:EDDI body mapped materials}*  - A list of materials present on the body that has been mapped
 
   - *{TXT:EDDI body mapped materials \<index\> category}* 
 
@@ -220,15 +226,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped periapsisprobability}*  - The cumulative probability describing the body's argument of periapsis, relative to other bodies of the same planet type
 
-  - *{TXT:EDDI body mapped planettype}*  - The type of body that has been scanned (High metal content body etc)
+  - *{TXT:EDDI body mapped planettype}*  - The type of body that has been mapped (High metal content body etc)
 
-  - *{DEC:EDDI body mapped pressure}*  - The surface pressure of the body that has been scanned, in Earth atmospheres (only available if DSS equipped)
+  - *{DEC:EDDI body mapped pressure}*  - The surface pressure of the body that has been mapped, in Earth atmospheres (only available if DSS equipped)
 
   - *{DEC:EDDI body mapped pressureprobability}*  - The cumulative probability describing the body's atmospheric pressure, relative to other bodies of the same planet type
 
   - *{INT:EDDI body mapped probesused}*  - The number of probes used to map the body
 
-  - *{DEC:EDDI body mapped radius}*  - The radius of the body that has been scanned, in kilometres
+  - *{DEC:EDDI body mapped radius}*  - The radius of the body that has been mapped, in kilometres
 
   - *{DEC:EDDI body mapped radiusprobability}*  - The cumulative probability describing the body's radius, relative to other bodies of the same planet type
 
@@ -264,7 +270,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI body mapped shortname}*  - The short name of the body, less the system name
 
-  - *{INT:EDDI body mapped solidcompositions}*  - The composition of the body's solids that has been scanned (array of objects) (only available if DSS equipped)
+  - *{INT:EDDI body mapped solidcompositions}*  - The composition of the body's solids that has been mapped (array of objects) (only available if DSS equipped)
 
   - *{TXT:EDDI body mapped solidcompositions \<index\> composition}* 
 
@@ -274,9 +280,11 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI body mapped solidcompositions \<index\> percent}* 
 
-  - *{TXT:EDDI body mapped systemname}*  - The name of the system containing the scanned body
+  - *{DEC:EDDI body mapped system address}*  - The numeric system address of the system containing the mapped body
 
-  - *{DEC:EDDI body mapped temperature}*  - The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
+  - *{TXT:EDDI body mapped systemname}*  - The name of the system containing the mapped body
+
+  - *{DEC:EDDI body mapped temperature}*  - The surface temperature of the body that has been mapped, in Kelvin (only available if DSS equipped)
 
   - *{DEC:EDDI body mapped tempprobability}*  - The cumulative probability describing the body's temperature, relative to other bodies of the same planet type
 

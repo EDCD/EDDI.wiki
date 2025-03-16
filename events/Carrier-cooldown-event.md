@@ -3,6 +3,8 @@ Triggered when you either were docked at a fleet carrier during a jump or are th
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.bodyId}*  - The numeric ID of the body nearest body to the carrier, if any, after a successful jump
+
   - *{event.bodyname}*  - The nearest body to the carrier, if any, after a successful jump
 
   - *{event.bodytype}*  - The type of the body nearest to the carrier, if any (Star, Planet. etc.), after a successful jump  (only available if docked during the jump)
@@ -10,6 +12,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.carriername}*  - The name of the carrier (only available if docked during a successful jump)
 
   - *{event.shortname}*  - The short name of the nearest body, if any, after a successful jump
+
+  - *{event.systemAddress}*  - The numeric system address of the system in which the carrier is located after a successful jump
 
   - *{event.systemname}*  - The name of the system in which the carrier is located after a successful jump
 
@@ -19,6 +23,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
+  - *{DEC:EDDI carrier cooldown body id}*  - The numeric ID of the body nearest body to the carrier, if any, after a successful jump
+
   - *{TXT:EDDI carrier cooldown bodyname}*  - The nearest body to the carrier, if any, after a successful jump
 
   - *{TXT:EDDI carrier cooldown bodytype}*  - The type of the body nearest to the carrier, if any (Star, Planet. etc.), after a successful jump  (only available if docked during the jump)
@@ -26,6 +32,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI carrier cooldown carriername}*  - The name of the carrier (only available if docked during a successful jump)
 
   - *{TXT:EDDI carrier cooldown shortname}*  - The short name of the nearest body, if any, after a successful jump
+
+  - *{DEC:EDDI carrier cooldown system address}*  - The numeric system address of the system in which the carrier is located after a successful jump
 
   - *{TXT:EDDI carrier cooldown systemname}*  - The name of the system in which the carrier is located after a successful jump
 

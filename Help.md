@@ -39,12 +39,15 @@ Common usage of this is to provide further information about a blueprint, for ex
 
 This function will provide full information for a body given its name.
 
-BodyDetails() takes a single mandatory argument of the name of the body for which you want more information.  If the body is not in the current system then it can be provided with a second parameter of the name of the system.
+BodyDetails() takes a single mandatory argument of either the name or numeric ID of the body for which you want more information.  If the body is not in the current system then it can be provided with a second parameter of either the name or numeric address of the system.
 
 Common usage of this is to provide further information about a body, for example:
 
     {set body to BodyDetails("Earth", "Sol")}
-    Earth is {body.distancefromstar} light years from the system's main star.
+    {body.name} is {body.distancefromstar} light seconds from the system's main star.
+
+    {set body to BodyDetails(3, 10477373803)}
+    {body.name}  is {body.distancefromstar} light seconds from the system's main star.
 
 ### CargoDetails()
 
@@ -598,12 +601,15 @@ At current this does not have a lot of use as the state object only contains its
 
 This function will provide full information for a station given its name and optional system.
 
-StationDetails() takes a single mandatory argument of the name of the station for which you want more information.  If the station is not in the current system then it can be provided with a second parameter of the name of the system.
+StationDetails() takes a single mandatory argument of either the name or numeric ID of the station for which you want more information.  If the station is not in the current system then it can be provided with a second parameter of the name or numeric address of the system.
 
 Common usage of this is to provide further information about a station, for example:
 
     {set station to StationDetails("Jameson Memorial", "Shinrarta Dezhra")}
-    Jameson Memorial is {station.distancefromstar} light years from the system's main star.
+    {station.name} is {station.distancefromstar} light seconds from the system's main star.
+
+    {set station to StationDetails(128666762, 3932277478106)}
+    {station.name} is {station.distancefromstar} light seconds from the system's main star.
 
 ### SuperpowerDetails()
 
@@ -615,13 +621,15 @@ At current this does not have a lot of use as the superpower object only contain
 
 ### SystemDetails()
 
-This function will provide full information for a star system given its name.
+This function will provide full information for a star system.
 
-SystemDetails() takes a single argument of the star system for which you want more information.
+SystemDetails() takes a single argument of either the star system name or numeric address for which you want more information.
 
 Common usage of this is to provide further information about a star system, for example:
 
     Sol has {len(SystemDetails("Sol").bodies)} bodies.
+
+    Alioth has {len(SystemDetails(1109989017963).bodies)} bodies.
 
 ### TradeRatingDetails()
 

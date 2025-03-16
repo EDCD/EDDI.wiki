@@ -22,6 +22,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.atmospherecompositions[\<index\>].percent}* 
 
+  - *{event.bodyId}*  - The numeric ID of the body that has been scanned
+
   - *{event.bodyname}*  - The name of the body that has been scanned
 
   - *{event.bodytype}*  - The body type of the body that has been scanned (e.g. 'Planet', 'Moon', 'Star' etc.)
@@ -124,6 +126,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.solidcompositions[\<index\>].percent}* 
 
+  - *{event.systemAddress}*  - The numeric system address of the system containing the scanned body
+
   - *{event.systemname}*  - The name of the system containing the scanned body
 
   - *{event.temperature}*  - The surface temperature of the body that has been scanned, in Kelvin (only available if DSS equipped)
@@ -167,6 +171,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI body scanned atmospherecompositions \<index\> name}* 
 
   - *{DEC:EDDI body scanned atmospherecompositions \<index\> percent}* 
+
+  - *{DEC:EDDI body scanned body id}*  - The numeric ID of the body that has been scanned
 
   - *{TXT:EDDI body scanned bodyname}*  - The name of the body that has been scanned
 
@@ -269,6 +275,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI body scanned solidcompositions \<index\> name}* 
 
   - *{DEC:EDDI body scanned solidcompositions \<index\> percent}* 
+
+  - *{DEC:EDDI body scanned system address}*  - The numeric system address of the system containing the scanned body
 
   - *{TXT:EDDI body scanned systemname}*  - The name of the system containing the scanned body
 

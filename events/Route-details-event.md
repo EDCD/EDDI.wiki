@@ -10,6 +10,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.distance}*  - The distance to the next star system waypoint in ly
 
+  - *{event.marketId}*  - The numeric ID of the station returned from the search, if applicable
+
   - *{event.missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
 
   - *{event.missionids[\<index\>]}* 
@@ -26,6 +28,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.system}*  - The next star system waypoint in the route
 
+  - *{event.systemAddress}*  - The numeric system address of the next star system waypoint in the route
+
   - *{event.tritiumused}*  - Required total tritium required to complete the route, if applicable
 
 
@@ -37,6 +41,8 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI route details count}*  - A count of missions, systems, or mission expiry seconds, depending on the route type
 
   - *{DEC:EDDI route details distance}*  - The distance to the next star system waypoint in ly
+
+  - *{DEC:EDDI route details market id}*  - The numeric ID of the station returned from the search, if applicable
 
   - *{INT:EDDI route details missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
 
@@ -53,6 +59,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI route details station}*  - The station returned from the search, if applicable
 
   - *{TXT:EDDI route details system}*  - The next star system waypoint in the route
+
+  - *{DEC:EDDI route details system address}*  - The numeric system address of the next star system waypoint in the route
 
   - *{INT:EDDI route details tritiumused}*  - Required total tritium required to complete the route, if applicable
 

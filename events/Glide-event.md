@@ -9,6 +9,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.gliding}*  - The glide status (either true or false, true if entering a glide)
 
+  - *{event.systemAddress}*  - The numeric system address of the star system at which the commander is currently located
+
   - *{event.systemname}*  - The system at which the commander is currently located
 
 
@@ -22,6 +24,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI glide bodytype}*  - The type of the nearest body to the commander
 
   - *{BOOL:EDDI glide gliding}*  - The glide status (either true or false, true if entering a glide)
+
+  - *{DEC:EDDI glide system address}*  - The numeric system address of the star system at which the commander is currently located
 
   - *{TXT:EDDI glide systemname}*  - The system at which the commander is currently located
 

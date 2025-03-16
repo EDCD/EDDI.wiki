@@ -6,6 +6,8 @@ For VoiceAttack, a variable with the root name of the indexed array shall identi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.bodyId}*  - The numeric ID of the body where surface signals were detected
+
   - *{event.bodyname}*  - The body where surface signals were detected
 
   - *{event.detectionType}*  - The signal detection type (either 'FSS' or 'SAA'
@@ -16,11 +18,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.surfacesignals[\<index\>].source}* 
 
+  - *{event.systemAddress}*  - The numeric system address of the star system containing the surface signal
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI surface signals detected)). VoiceAttack variables will be generated to allow you to access the event information.
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI surface signals detected body id}*  - The numeric ID of the body where surface signals were detected
 
   - *{TXT:EDDI surface signals detected bodyname}*  - The body where surface signals were detected
 
@@ -31,6 +37,8 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI surface signals detected surfacesignals \<index\> amount}* 
 
   - *{TXT:EDDI surface signals detected surfacesignals \<index\> source}* 
+
+  - *{DEC:EDDI surface signals detected system address}*  - The numeric system address of the star system containing the surface signal
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -8,6 +8,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.allegiance}*  - The superpower allegiance of the settlement the commander is approaching, when applicable
 
+  - *{event.bodyId}*  - The numeric ID of the body containing the settlement
+
   - *{event.bodyname}*  - The name of the body containing the settlement
 
   - *{event.economy}*  - The economy of the settlement the commander is approaching, when applicable
@@ -20,13 +22,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.longitude}*  - The longitude coordinate of the settlement (if given)
 
+  - *{event.marketId}*  - The numeric ID of the station, if the settlement is a station
+
   - *{event.name}*  - The name of the settlement
 
   - *{event.secondeconomy}*  - The secondary economy of the settlement the commander is approaching, when applicable
 
-  - *{event.stationservices}*  - A list of possible services available at the settlement: Dock, Autodock, BlackMarket, Commodities, Contacts, Exploration, Initiatives, Missions, Outfitting, CrewLounge, Rearm, Refuel, Repair, Shipyard, Tuning, Workshop, MissionsGenerated, Facilitator, Research, FlightController, StationOperations, OnDockMission, Powerplay, SearchAndRescue, TechBroker, MaterialTrader
+  - *{event.stationservices}*  - A list of possible services available at the settlement (when the settlement is a station)
 
   - *{event.stationservices[\<index\>]}* 
+
+  - *{event.systemAddress}*  - The numeric system address of the star system
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI settlement approached)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -35,6 +41,8 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{TXT:EDDI settlement approached allegiance}*  - The superpower allegiance of the settlement the commander is approaching, when applicable
+
+  - *{DEC:EDDI settlement approached body id}*  - The numeric ID of the body containing the settlement
 
   - *{TXT:EDDI settlement approached bodyname}*  - The name of the body containing the settlement
 
@@ -48,13 +56,17 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI settlement approached longitude}*  - The longitude coordinate of the settlement (if given)
 
+  - *{DEC:EDDI settlement approached market id}*  - The numeric ID of the station, if the settlement is a station
+
   - *{TXT:EDDI settlement approached name}*  - The name of the settlement
 
   - *{TXT:EDDI settlement approached secondeconomy}*  - The secondary economy of the settlement the commander is approaching, when applicable
 
-  - *{INT:EDDI settlement approached stationservices}*  - A list of possible services available at the settlement: Dock, Autodock, BlackMarket, Commodities, Contacts, Exploration, Initiatives, Missions, Outfitting, CrewLounge, Rearm, Refuel, Repair, Shipyard, Tuning, Workshop, MissionsGenerated, Facilitator, Research, FlightController, StationOperations, OnDockMission, Powerplay, SearchAndRescue, TechBroker, MaterialTrader
+  - *{INT:EDDI settlement approached stationservices}*  - A list of possible services available at the settlement (when the settlement is a station)
 
   - *{TXT:EDDI settlement approached stationservices \<index\>}* 
+
+  - *{DEC:EDDI settlement approached system address}*  - The numeric system address of the star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

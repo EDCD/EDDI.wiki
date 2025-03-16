@@ -156,6 +156,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.system}*  - The name of the system to which the commander has jumped
 
+  - *{event.systemAddress}*  - The numeric system address of the star system to which the commander has jumped
+
   - *{event.taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
   - *{event.ThargoidWar}*  - Thargoid war data, when applicable
@@ -331,6 +333,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI jumped star}*  - The name of the star at which you've arrived
 
   - *{TXT:EDDI jumped system}*  - The name of the system to which the commander has jumped
+
+  - *{DEC:EDDI jumped system address}*  - The numeric system address of the star system to which the commander has jumped
 
   - *{BOOL:EDDI jumped taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 

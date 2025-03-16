@@ -14,6 +14,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.hotspots[\<index\>].commodity}* 
 
+  - *{event.systemAddress}*  - The numeric system address of the star system where hotspots were detected
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI ring hotspots detected)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -27,6 +29,8 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI ring hotspots detected hotspots \<index\> amount}* 
 
   - *{TXT:EDDI ring hotspots detected hotspots \<index\> commodity}* 
+
+  - *{DEC:EDDI ring hotspots detected system address}*  - The numeric system address of the star system where hotspots were detected
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

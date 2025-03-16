@@ -3,6 +3,8 @@ Triggered when your ship touches down on a planet's surface.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.bodyId}*  - The numeric ID of the body where the ship has touched down
+
   - *{event.bodyname}*  - The name of the body where the ship has touched down
 
   - *{event.latitude}*  - The latitude from where the ship has touched down
@@ -15,6 +17,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.playercontrolled}*  - True if the ship is controlled by the player
 
+  - *{event.systemAddress}*  - The numeric system address of the star system where the ship has touched down
+
   - *{event.systemname}*  - The name of the star system where the ship has touched down
 
   - *{event.taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
@@ -24,6 +28,8 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI touchd
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI touchdown body id}*  - The numeric ID of the body where the ship has touched down
 
   - *{TXT:EDDI touchdown bodyname}*  - The name of the body where the ship has touched down
 
@@ -36,6 +42,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI touchdown nearestdestination}*  - The nearest location from where the ship has touched down
 
   - *{BOOL:EDDI touchdown playercontrolled}*  - True if the ship is controlled by the player
+
+  - *{DEC:EDDI touchdown system address}*  - The numeric system address of the star system where the ship has touched down
 
   - *{TXT:EDDI touchdown systemname}*  - The name of the star system where the ship has touched down
 

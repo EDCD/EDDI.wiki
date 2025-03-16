@@ -22,7 +22,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.government}*  - The government of the station at which the commander has docked
 
-  - *{event.marketId}*  - The market ID of station at which the commander has docked
+  - *{event.marketId}*  - The numeric market ID of station at which the commander has docked
 
   - *{event.model}*  - The model of the station at which the commander has docked (Orbis, Coriolis, etc)
 
@@ -37,6 +37,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
   - *{event.stationservices[\<index\>]}* 
 
   - *{event.system}*  - The system at which the commander has docked
+
+  - *{event.systemAddress}*  - The numeric system address of the star system where the commander has docked
 
   - *{event.wanted}*  - True if landing at a station where you are wanted
 
@@ -62,7 +64,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI docked government}*  - The government of the station at which the commander has docked
 
-  - *{DEC:EDDI docked market id}*  - The market ID of station at which the commander has docked
+  - *{DEC:EDDI docked market id}*  - The numeric market ID of station at which the commander has docked
 
   - *{TXT:EDDI docked model}*  - The model of the station at which the commander has docked (Orbis, Coriolis, etc)
 
@@ -77,6 +79,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI docked stationservices \<index\>}* 
 
   - *{TXT:EDDI docked system}*  - The system at which the commander has docked
+
+  - *{DEC:EDDI docked system address}*  - The numeric system address of the star system where the commander has docked
 
   - *{BOOL:EDDI docked wanted}*  - True if landing at a station where you are wanted
 

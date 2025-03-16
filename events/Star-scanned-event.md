@@ -16,6 +16,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.alreadydiscovered}*  - Whether this star's scan data has already been registered with Universal Cartographics
 
+  - *{event.bodyId}*  - The numeric ID of the star that has been scanned
+
   - *{event.bodyname}*  - The name of the star that has been scanned
 
   - *{event.chromaticity}*  - The apparent colour of the star that has been scanned
@@ -100,6 +102,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.stellarsubclass}*  - The stellar sub class of the star that has been scanned (0 - 9, with 0 being hotter and 9 being cooler)
 
+  - *{event.systemAddress}*  - The numeric system address of the system containing the scanned star
+
   - *{event.systemname}*  - The name of the system containing the scanned body
 
   - *{event.temperature}*  - The temperature of the star that has been scanned
@@ -125,6 +129,8 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI star scanned ageprobability}*  - The probablility of finding a star of this class with this age
 
   - *{BOOL:EDDI star scanned alreadydiscovered}*  - Whether this star's scan data has already been registered with Universal Cartographics
+
+  - *{DEC:EDDI star scanned body id}*  - The numeric ID of the star that has been scanned
 
   - *{TXT:EDDI star scanned bodyname}*  - The name of the star that has been scanned
 
@@ -209,6 +215,8 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI star scanned stellarclass}*  - The stellar class of the star that has been scanned (O, G, etc)
 
   - *{INT:EDDI star scanned stellarsubclass}*  - The stellar sub class of the star that has been scanned (0 - 9, with 0 being hotter and 9 being cooler)
+
+  - *{DEC:EDDI star scanned system address}*  - The numeric system address of the system containing the scanned star
 
   - *{TXT:EDDI star scanned systemname}*  - The name of the system containing the scanned body
 

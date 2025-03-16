@@ -7,6 +7,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.system}*  - The system at which the commander has entered supercruise
 
+  - *{event.systemAddress}*  - The numeric system address of the star system at which the commander has entered supercruise
+
   - *{event.taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
 
@@ -18,6 +20,8 @@ The following VoiceAttack variables are available for this event:
   - *{BOOL:EDDI entered supercruise multicrew}*  - True if the ship is belongs to another player
 
   - *{TXT:EDDI entered supercruise system}*  - The system at which the commander has entered supercruise
+
+  - *{DEC:EDDI entered supercruise system address}*  - The numeric system address of the star system at which the commander has entered supercruise
 
   - *{BOOL:EDDI entered supercruise taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
 
