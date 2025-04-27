@@ -96,6 +96,9 @@ Triggered when you request that your fleet carrier performs a jump.
 ## [Carrier jumped](Carrier-jumped-event)
 Triggered when you are docked at a fleet carrier as it completes a jump.
 
+## [Carrier location](Carrier-location-event)
+Triggered at startup and shortly before your fleet carrier arrives at a new destination.
+
 ## [Carrier name changed](Carrier-name-changed-event)
 Triggered when your fleet carrier’s name is changed.
 
@@ -116,6 +119,18 @@ Triggered when you clear your save.
 
 ## [Cockpit breached](Cockpit-breached-event)
 Triggered when your ship's cockpit is broken.
+
+## [Colonisation beacon deployed](Colonisation-beacon-deployed-event)
+Triggered when you deploy a colonisation beacon.
+
+## [Colonisation claim processed](Colonisation-claim-processed-event)
+Triggered when staking or releasing a claim to colonise a star system.
+
+## [Colonisation construction depot](Colonisation-construction-depot-event)
+Triggered when progress is updated at the colonisation construction depot where you are docked.
+
+## [Colonisation contribution](Colonisation-contribution-event)
+Triggered when contributing commodities towards construction in colonised star system.
 
 ## [Commander continued](Commander-continued-event)
 Triggered when you continue an existing game.
@@ -516,11 +531,17 @@ Triggered when you join a power.
 ## [Power left](Power-left-event)
 Triggered when you leave a power.
 
+## [Power merits](Power-merits-event)
+Triggered when you are awarded merits by your pledged Powerplay power.
+
 ## [Power micro resources delivered](Power-micro-resources-delivered-event)
 Triggered when delivering micro resources to a Powerplay contact.
 
 ## [Power micro resources requested](Power-micro-resources-requested-event)
 Triggered when collecting micro resources from a Powerplay contact.
+
+## [Power rank](Power-rank-event)
+Triggered when you are awarded a new rank by your pledged Powerplay power.
 
 ## [Power voucher received](Power-voucher-received-event)
 Triggered when a commander turns in combat vouchers against an opposing power.

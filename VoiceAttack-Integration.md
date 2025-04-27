@@ -2,7 +2,7 @@ EDDI integrates with VoiceAttack in two ways.  Firstly, it generates a large num
 
 # Using EDDI with VoiceAttack
 
-N.B. EDDI requires at least version 1.7.4 of VoiceAttack to function correctly.
+N.B. EDDI requires at least version 1.7.4 of VoiceAttack v1 to function correctly.VoiceAttack v2 is not yet supported.
 
 For EDDI to work with VoiceAttack it must be installed as a VoiceAttack plugin.  To do this EDDI should be installed within the `Apps` directory of your VoiceAttack installation; by default VoiceAttack installs in one of two locations: 
 - `C:\Program Files (x86)\VoiceAttack` (for standard licenses)
@@ -50,18 +50,24 @@ Where values are indexed (the compartments on a ship for example), the zero-base
   * {DEC:Insurance}: the percentage insurance excess for the commander (usually 5, 3.75 or 2.5)
 
 ## Status Variables
-  * {TXT:Status vehicle}: the vehicle that is under the commander's control.  Can be one of "Ship", "SRV" or "Fighter"
-  * {BOOL:Status being interdicted} a boolean value indicating whether the commander is currently being interdicted
-  * {BOOL:Status in danger} a boolean value indicating whether the commander is currently in danger
-  * {BOOL:Status near surface} a boolean value indicating whether the commander is near a landable surface (within it's gravity well)
-  * {BOOL:Status overheating} a boolean value indicating whether the commander's vehicle is overheating
-  * {BOOL:Status low fuel} a boolean value indicating whether the commander has less than 25% fuel remaining
-  * {TXT:Status fsd status} the current status of the ship's frame shift drive. Can be one of "ready", "cooldown", "charging", or "masslock"
+  * {TXT:Status vehicle}: the vehicle that is under the commander's control.  Can be one of "Ship", "SRV" or "Fighter".
+  * {BOOL:Status being interdicted} a boolean value indicating whether the commander is currently being interdicted.
+  * {BOOL:Status in danger} a boolean value indicating whether the commander is currently in danger.
+  * {BOOL:Status near surface} a boolean value indicating whether the commander is near a landable surface (within it's gravity well).
+  * {BOOL:Status overheating} a boolean value indicating whether the commander's vehicle is overheating.
+  * {BOOL:Status low fuel} a boolean value indicating whether the commander has less than 25% fuel remaining.
+  * {TXT:Status fsd status} (OBSOLETE) the current status of the ship's frame shift drive. Can be one of "ready", "cooldown", "charging", or "masslock"
+  * {BOOL:Status fsd cooldown} a boolean value indicating whether the FSD is currently cooling down after a jump to hyperspace or supercruise.
   * {BOOL:Status fsd hyperdrive charging} a boolean value indicating whether the FSD is currently charging for a jump to hyperspace.
+  * {BOOL:Status fsd mass locked} a boolean value indicating whether the FSD is currently mass locked.
+  * {BOOL:Status fsd supercruise assist} a boolean value indicating whether FSD supercruise assist (SCA) mode is activated.
+  * {BOOL:Status fsd supercruise boosting} a boolean value indicating whether FSD supercruise overdrive (SCO) mode is activated.
+  * {BOOL:Status fsd supercruise charging} a boolean value indicating whether the FSD is currently charging for a jump to supercruise.
   * {BOOL:Status srv drive assist} a boolean value indicating whether SRV drive assist is active
   * {BOOL:Status srv under ship} a boolean value indicating whether the SRV in within the proximity zone around the ship
   * {BOOL:Status srv turret deployed} a boolean value indicating whether the SRV's turret has been deployed
   * {BOOL:Status srv handbrake activated} a boolean value indicating whether the SRV's handbrake has been activated
+  * {BOOL:Status srv high beams} true if the lights in your SRV are set to the high beam mode.
   * {BOOL:Status scooping fuel} a boolean value indicating whether the ship is currently scooping fuel
   * {BOOL:Status silent running} a boolean value indicating whether silent running is active
   * {BOOL:Status cargo scoop deployed} a boolean value indicating whether the cargo scoop has been deployed
@@ -70,6 +76,7 @@ Where values are indexed (the compartments on a ship for example), the zero-base
   * {BOOL:Status hardpoints deployed} a boolean value indicating whether hardpoints are currently deployed
   * {BOOL:Status flight assist off} a boolean value indicating whether flight assistance has been deactivated
   * {BOOL:Status supercruise} a boolean value indicating whether the ship is currently in supercruise
+  * {BOOL:Status hyperspace} a boolean value indicating whether the ship is currently jumping between star systems
   * {BOOL:Status shields up} a boolean value indicating whether the ship's shields are maintaining their integrity
   * {BOOL:Status landing gear down} a boolean value indicating whether the ship's landing gears have been deployed
   * {BOOL:Status landed} a boolean value indicating whether the ship is currently landed (on a surface)
@@ -96,10 +103,18 @@ Where values are indexed (the compartments on a ship for example), the zero-base
   * {BOOL:Status altitude from average radius} true if the altitude is computed relative to the average radius (which is used at higher altitudes) rather than surface directly below the srv
   * {BOOL:Status on foot in station} true if you've disembarked at a station.
   * {BOOL:Status on foot on planet} true if you've disembarked on a planet surface.
+  * {BOOL:Status on foot in hangar} true if you've disembarked in a vehicle hangar.
+  * {BOOL:Status on foot social space} true if you've disembarked to a social space (e.g. station concourse).
+  * {BOOL:Status on foot exterior} true if you've disembarked to an exterior space.
   * {BOOL:Status aim down sight} true if you are on foot and aiming through a scope.
   * {BOOL:Status low oxygen} true if you are on foot and oxygen is running low.
   * {BOOL:Status low health} true if you are on foot and health is running low.
   * {TXT:Status on foot temperature} the environment temperature when on foot. May be one of "very cold", "cold", "temperate", "hot", or "very hot".
+  * {BOOL:Status gliding} true if your ship is in glide mode near a planet surface.
+  * {BOOL:Status breathable atmosphere} true if you are on foot in an area with a breathable atmosphere.
+  * {BOOL:Status telepresence multicrew} true if you are participating in telepresence multicrew.
+  * {BOOL:Status physical multicrew} true if you are participating in physical multicrew.
+  * {BOOL:Status npc crew active} true if at least one NPC crew member is assigned to active duty on your ship.
   * {TXT:Status destination} the currently selected destination (including in-system destinations)
   * {TXT:Status localized destination} the localized name of the currently selected destination, if available
 
@@ -356,7 +371,7 @@ Data is primarily updated from the `Carrier stats` event and Frontier API data i
   * {BOOL:ipa active}: true if phonetic speech ssml tags are currently enabled
   * {BOOL:horizons}: true if the Horizons expansion is currently active
   * {BOOL:odyssey}: true if the Odyssey expansion is currently active
-  * {TXT:EDDI uri}: uri's for EDDB, EDShipyard, and EDSM are written here when the appropriate plugin command is invoked.
+  * {TXT:EDDI uri}: uri's for Inara, Coriolis, and EDShipyard are written here when the appropriate plugin command is invoked.
   * {BOOL:EDDI speaking}: true if EDDI is currently speaking
   * {TXT:EDDI version}: The currently active version of EDDI
 

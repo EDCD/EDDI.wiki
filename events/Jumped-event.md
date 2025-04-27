@@ -28,9 +28,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.conflicts[\<index\>].status}* 
 
-  - *{event.contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+  - *{event.contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
-  - *{event.ContestingPowers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+  - *{event.ContestingPowers}*  - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
 
   - *{event.contestingpowers[\<index\>]}* 
 
@@ -132,23 +132,41 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.multicrew}*  - True if the ship is belongs to another player
 
+  - *{event.nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
+
+  - *{event.NearbyPowers}*  - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
+
+  - *{event.nearbypowers[\<index\>]}* 
+
+  - *{event.NearbyPowers[\<index\>].invariantName}* 
+
+  - *{event.NearbyPowers[\<index\>].name}* 
+
   - *{event.population}*  - The population of the system to which the commander has jumped
 
-  - *{event.power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+  - *{event.power}*  - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
 
-  - *{event.Power}*  - (Only when pledged) The powerplay power controlling the star system, if any, as an object. If the star system is `Contested`, this will be empty
+  - *{event.Power}*  - The powerplay power controlling the star system, if any, as an object.
 
   - *{event.Power.invariantName}* 
 
   - *{event.Power.name}* 
 
-  - *{event.powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
+  - *{event.powerAcquisitionProgress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
 
-  - *{event.PowerState}*  - (Only when pledged) The state of powerplay efforts within the star system, as an object
+  - *{event.powerControlProgress}*  - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
+
+  - *{event.powerReinforcementControlPoints}*  - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
+
+  - *{event.powerstate}*  - The localized state of powerplay efforts within the star system
+
+  - *{event.PowerState}*  - The state of powerplay efforts within the star system, as an object
 
   - *{event.PowerState.invariantName}* 
 
   - *{event.PowerState.name}* 
+
+  - *{event.powerUnderminingControlPoints}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
 
   - *{event.security}*  - The security of the system to which the commander has jumped
 
@@ -222,13 +240,13 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI jumped conflicts \<index\> status}* 
 
-  - *{INT:EDDI jumped contesting powers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+  - *{INT:EDDI jumped contesting powers}*  - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
 
   - *{TXT:EDDI jumped contesting powers \<index\> invariant name}* 
 
   - *{TXT:EDDI jumped contesting powers \<index\> name}* 
 
-  - *{INT:EDDI jumped contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+  - *{INT:EDDI jumped contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
   - *{TXT:EDDI jumped contestingpowers \<index\>}* 
 
@@ -314,19 +332,37 @@ The following VoiceAttack variables are available for this event:
 
   - *{BOOL:EDDI jumped multicrew}*  - True if the ship is belongs to another player
 
+  - *{INT:EDDI jumped nearby powers}*  - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
+
+  - *{TXT:EDDI jumped nearby powers \<index\> invariant name}* 
+
+  - *{TXT:EDDI jumped nearby powers \<index\> name}* 
+
+  - *{INT:EDDI jumped nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
+
+  - *{TXT:EDDI jumped nearbypowers \<index\>}* 
+
   - *{DEC:EDDI jumped population}*  - The population of the system to which the commander has jumped
 
-  - *{TXT:EDDI jumped power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+  - *{TXT:EDDI jumped power}*  - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
+
+  - *{INT:EDDI jumped power acquisition progress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
+
+  - *{DEC:EDDI jumped power control progress}*  - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
 
   - *{TXT:EDDI jumped power invariant name}* 
 
   - *{TXT:EDDI jumped power name}* 
 
+  - *{INT:EDDI jumped power reinforcement control points}*  - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
+
   - *{TXT:EDDI jumped power state invariant name}* 
 
   - *{TXT:EDDI jumped power state name}* 
 
-  - *{TXT:EDDI jumped powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
+  - *{INT:EDDI jumped power undermining control points}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
+
+  - *{TXT:EDDI jumped powerstate}*  - The localized state of powerplay efforts within the star system
 
   - *{TXT:EDDI jumped security}*  - The security of the system to which the commander has jumped
 

@@ -32,9 +32,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.conflicts[\<index\>].status}* 
 
-  - *{event.contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+  - *{event.contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
-  - *{event.ContestingPowers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+  - *{event.ContestingPowers}*  - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
 
   - *{event.contestingpowers[\<index\>]}* 
 
@@ -132,23 +132,41 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.marketId}*  - The market ID of the station at which the commander is docked
 
+  - *{event.nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
+
+  - *{event.NearbyPowers}*  - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
+
+  - *{event.nearbypowers[\<index\>]}* 
+
+  - *{event.NearbyPowers[\<index\>].invariantName}* 
+
+  - *{event.NearbyPowers[\<index\>].name}* 
+
   - *{event.population}*  - The population of the system to which the commander has jumped
 
-  - *{event.power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+  - *{event.power}*  - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
 
-  - *{event.Power}*  - (Only when pledged) The powerplay power controlling the star system, if any, as an object. If the star system is `Contested`, this will be empty
+  - *{event.Power}*  - The powerplay power controlling the star system, if any, as an object.
 
   - *{event.Power.invariantName}* 
 
   - *{event.Power.name}* 
 
-  - *{event.powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
+  - *{event.powerAcquisitionProgress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
 
-  - *{event.PowerState}*  - (Only when pledged) The state of powerplay efforts within the star system, as an object
+  - *{event.powerControlProgress}*  - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
+
+  - *{event.powerReinforcementControlPoints}*  - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
+
+  - *{event.powerstate}*  - The localized state of powerplay efforts within the star system
+
+  - *{event.PowerState}*  - The state of powerplay efforts within the star system, as an object
 
   - *{event.PowerState.invariantName}* 
 
   - *{event.PowerState.name}* 
+
+  - *{event.powerUnderminingControlPoints}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
 
   - *{event.security}*  - The security of the system in which the commander resides
 
@@ -242,13 +260,13 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI location conflicts \<index\> status}* 
 
-  - *{INT:EDDI location contesting powers}*  - (Only when pledged) Powerplay powers contesting control of the star system, if any, as objects
+  - *{INT:EDDI location contesting powers}*  - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
 
   - *{TXT:EDDI location contesting powers \<index\> invariant name}* 
 
   - *{TXT:EDDI location contesting powers \<index\> name}* 
 
-  - *{INT:EDDI location contestingpowers}*  - (Only when pledged) The localized names of powerplay powers contesting control of the star system, if any
+  - *{INT:EDDI location contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
   - *{TXT:EDDI location contestingpowers \<index\>}* 
 
@@ -330,19 +348,37 @@ The following VoiceAttack variables are available for this event:
 
   - *{DEC:EDDI location market id}*  - The market ID of the station at which the commander is docked
 
+  - *{INT:EDDI location nearby powers}*  - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
+
+  - *{TXT:EDDI location nearby powers \<index\> invariant name}* 
+
+  - *{TXT:EDDI location nearby powers \<index\> name}* 
+
+  - *{INT:EDDI location nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
+
+  - *{TXT:EDDI location nearbypowers \<index\>}* 
+
   - *{DEC:EDDI location population}*  - The population of the system to which the commander has jumped
 
-  - *{TXT:EDDI location power}*  - (Only when pledged) The localized powerplay power controlling the star system, if any. If the star system is `Contested`, this will be empty
+  - *{TXT:EDDI location power}*  - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
+
+  - *{INT:EDDI location power acquisition progress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
+
+  - *{DEC:EDDI location power control progress}*  - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
 
   - *{TXT:EDDI location power invariant name}* 
 
   - *{TXT:EDDI location power name}* 
 
+  - *{INT:EDDI location power reinforcement control points}*  - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
+
   - *{TXT:EDDI location power state invariant name}* 
 
   - *{TXT:EDDI location power state name}* 
 
-  - *{TXT:EDDI location powerstate}*  - (Only when pledged) The state of powerplay efforts within the star system
+  - *{INT:EDDI location power undermining control points}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
+
+  - *{TXT:EDDI location powerstate}*  - The localized state of powerplay efforts within the star system
 
   - *{TXT:EDDI location security}*  - The security of the system in which the commander resides
 

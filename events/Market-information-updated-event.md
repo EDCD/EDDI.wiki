@@ -6,6 +6,12 @@ For VoiceAttack, a variable with the root name of the indexed array shall identi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.marketID}*  - The numeric market ID of the station
+
+  - *{event.stationName}*  - The name of the station
+
+  - *{event.systemName}*  - The name of the star system
+
   - *{event.updates}*  - A list of the updates triggering the event (which may include 'market', 'outfitting', and 'shipyard'
 
   - *{event.updates[\<index\>]}* 
@@ -15,6 +21,12 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI market
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI market information updated market id}*  - The numeric market ID of the station
+
+  - *{TXT:EDDI market information updated station name}*  - The name of the station
+
+  - *{TXT:EDDI market information updated system name}*  - The name of the star system
 
   - *{INT:EDDI market information updated updates}*  - A list of the updates triggering the event (which may include 'market', 'outfitting', and 'shipyard'
 
