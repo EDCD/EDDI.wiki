@@ -5,6 +5,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bankBalance}*  - The fleet carrier's updated credit balance
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.cmdrBalance}*  - Your updated credit balance
 
   - *{event.deposit}*  - The amount deposited with the fleet carrier
@@ -18,6 +26,12 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{DEC:EDDI carrier bank transfer bank balance}*  - The fleet carrier's updated credit balance
+
+  - *{DEC:EDDI carrier bank transfer carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier bank transfer carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier bank transfer carrier type name}* 
 
   - *{DEC:EDDI carrier bank transfer cmdr balance}*  - Your updated credit balance
 

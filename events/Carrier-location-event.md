@@ -1,9 +1,17 @@
-Triggered at startup and shortly before your fleet carrier arrives at a new destination.
+Triggered at startup and shortly before a monitored fleet carrier arrives at a new destination.
 
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
   - *{event.bodyID}*  - The numeric body ID of the body your fleet carrier is orbiting
+
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
 
   - *{event.systemAddress}*  - The numeric system address of the star system where your fleet carrier is located
 
@@ -16,6 +24,12 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{DEC:EDDI carrier location body id}*  - The numeric body ID of the body your fleet carrier is orbiting
+
+  - *{DEC:EDDI carrier location carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier location carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier location carrier type name}* 
 
   - *{DEC:EDDI carrier location system address}*  - The numeric system address of the star system where your fleet carrier is located
 

@@ -3,6 +3,14 @@ Triggered when you change the services available at your fleet carrier.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.crew}*  - The crew member responsible for the service
 
   - *{event.invariantService}*  - The invariant name of the service being changed
@@ -16,6 +24,12 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 
 The following VoiceAttack variables are available for this event:
 
+
+  - *{DEC:EDDI carrier service changed carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier service changed carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier service changed carrier type name}* 
 
   - *{TXT:EDDI carrier service changed crew}*  - The crew member responsible for the service
 

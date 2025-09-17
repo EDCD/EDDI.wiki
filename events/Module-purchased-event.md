@@ -1,4 +1,4 @@
-Triggered when you purchase a module in outfitting.
+Triggered when you purchase a module in outfitting to install on your ship.
 
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 

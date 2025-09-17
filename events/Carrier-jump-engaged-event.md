@@ -7,6 +7,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodyname}*  - The name of the destination body, if any
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.docked}*  - True if docked with the carrier as it jumps
 
   - *{event.originSystemAddress}*  - The numeric ID of the origin star system
@@ -28,6 +36,12 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI carrier jump engaged body id}*  - The numeric ID of the destination body, if any
 
   - *{TXT:EDDI carrier jump engaged bodyname}*  - The name of the destination body, if any
+
+  - *{DEC:EDDI carrier jump engaged carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier jump engaged carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier jump engaged carrier type name}* 
 
   - *{BOOL:EDDI carrier jump engaged docked}*  - True if docked with the carrier as it jumps
 

@@ -9,6 +9,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bankReservedBalance}*  - The current credit balance reserved for fleet carrier expenses
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.reservePercent}*  - The percentage of your carrier's credit balance reserved fleet carrier expenses
 
   - *{event.taxRate}*  - The overall tax rate of your fleet carrier
@@ -24,6 +32,12 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI carrier finance bank balance}*  - Your fleet carrier's current total credit balance
 
   - *{DEC:EDDI carrier finance bank reserved balance}*  - The current credit balance reserved for fleet carrier expenses
+
+  - *{DEC:EDDI carrier finance carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier finance carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier finance carrier type name}* 
 
   - *{INT:EDDI carrier finance reserve percent}*  - The percentage of your carrier's credit balance reserved fleet carrier expenses
 

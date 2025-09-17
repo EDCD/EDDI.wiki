@@ -5,6 +5,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.callsign}*  - The callsign (alphanumeric designation) of your fleet carrier
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.name}*  - The new name of your fleet carrier
 
 
@@ -14,6 +22,12 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{TXT:EDDI carrier name changed callsign}*  - The callsign (alphanumeric designation) of your fleet carrier
+
+  - *{DEC:EDDI carrier name changed carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier name changed carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier name changed carrier type name}* 
 
   - *{TXT:EDDI carrier name changed name}*  - The new name of your fleet carrier
 

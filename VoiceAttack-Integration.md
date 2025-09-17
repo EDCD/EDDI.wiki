@@ -8,7 +8,7 @@ For EDDI to work with VoiceAttack it must be installed as a VoiceAttack plugin. 
 - `C:\Program Files (x86)\VoiceAttack` (for standard licenses)
 - `C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack` (for Steam licenses)
 
-VoiceAttack must be configured to use plugins.  To do so you must click on the Settings icon (a spanner) in the top-right corner of the VoiceAttack and check the 'Enable plugin support' option and restart VoiceAttack.
+VoiceAttack must be configured to use plugins.  To do so you must click on the VoiceAttack Options icon (a spanner) in the bottom-right corner of the VoiceAttack main screen, check the 'Enable plugin support' option, and then restart VoiceAttack.
 
 If EDDI is installed in the correct location and plugin support is enabled you should see a message when starting VoiceAttack along the lines of `Plugin EDDI 3.7.1 initialized`.
 
@@ -362,6 +362,9 @@ Data is primarily updated from the `Carrier stats` event and Frontier API data i
   * {DEC:Carrier bank reserved balance}: The last reported reserved bank balance of the carrier
   * {DEC:Carrier bank available balance}: The last reported available bank balance of the carrier
 
+### Squadron Carrier Variables
+  * Like "Fleet Carrier Variables", except prefixed with `Squadron `, e.g. {TXT: Squadron carrier name}. Any values might be missing, depending on EDDI's configuration and the information available about the squadron carrier. Information is likely to be sparse if you are not the squadron carrier owner. 
+
 ## Miscellaneous Variables
 
   * {TXT:Environment}: the environment the ship is in ("Docked", "Landed", "Normal space", "Supercruise" or "Witch space") 
@@ -432,7 +435,6 @@ This function uses EDDI's voice to render arbitrary speech (outside of the conte
 For convenience, the value `$=` in the script stands for the phonetic name of your ship while the value `$-` stands for your commander's phonetic name.
 
 To use this function in your own commands set the 'Script' variable and optionally the 'Priority' and 'Voice' variables, then use the 'Execute an external plugin function' command with the plugin context set to 'transmit'.
-
 
 ### shutup
 

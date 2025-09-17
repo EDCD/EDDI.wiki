@@ -12,7 +12,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodytype}*  - The type of the body nearest to the carrier, if any
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
   - *{event.carriername}*  - The name of the carrier
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
 
   - *{event.conflicts}*  - A list of conflict objects describing any conflicts between factions in the system, if any
 
@@ -221,6 +229,12 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI carrier jumped bodyname}*  - The nearest body to the carrier, if any
 
   - *{TXT:EDDI carrier jumped bodytype}*  - The type of the body nearest to the carrier, if any
+
+  - *{DEC:EDDI carrier jumped carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier jumped carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier jumped carrier type name}* 
 
   - *{TXT:EDDI carrier jumped carriername}*  - The name of the carrier
 

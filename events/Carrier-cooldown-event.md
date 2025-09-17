@@ -9,7 +9,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodytype}*  - The type of the body nearest to the carrier, if any (Star, Planet. etc.), after a successful jump  (only available if docked during the jump)
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
   - *{event.carriername}*  - The name of the carrier (only available if docked during a successful jump)
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
 
   - *{event.shortname}*  - The short name of the nearest body, if any, after a successful jump
 
@@ -28,6 +36,12 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI carrier cooldown bodyname}*  - The nearest body to the carrier, if any, after a successful jump
 
   - *{TXT:EDDI carrier cooldown bodytype}*  - The type of the body nearest to the carrier, if any (Star, Planet. etc.), after a successful jump  (only available if docked during the jump)
+
+  - *{DEC:EDDI carrier cooldown carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier cooldown carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier cooldown carrier type name}* 
 
   - *{TXT:EDDI carrier cooldown carriername}*  - The name of the carrier (only available if docked during a successful jump)
 

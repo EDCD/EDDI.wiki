@@ -11,15 +11,29 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.callsign}*  - The callsign (alphanumeric designation) of the carrier
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.dockingAccess}*  - The carrier's current docking access (one of one of 'all', 'squadronfriends', 'friends', or 'none')
 
   - *{event.freeCapacity}*  - The current free capacity of the carrier
 
   - *{event.fuel}*  - The current tritium fuel level of the carrier
 
+  - *{event.jumpRange}*  - The current single jump range of the carrier in light years
+
+  - *{event.jumpRangeMax}*  - The maximum single jump range of the carrier in light years
+
   - *{event.name}*  - The name of the carrier
 
   - *{event.notoriousAccess}*  - True if the carrier currently provides docking access to notorious commanders
+
+  - *{event.pendingDecommission}*  - True if the carrier is currently scheduled to be decommissioned
 
   - *{event.usedCapacity}*  - The current total used capacity of the carrier
 
@@ -37,15 +51,27 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI carrier stats callsign}*  - The callsign (alphanumeric designation) of the carrier
 
+  - *{DEC:EDDI carrier stats carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier stats carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier stats carrier type name}* 
+
   - *{TXT:EDDI carrier stats docking access}*  - The carrier's current docking access (one of one of 'all', 'squadronfriends', 'friends', or 'none')
 
   - *{INT:EDDI carrier stats free capacity}*  - The current free capacity of the carrier
 
   - *{INT:EDDI carrier stats fuel}*  - The current tritium fuel level of the carrier
 
+  - *{DEC:EDDI carrier stats jump range}*  - The current single jump range of the carrier in light years
+
+  - *{DEC:EDDI carrier stats jump range max}*  - The maximum single jump range of the carrier in light years
+
   - *{TXT:EDDI carrier stats name}*  - The name of the carrier
 
   - *{BOOL:EDDI carrier stats notorious access}*  - True if the carrier currently provides docking access to notorious commanders
+
+  - *{BOOL:EDDI carrier stats pending decommission}*  - True if the carrier is currently scheduled to be decommissioned
 
   - *{INT:EDDI carrier stats used capacity}*  - The current total used capacity of the carrier
 

@@ -5,6 +5,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.allowNotorious}*  - True if docking access may be granted to notorious commanders
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.dockingAccess}*  - The carrier's current docking access (one of one of 'all', 'squadronfriends', 'friends', or 'none')
 
 
@@ -14,6 +22,12 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{BOOL:EDDI carrier docking permission allow notorious}*  - True if docking access may be granted to notorious commanders
+
+  - *{DEC:EDDI carrier docking permission carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier docking permission carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier docking permission carrier type name}* 
 
   - *{TXT:EDDI carrier docking permission docking access}*  - The carrier's current docking access (one of one of 'all', 'squadronfriends', 'friends', or 'none')
 

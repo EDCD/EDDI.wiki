@@ -5,6 +5,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.amount}*  - The amount of tritium fuel added to your fleet carrier
 
+  - *{event.carrierID}*  - The carrier's numeric ID
+
+  - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
+
+  - *{event.carrierType.invariantName}* 
+
+  - *{event.carrierType.name}* 
+
   - *{event.total}*  - The total tritium fuel in your fleet carrier's fuel tank
 
 
@@ -14,6 +22,12 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{INT:EDDI carrier fuel deposit amount}*  - The amount of tritium fuel added to your fleet carrier
+
+  - *{DEC:EDDI carrier fuel deposit carrier id}*  - The carrier's numeric ID
+
+  - *{TXT:EDDI carrier fuel deposit carrier type invariant name}* 
+
+  - *{TXT:EDDI carrier fuel deposit carrier type name}* 
 
   - *{INT:EDDI carrier fuel deposit total}*  - The total tritium fuel in your fleet carrier's fuel tank
 

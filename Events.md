@@ -97,7 +97,7 @@ Triggered when you request that your fleet carrier performs a jump.
 Triggered when you are docked at a fleet carrier as it completes a jump.
 
 ## [Carrier location](Carrier-location-event)
-Triggered at startup and shortly before your fleet carrier arrives at a new destination.
+Triggered at startup and shortly before a monitored fleet carrier arrives at a new destination.
 
 ## [Carrier name changed](Carrier-name-changed-event)
 Triggered when your fleet carrier’s name is changed.
@@ -457,7 +457,10 @@ Triggered when your transferred module is arriving at its destination.
 Triggered when a ModulesInfo.json file is generated/updated.
 
 ## [Module purchased](Module-purchased-event)
-Triggered when you purchase a module in outfitting.
+Triggered when you purchase a module in outfitting to install on your ship.
+
+## [Module purchased to storage](Module-purchased-to-storage-event)
+Triggered when you purchase and store a module without installing it on your ship.
 
 ## [Module retrieved](Module-retrieved-event)
 Triggered when you fetch a previously stored module.
