@@ -8,6 +8,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.alreadydiscovered}*  - Whether this body's scan data has already been registered with Universal Cartographics
 
+  - *{event.alreadyfootfalled}*  - Whether Universal Cartographics has registered a first footfall for this body
+
   - *{event.alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
 
   - *{event.atmosphere}*  - The atmosphere of the body that has been scanned (only available if DSS equipped)
@@ -157,6 +159,8 @@ The following VoiceAttack variables are available for this event:
 
 
   - *{BOOL:EDDI body scanned alreadydiscovered}*  - Whether this body's scan data has already been registered with Universal Cartographics
+
+  - *{BOOL:EDDI body scanned alreadyfootfalled}*  - Whether Universal Cartographics has registered a first footfall for this body
 
   - *{BOOL:EDDI body scanned alreadymapped}*  - Whether this body's map data has already been registered with Universal Cartographics
 

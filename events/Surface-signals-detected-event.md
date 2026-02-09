@@ -12,6 +12,14 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.detectionType}*  - The signal detection type (either 'FSS' or 'SAA'
 
+  - *{event.genera}*  - A list of the genus of each detected biological signal (as objects, when biological signals are detected after mapping the surface)
+
+  - *{event.genera[\<index\>].invariantName}* 
+
+  - *{event.genera[\<index\>].localizedDescription}* 
+
+  - *{event.genera[\<index\>].name}* 
+
   - *{event.surfacesignals}*  - A list of signals (as objects)
 
   - *{event.surfacesignals[\<index\>].amount}* 
@@ -31,6 +39,14 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI surface signals detected bodyname}*  - The body where surface signals were detected
 
   - *{TXT:EDDI surface signals detected detection type}*  - The signal detection type (either 'FSS' or 'SAA'
+
+  - *{INT:EDDI surface signals detected genera}*  - A list of the genus of each detected biological signal (as objects, when biological signals are detected after mapping the surface)
+
+  - *{TXT:EDDI surface signals detected genera \<index\> invariant name}* 
+
+  - *{TXT:EDDI surface signals detected genera \<index\> localized description}* 
+
+  - *{TXT:EDDI surface signals detected genera \<index\> name}* 
 
   - *{INT:EDDI surface signals detected surfacesignals}*  - A list of signals (as objects)
 

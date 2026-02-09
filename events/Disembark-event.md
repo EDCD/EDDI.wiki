@@ -7,6 +7,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodyname}*  - The name of the body where the commander is disembarking (if any)
 
+  - *{event.firstfootfall}*  - True if disembarking on a planet with no previously registered first footfall
+
   - *{event.frommulticrew}*  - True if disembarking from another player's ship
 
   - *{event.fromship}*  - True if disembarking from your own ship
@@ -38,6 +40,8 @@ The following VoiceAttack variables are available for this event:
   - *{INT:EDDI disembark body id}*  - The numeric ID of the body where the commander is disembarking (if any)
 
   - *{TXT:EDDI disembark bodyname}*  - The name of the body where the commander is disembarking (if any)
+
+  - *{BOOL:EDDI disembark firstfootfall}*  - True if disembarking on a planet with no previously registered first footfall
 
   - *{BOOL:EDDI disembark frommulticrew}*  - True if disembarking from another player's ship
 

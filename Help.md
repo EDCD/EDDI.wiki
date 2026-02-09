@@ -143,9 +143,9 @@ Common usage of this is to provide further information about your rating, for ex
 
 ### EngineerDetails()
 
-This function will provide full information for an Engineer given either the engineer's name or the star system where the engineer resides (including current progress information if you are in game).
+This function will provide full information for an Engineer (including current progress information if you are in game).
 
-EngineerDetails() takes a single argument of either the engineer's name for which you want more information or the star system where the engineer resides. It returns an Engineer object.
+EngineerDetails() takes a single argument of either the engineer's name for which you want more information, the star system where that engineer resides, or the system address of that star system. It returns an Engineer object.
 
 ### ExplorationRatingDetails()
 
@@ -296,7 +296,7 @@ Common usage is to provide distance and number of jumps for a specific query:
 
 ### List()
 
-This function will return a humanised list of items from an array (e.g. this, that, and the other thing).
+This function will return a humanized list of items from an array (e.g. this, that, and the other thing).
 
 List() takes a single argument, the array variable with items you want listed.
 
@@ -304,6 +304,17 @@ Common usage is to convert an array to a list, for example:
 
     {set systemsrepaired to ['the hull', 'the cockpit', 'corroded systems']}
     The limpet has repaired {List(systemsrepaired)}.
+
+### ListOr()
+
+This function will return a humanized list of items from an array (e.g. this, that, or the other thing).
+
+ListOr() takes a single argument, the array variable with items you want listed.
+
+Common usage is to convert an array to a list, for example:
+
+    {set systemstorepair to ['the hull', 'the cockpit', 'corroded systems']}
+    Do you want to repair {ListOr(systemstorepair)}?
 
 ### Log()
 
@@ -323,7 +334,7 @@ Common usage of this is to provide further information about a material, for exa
 
     Iron is a {MaterialDetails("Iron").rarity} material.
 
-The second argument, the name of a star system, is optional. If provided then the `bodyname` and `bodyshortname` properties in the resulting `Material` object will return details from body with the highest concentration of the material within the specified star system.
+The second argument, the name or system address of a star system, is optional. If provided then EDDI will try to obtain the `bodyname` and `bodyshortname` from body with the highest concentration of the material within the specified star system and include those properties in the resulting `Material` object.
 
 Common usage of this is to provide recommendations for material gathering.
 

@@ -126,6 +126,30 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions[\<index\>].squadronfaction}*  - True if the faction is the pilot's current squadron faction
 
+  - *{event.id64}*  - Metadata encoded into the unique 64 bit ID for the star system.
+
+  - *{event.id64.boxel}*  - Boxel data, as an object.
+
+  - *{event.id64.boxel.boxelId}*  - The numeric boxel ID.
+
+  - *{event.id64.boxel.boxelWidthLy}*  - Boxel width in light years.
+
+  - *{event.id64.boxel.boxelX}*  - Boxel X coordinate.
+
+  - *{event.id64.boxel.boxelY}*  - Boxel Y coordinate.
+
+  - *{event.id64.boxel.boxelZ}*  - Boxel Z coordinate.
+
+  - *{event.id64.massCode}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+
+  - *{event.id64.region}*  - Region data, as an object.
+
+  - *{event.id64.region.regionId}*  - The stellar numeric region ID.
+
+  - *{event.id64.region.regionName}*  - The stellar region name.
+
+  - *{event.id64.sizeClass}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
+
   - *{event.latitude}*  - The latitude of the commander (if on the ground)
 
   - *{event.longitude}*  - The longitude of the commander (if on the ground)
@@ -234,7 +258,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI locati
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI location body id}*  - The numeric ID of the body nearest to the commander (if any)
+  - *{INT:EDDI location body id}*  - The numeric ID of the body nearest to the commander (if any)
 
   - *{TXT:EDDI location bodyname}*  - The nearest body to the commander
 
@@ -341,6 +365,24 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI location factions \<index\> presences \<index\> system name}*  - The system name where this faction hasa presence
 
   - *{BOOL:EDDI location factions \<index\> squadronfaction}*  - True if the faction is the pilot's current squadron faction
+
+  - *{INT:EDDI location id64 boxel id}*  - The numeric boxel ID.
+
+  - *{INT:EDDI location id64 boxel width ly}*  - Boxel width in light years.
+
+  - *{INT:EDDI location id64 boxel x}*  - Boxel X coordinate.
+
+  - *{INT:EDDI location id64 boxel y}*  - Boxel Y coordinate.
+
+  - *{INT:EDDI location id64 boxel z}*  - Boxel Z coordinate.
+
+  - *{TXT:EDDI location id64 mass code}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+
+  - *{INT:EDDI location id64 region id}*  - The stellar numeric region ID.
+
+  - *{TXT:EDDI location id64 region name}*  - The stellar region name.
+
+  - *{INT:EDDI location id64 size class}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
 
   - *{DEC:EDDI location latitude}*  - The latitude of the commander (if on the ground)
 

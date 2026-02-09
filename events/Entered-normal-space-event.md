@@ -25,7 +25,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI entered normal space body id}*  - The numeric ID of the nearest body to the commander when entering normal space (if any)
+  - *{INT:EDDI entered normal space body id}*  - The numeric ID of the nearest body to the commander when entering normal space (if any)
 
   - *{TXT:EDDI entered normal space bodyname}*  - The nearest body to the commander when entering normal space (if any)
 

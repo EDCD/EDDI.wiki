@@ -29,7 +29,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI liftof
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI liftoff body id}*  - The numeric ID of the body from where the ship has lifted off
+  - *{INT:EDDI liftoff body id}*  - The numeric ID of the body from where the ship has lifted off
 
   - *{TXT:EDDI liftoff bodyname}*  - The name of the body from where the ship has lifted off
 

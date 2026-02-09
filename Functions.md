@@ -30,6 +30,7 @@ Cottle's library is extended with several functions listed below ([detailed docu
 * InaraDetails()
 * JumpDetails()
 * List()
+* ListOr()
 * Log()
 * MaterialDetails()
 * MissionDetails()

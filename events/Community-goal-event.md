@@ -40,9 +40,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.updates}*  - The updates that triggered the event (as objects)
 
-  - *{event.updates[\<index\>].direction}* 
+  - *{event.updates[\<index\>].change}*  - The difference between the old and new values
 
-  - *{event.updates[\<index\>].type}* 
+  - *{event.updates[\<index\>].direction}*  - Update Direction
+
+  - *{event.updates[\<index\>].newvalue}*  - The new value
+
+  - *{event.updates[\<index\>].oldvalue}*  - The old value
+
+  - *{event.updates[\<index\>].type}*  - Update Type
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI community goal)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -84,9 +90,15 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI community goal updates}*  - The updates that triggered the event (as objects)
 
-  - *{TXT:EDDI community goal updates \<index\> direction}* 
+  - *{DEC:EDDI community goal updates \<index\> change}*  - The difference between the old and new values
 
-  - *{TXT:EDDI community goal updates \<index\> type}* 
+  - *{TXT:EDDI community goal updates \<index\> direction}*  - Update Direction
+
+  - *{DEC:EDDI community goal updates \<index\> newvalue}*  - The new value
+
+  - *{DEC:EDDI community goal updates \<index\> oldvalue}*  - The old value
+
+  - *{TXT:EDDI community goal updates \<index\> type}*  - Update Type
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -130,6 +130,30 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.government}*  - The government of the system to which the commander has jumped
 
+  - *{event.id64}*  - Metadata encoded into the unique 64 bit ID for the star system.
+
+  - *{event.id64.boxel}*  - Boxel data, as an object.
+
+  - *{event.id64.boxel.boxelId}*  - The numeric boxel ID.
+
+  - *{event.id64.boxel.boxelWidthLy}*  - Boxel width in light years.
+
+  - *{event.id64.boxel.boxelX}*  - Boxel X coordinate.
+
+  - *{event.id64.boxel.boxelY}*  - Boxel Y coordinate.
+
+  - *{event.id64.boxel.boxelZ}*  - Boxel Z coordinate.
+
+  - *{event.id64.massCode}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+
+  - *{event.id64.region}*  - Region data, as an object.
+
+  - *{event.id64.region.regionId}*  - The stellar numeric region ID.
+
+  - *{event.id64.region.regionName}*  - The stellar region name.
+
+  - *{event.id64.sizeClass}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
+
   - *{event.multicrew}*  - True if the ship is belongs to another player
 
   - *{event.nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
@@ -329,6 +353,24 @@ The following VoiceAttack variables are available for this event:
   - *{DEC:EDDI jumped fuelused}*  - The amount of fuel used in this jump
 
   - *{TXT:EDDI jumped government}*  - The government of the system to which the commander has jumped
+
+  - *{INT:EDDI jumped id64 boxel id}*  - The numeric boxel ID.
+
+  - *{INT:EDDI jumped id64 boxel width ly}*  - Boxel width in light years.
+
+  - *{INT:EDDI jumped id64 boxel x}*  - Boxel X coordinate.
+
+  - *{INT:EDDI jumped id64 boxel y}*  - Boxel Y coordinate.
+
+  - *{INT:EDDI jumped id64 boxel z}*  - Boxel Z coordinate.
+
+  - *{TXT:EDDI jumped id64 mass code}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+
+  - *{INT:EDDI jumped id64 region id}*  - The stellar numeric region ID.
+
+  - *{TXT:EDDI jumped id64 region name}*  - The stellar region name.
+
+  - *{INT:EDDI jumped id64 size class}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
 
   - *{BOOL:EDDI jumped multicrew}*  - True if the ship is belongs to another player
 

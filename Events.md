@@ -120,6 +120,9 @@ Triggered when you clear your save.
 ## [Cockpit breached](Cockpit-breached-event)
 Triggered when your ship's cockpit is broken.
 
+## [Codex entry obtained](Codex-entry-obtained-event)
+Triggered when a codex entry is obtained.
+
 ## [Colonisation beacon deployed](Colonisation-beacon-deployed-event)
 Triggered when you deploy a colonisation beacon.
 
@@ -357,9 +360,6 @@ Triggered in normal space when passing through the jet cone from a white dwarf o
 ## [Jumped](Jumped-event)
 Triggered when you complete a jump to another system.
 
-## [Jumping](Jumping-event)
-NO LONGER IN USE.
-
 ## [Killed](Killed-event)
 Triggered when you kill another player.
 
@@ -513,6 +513,9 @@ Triggered when a cargo scan on your ship by an NPC is detected.
 ## [NPC interdiction commenced](NPC-interdiction-commenced-event)
 Triggered when an interdiction attempt on your ship by an NPC is detected.
 
+## [Organic data sold](Organic-data-sold-event)
+Triggered when you sell exobiology data.
+
 ## [Outfitting](Outfitting-event)
 Triggered when the Outfitting.json file has been updated.
 
@@ -537,11 +540,11 @@ Triggered when you leave a power.
 ## [Power merits](Power-merits-event)
 Triggered when you are awarded merits by your pledged Powerplay power.
 
+## [Power micro resources collected](Power-micro-resources-collected-event)
+Triggered when collecting micro resources from a Powerplay contact.
+
 ## [Power micro resources delivered](Power-micro-resources-delivered-event)
 Triggered when delivering micro resources to a Powerplay contact.
-
-## [Power micro resources requested](Power-micro-resources-requested-event)
-Triggered when collecting micro resources from a Powerplay contact.
 
 ## [Power rank](Power-rank-event)
 Triggered when you are awarded a new rank by your pledged Powerplay power.
@@ -569,6 +572,12 @@ Triggered when a route has been generated or updated.
 
 ## [Safe](Safe-event)
 Triggered when you are no longer in danger.
+
+## [Scan organic](Scan-organic-event)
+Triggered when an organic scan is made.
+
+## [Scan organic distance](Scan-organic-distance-event)
+Triggered when entering and exiting organic sampling ranges.
 
 ## [Screenshot](Screenshot-event)
 Triggered when you take a screenshot.

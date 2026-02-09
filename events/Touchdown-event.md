@@ -7,6 +7,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.bodyname}*  - The name of the body where the ship has touched down
 
+  - *{event.canfirstfootfall}*  - True if the body is eligible for a first footfall
+
   - *{event.latitude}*  - The latitude from where the ship has touched down
 
   - *{event.longitude}*  - The longitude from where the ship has touched down
@@ -29,9 +31,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI touchd
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI touchdown body id}*  - The numeric ID of the body where the ship has touched down
+  - *{INT:EDDI touchdown body id}*  - The numeric ID of the body where the ship has touched down
 
   - *{TXT:EDDI touchdown bodyname}*  - The name of the body where the ship has touched down
+
+  - *{BOOL:EDDI touchdown canfirstfootfall}*  - True if the body is eligible for a first footfall
 
   - *{DEC:EDDI touchdown latitude}*  - The latitude from where the ship has touched down
 
