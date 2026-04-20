@@ -8,11 +8,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.modules}*  - The localized module names that have been repaired
 
-  - *{event.modules[\<index\>]}* 
-
   - *{event.modules_invariant}*  - The invariant module names that have been repaired
 
   - *{event.modules_invariant[\<index\>]}* 
+
+  - *{event.modules[\<index\>]}* 
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI ship rebooted)). VoiceAttack variables will be generated to allow you to access the event information.

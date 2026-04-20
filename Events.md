@@ -333,6 +333,15 @@ Triggered when news is published on Galnet.
 ## [Glide](Glide-event)
 Triggered when your ship enters or exits glide.
 
+## [Hand weapon purchased](Hand-weapon-purchased-event)
+Triggered when purchasing a new hand weapon.
+
+## [Hand weapon sold](Hand-weapon-sold-event)
+Triggered when selling a hand weapon.
+
+## [Hand weapon upgraded](Hand-weapon-upgraded-event)
+Triggered when upgrading a hand weapon to a new grade.
+
 ## [Hardpoints](Hardpoints-event)
 Triggered when you deploy or retract your hardpoints.
 
@@ -713,6 +722,12 @@ Triggered when the `Shipyard` screen is opened, providing a list of all stored s
 
 ## [Suit purchased](Suit-purchased-event)
 Triggered when you buy a space suit.
+
+## [Suit sold](Suit-sold-event)
+Triggered when you sell a space suit.
+
+## [Suit upgraded](Suit-upgraded-event)
+Triggered when upgrading a space suit to a new grade.
 
 ## [Surface signals detected](Surface-signals-detected-event)
 Triggered when surface signal sources are detected.

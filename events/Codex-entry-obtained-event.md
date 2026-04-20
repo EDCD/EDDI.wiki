@@ -31,15 +31,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.guardian.name}* 
 
-  - *{event.newEntry}*  - True if this is a new discovery.
+  - *{event.newEntry}*  - True if this is a new personal discovery galaxy-wide.
+
+  - *{event.newRegionEntry}*  - True if this is a new personal discovery within the current stellar region.
 
   - *{event.newTrait}*  - True if one or more new traits were discovered.
 
   - *{event.organic}*  - Details of codex entries for organics.
 
-  - *{event.organic.bonus}*  - The bonus credit value, as awarded when selling organic data
+  - *{event.organic.bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
-  - *{event.organic.genus}* 
+  - *{event.organic.genus}*  - Genus details
 
   - *{event.organic.genus.invariantName}* 
 
@@ -47,17 +49,21 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organic.genus.name}* 
 
-  - *{event.organic.invariantName}* 
+  - *{event.organic.invariantName}*  - The invariant name of the organic
 
-  - *{event.organic.localizedName}* 
+  - *{event.organic.localizedName}*  - The localized name of the organic
 
   - *{event.organic.minimumDistanceMeters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{event.organic.predictedMaximumValue}*  - The maximum value from all predictions of this genus.
+  - *{event.organic.species}*  - Species details
 
-  - *{event.organic.predictedMinimumValue}*  - The minimum value from all predictions of this genus.
+  - *{event.organic.species.genus}*  - The genus for this species
 
-  - *{event.organic.species}* 
+  - *{event.organic.species.genus.invariantName}* 
+
+  - *{event.organic.species.genus.localizedDescription}* 
+
+  - *{event.organic.species.genus.name}* 
 
   - *{event.organic.species.invariantName}* 
 
@@ -67,7 +73,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organic.species.name}* 
 
-  - *{event.organic.variant}* 
+  - *{event.organic.species.value}*  - The credit value for this species
+
+  - *{event.organic.value}*  - The base credit value, as awarded when selling organic data
+
+  - *{event.organic.variant}*  - Variant details
 
   - *{event.organic.variant.invariantName}* 
 
@@ -133,11 +143,13 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI codex entry obtained guardian name}* 
 
-  - *{BOOL:EDDI codex entry obtained new entry}*  - True if this is a new discovery.
+  - *{BOOL:EDDI codex entry obtained new entry}*  - True if this is a new personal discovery galaxy-wide.
+
+  - *{BOOL:EDDI codex entry obtained new region entry}*  - True if this is a new personal discovery within the current stellar region.
 
   - *{BOOL:EDDI codex entry obtained new trait}*  - True if one or more new traits were discovered.
 
-  - *{DEC:EDDI codex entry obtained organic bonus}*  - The bonus credit value, as awarded when selling organic data
+  - *{DEC:EDDI codex entry obtained organic bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
   - *{TXT:EDDI codex entry obtained organic genus invariant name}* 
 
@@ -145,15 +157,17 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI codex entry obtained organic genus name}* 
 
-  - *{TXT:EDDI codex entry obtained organic invariant name}* 
+  - *{TXT:EDDI codex entry obtained organic invariant name}*  - The invariant name of the organic
 
-  - *{TXT:EDDI codex entry obtained organic localized name}* 
+  - *{TXT:EDDI codex entry obtained organic localized name}*  - The localized name of the organic
 
   - *{INT:EDDI codex entry obtained organic minimum distance meters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{DEC:EDDI codex entry obtained organic predicted maximum value}*  - The maximum value from all predictions of this genus.
+  - *{TXT:EDDI codex entry obtained organic species genus invariant name}* 
 
-  - *{DEC:EDDI codex entry obtained organic predicted minimum value}*  - The minimum value from all predictions of this genus.
+  - *{TXT:EDDI codex entry obtained organic species genus localized description}* 
+
+  - *{TXT:EDDI codex entry obtained organic species genus name}* 
 
   - *{TXT:EDDI codex entry obtained organic species invariant name}* 
 
@@ -162,6 +176,10 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI codex entry obtained organic species localized description}* 
 
   - *{TXT:EDDI codex entry obtained organic species name}* 
+
+  - *{DEC:EDDI codex entry obtained organic species value}*  - The credit value for this species
+
+  - *{DEC:EDDI codex entry obtained organic value}*  - The base credit value, as awarded when selling organic data
 
   - *{TXT:EDDI codex entry obtained organic variant invariant name}* 
 

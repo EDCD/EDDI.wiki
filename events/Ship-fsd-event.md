@@ -3,7 +3,7 @@ Triggered when there is a change to the status of your ship's fsd.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
-  - *{event.fsd_status}*  - (OBSOLETE) "The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
+  - *{event.fsd_status}*  - The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
 
   - *{event.hyperdrive_charging}*  - (OBSOLETE) True if the FSD is currently charging for a jump to hyperspace.
 
@@ -63,7 +63,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{BOOL:EDDI ship fsd is supercruise charging}*  - True if the FSD is currently charging for a jump to supercruise.
 
-  - *{TXT:EDDI ship fsd status}*  - (OBSOLETE) "The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
+  - *{TXT:EDDI ship fsd status}*  - The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
 
   - *{BOOL:EDDI ship fsd was cooldown}*  - True if the FSD was cooling down after a jump to hyperspace or supercruise.
 

@@ -10,9 +10,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics}*  - Full object data for the sold biological variants
 
-  - *{event.organics[\<index\>].bonus}*  - The bonus credit value, as awarded when selling organic data
+  - *{event.organics[\<index\>].bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
-  - *{event.organics[\<index\>].genus}* 
+  - *{event.organics[\<index\>].genus}*  - Genus details
 
   - *{event.organics[\<index\>].genus.invariantName}* 
 
@@ -20,17 +20,21 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics[\<index\>].genus.name}* 
 
-  - *{event.organics[\<index\>].invariantName}* 
+  - *{event.organics[\<index\>].invariantName}*  - The invariant name of the organic
 
-  - *{event.organics[\<index\>].localizedName}* 
+  - *{event.organics[\<index\>].localizedName}*  - The localized name of the organic
 
   - *{event.organics[\<index\>].minimumDistanceMeters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{event.organics[\<index\>].predictedMaximumValue}*  - The maximum value from all predictions of this genus.
+  - *{event.organics[\<index\>].species}*  - Species details
 
-  - *{event.organics[\<index\>].predictedMinimumValue}*  - The minimum value from all predictions of this genus.
+  - *{event.organics[\<index\>].species.genus}*  - The genus for this species
 
-  - *{event.organics[\<index\>].species}* 
+  - *{event.organics[\<index\>].species.genus.invariantName}* 
+
+  - *{event.organics[\<index\>].species.genus.localizedDescription}* 
+
+  - *{event.organics[\<index\>].species.genus.name}* 
 
   - *{event.organics[\<index\>].species.invariantName}* 
 
@@ -40,7 +44,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics[\<index\>].species.name}* 
 
-  - *{event.organics[\<index\>].variant}* 
+  - *{event.organics[\<index\>].species.value}*  - The credit value for this species
+
+  - *{event.organics[\<index\>].value}*  - The base credit value, as awarded when selling organic data
+
+  - *{event.organics[\<index\>].variant}*  - Variant details
 
   - *{event.organics[\<index\>].variant.invariantName}* 
 
@@ -64,7 +72,7 @@ The following VoiceAttack variables are available for this event:
 
   - *{INT:EDDI organic data sold organics}*  - Full object data for the sold biological variants
 
-  - *{DEC:EDDI organic data sold organics \<index\> bonus}*  - The bonus credit value, as awarded when selling organic data
+  - *{DEC:EDDI organic data sold organics \<index\> bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
   - *{TXT:EDDI organic data sold organics \<index\> genus invariant name}* 
 
@@ -72,15 +80,17 @@ The following VoiceAttack variables are available for this event:
 
   - *{TXT:EDDI organic data sold organics \<index\> genus name}* 
 
-  - *{TXT:EDDI organic data sold organics \<index\> invariant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> invariant name}*  - The invariant name of the organic
 
-  - *{TXT:EDDI organic data sold organics \<index\> localized name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> localized name}*  - The localized name of the organic
 
   - *{INT:EDDI organic data sold organics \<index\> minimum distance meters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{DEC:EDDI organic data sold organics \<index\> predicted maximum value}*  - The maximum value from all predictions of this genus.
+  - *{TXT:EDDI organic data sold organics \<index\> species genus invariant name}* 
 
-  - *{DEC:EDDI organic data sold organics \<index\> predicted minimum value}*  - The minimum value from all predictions of this genus.
+  - *{TXT:EDDI organic data sold organics \<index\> species genus localized description}* 
+
+  - *{TXT:EDDI organic data sold organics \<index\> species genus name}* 
 
   - *{TXT:EDDI organic data sold organics \<index\> species invariant name}* 
 
@@ -89,6 +99,10 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI organic data sold organics \<index\> species localized description}* 
 
   - *{TXT:EDDI organic data sold organics \<index\> species name}* 
+
+  - *{DEC:EDDI organic data sold organics \<index\> species value}*  - The credit value for this species
+
+  - *{DEC:EDDI organic data sold organics \<index\> value}*  - The base credit value, as awarded when selling organic data
 
   - *{TXT:EDDI organic data sold organics \<index\> variant invariant name}* 
 
