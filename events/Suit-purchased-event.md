@@ -30,6 +30,8 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.suit.name}* 
 
+  - *{event.suit.price}*  - The space suit's standard grade 1 price
+
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI suit purchased)). VoiceAttack variables will be generated to allow you to access the event information.
 
@@ -55,6 +57,7 @@ The following VoiceAttack variables are available for this event:
   - *{TXT:EDDI suit purchased suit manufacturer phoneticname}*  - The phonetic name of the manufacturer, if it is known
 
   - *{TXT:EDDI suit purchased suit name}* 
+
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
