@@ -228,6 +228,18 @@ This function will mark a Galnet article as unread.
 
 It takes a single mandatory argument, the article uuid to mark as unread.
 
+### GetPendingSpeech()
+
+This function will provide information on upcoming speech from the speech queue. It has no arguments. 
+
+Usage example:
+  {set speechQueue to GetPendingSpeech()}
+  {set wordCount to 0}
+  {for speech in speechQueue:
+    {set wordCount to wordCount + speech.wordCount}
+  }
+  There are {wordCount} words pending from {len(speechQueue)} queued messages.
+
 ### GetState()
 
 This function will retrieve a session state value. 
@@ -621,6 +633,10 @@ Common usage of this is to provide further information about a station, for exam
 
     {set station to StationDetails(128666762, 3932277478106)}
     {station.name} is {station.distancefromstar} light seconds from the system's main star.
+
+### StopSpeaking()
+
+This function stops any active EDDI speech and dequeues any pending speech. It has no arguments.
 
 ### SuperpowerDetails()
 
