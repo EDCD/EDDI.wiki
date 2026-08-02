@@ -12,47 +12,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.modules}*  - Module objects representing module items repaired
 
-  - *{event.modules[\<index\>].ammoinclip}* 
+  - *{event.modules[\<index\>].ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.modules[\<index\>].ammoinhopper}* 
+  - *{event.modules[\<index\>].ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.modules[\<index\>].class}* 
+  - *{event.modules[\<index\>].class}*  - numeric class of the module
 
-  - *{event.modules[\<index\>].clipcapacity}* 
+  - *{event.modules[\<index\>].clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.modules[\<index\>].enabled}* 
+  - *{event.modules[\<index\>].enabled}*  - whether the module is enabled
 
-  - *{event.modules[\<index\>].engineerlevel}* 
+  - *{event.modules[\<index\>].engineerlevel}*  - the level of the engineering modification
 
-  - *{event.modules[\<index\>].engineerquality}* 
+  - *{event.modules[\<index\>].engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.modules[\<index\>].grade}* 
+  - *{event.modules[\<index\>].grade}*  - letter grade of the module
 
-  - *{event.modules[\<index\>].health}* 
+  - *{event.modules[\<index\>].health}*  - the last reported health of the module, as a percentage
 
-  - *{event.modules[\<index\>].hoppercapacity}* 
+  - *{event.modules[\<index\>].hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.modules[\<index\>].hot}* 
+  - *{event.modules[\<index\>].hot}*  - whether the module is legally 'hot'
 
-  - *{event.modules[\<index\>].invariantName}* 
+  - *{event.modules[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.modules[\<index\>].modification}* 
+  - *{event.modules[\<index\>].mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.modules[\<index\>].modified}* 
+  - *{event.modules[\<index\>].modification}*  - the localized name of the engineering modification
 
-  - *{event.modules[\<index\>].mount}* 
+  - *{event.modules[\<index\>].modified}*  - whether the module has been modified
 
-  - *{event.modules[\<index\>].name}* 
+  - *{event.modules[\<index\>].mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.modules[\<index\>].position}* 
+  - *{event.modules[\<index\>].name}*  - The localized name.
 
-  - *{event.modules[\<index\>].power}* 
+  - *{event.modules[\<index\>].position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.modules[\<index\>].price}* 
+  - *{event.modules[\<index\>].power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.modules[\<index\>].priority}* 
+  - *{event.modules[\<index\>].price}*  - the price paid for the module, in credits
 
-  - *{event.modules[\<index\>].value}* 
+  - *{event.modules[\<index\>].priority}*  - the power priority of the module
+
+  - *{event.modules[\<index\>].value}*  - base value of the module, in credits
 
   - *{event.price}*  - The price of the repair
 
@@ -62,55 +64,57 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI ship repaired items}*  - The non-module items repaired (e.g. 'All', 'Ship Integrity', 'Hull', 'Paint')
+  - *{INT:EDDI ship repaired items}* - The non-module items repaired (e.g. 'All', 'Ship Integrity', 'Hull', 'Paint')
 
-  - *{TXT:EDDI ship repaired items \<index\>}* 
+  - *{TXT:EDDI ship repaired items \<index\>}*
 
-  - *{INT:EDDI ship repaired modules}*  - Module objects representing module items repaired
+  - *{INT:EDDI ship repaired modules}* - Module objects representing module items repaired
 
-  - *{INT:EDDI ship repaired modules \<index\> ammoinclip}* 
+  - *{INT:EDDI ship repaired modules \<index\> ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI ship repaired modules \<index\> ammoinhopper}* 
+  - *{INT:EDDI ship repaired modules \<index\> ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI ship repaired modules \<index\> class}* 
+  - *{INT:EDDI ship repaired modules \<index\> class}* - numeric class of the module
 
-  - *{INT:EDDI ship repaired modules \<index\> clipcapacity}* 
+  - *{INT:EDDI ship repaired modules \<index\> clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI ship repaired modules \<index\> enabled}* 
+  - *{BOOL:EDDI ship repaired modules \<index\> enabled}* - whether the module is enabled
 
-  - *{INT:EDDI ship repaired modules \<index\> engineerlevel}* 
+  - *{INT:EDDI ship repaired modules \<index\> engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI ship repaired modules \<index\> engineerquality}* 
+  - *{DEC:EDDI ship repaired modules \<index\> engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI ship repaired modules \<index\> grade}* 
+  - *{TXT:EDDI ship repaired modules \<index\> grade}* - letter grade of the module
 
-  - *{DEC:EDDI ship repaired modules \<index\> health}* 
+  - *{DEC:EDDI ship repaired modules \<index\> health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI ship repaired modules \<index\> hoppercapacity}* 
+  - *{INT:EDDI ship repaired modules \<index\> hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI ship repaired modules \<index\> hot}* 
+  - *{BOOL:EDDI ship repaired modules \<index\> hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI ship repaired modules \<index\> invariant name}* 
+  - *{TXT:EDDI ship repaired modules \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI ship repaired modules \<index\> modification}* 
+  - *{DEC:EDDI ship repaired modules \<index\> merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI ship repaired modules \<index\> modified}* 
+  - *{TXT:EDDI ship repaired modules \<index\> modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI ship repaired modules \<index\> mount}* 
+  - *{BOOL:EDDI ship repaired modules \<index\> modified}* - whether the module has been modified
 
-  - *{TXT:EDDI ship repaired modules \<index\> name}* 
+  - *{TXT:EDDI ship repaired modules \<index\> mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI ship repaired modules \<index\> position}* 
+  - *{TXT:EDDI ship repaired modules \<index\> name}* - The localized name.
 
-  - *{DEC:EDDI ship repaired modules \<index\> power}* 
+  - *{INT:EDDI ship repaired modules \<index\> position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI ship repaired modules \<index\> price}* 
+  - *{DEC:EDDI ship repaired modules \<index\> power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI ship repaired modules \<index\> priority}* 
+  - *{DEC:EDDI ship repaired modules \<index\> price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI ship repaired modules \<index\> value}* 
+  - *{INT:EDDI ship repaired modules \<index\> priority}* - the power priority of the module
 
-  - *{DEC:EDDI ship repaired price}*  - The price of the repair
+  - *{DEC:EDDI ship repaired modules \<index\> value}* - base value of the module, in credits
+
+  - *{DEC:EDDI ship repaired price}* - The price of the repair
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

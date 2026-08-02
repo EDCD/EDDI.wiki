@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI dockin
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI docking cancelled station}*  - The station at which the commander has cancelled docking
+  - *{TXT:EDDI docking cancelled station}* - The station at which the commander has cancelled docking
 
-  - *{TXT:EDDI docking cancelled stationtype}*  - The localized model / type of the station at which the commander has cancelled docking
+  - *{TXT:EDDI docking cancelled stationtype}* - The localized model / type of the station at which the commander has cancelled docking
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

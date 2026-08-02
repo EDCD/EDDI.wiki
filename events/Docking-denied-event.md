@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI dockin
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI docking denied reason}*  - The reason why commander has been denied docking (too far, fighter deployed etc)
+  - *{TXT:EDDI docking denied reason}* - The reason why commander has been denied docking (too far, fighter deployed etc)
 
-  - *{TXT:EDDI docking denied station}*  - The station at which the commander has been denied docking
+  - *{TXT:EDDI docking denied station}* - The station at which the commander has been denied docking
 
-  - *{TXT:EDDI docking denied stationtype}*  - The localized model / type of the station at which the commander has been denied docking
+  - *{TXT:EDDI docking denied stationtype}* - The localized model / type of the station at which the commander has been denied docking
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

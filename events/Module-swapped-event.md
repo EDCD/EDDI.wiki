@@ -5,47 +5,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.frommodule}*  - The module (object) from which the swap was initiated
 
-  - *{event.frommodule.ammoinclip}* 
+  - *{event.frommodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.frommodule.ammoinhopper}* 
+  - *{event.frommodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.frommodule.class}* 
+  - *{event.frommodule.class}*  - numeric class of the module
 
-  - *{event.frommodule.clipcapacity}* 
+  - *{event.frommodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.frommodule.enabled}* 
+  - *{event.frommodule.enabled}*  - whether the module is enabled
 
-  - *{event.frommodule.engineerlevel}* 
+  - *{event.frommodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.frommodule.engineerquality}* 
+  - *{event.frommodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.frommodule.grade}* 
+  - *{event.frommodule.grade}*  - letter grade of the module
 
-  - *{event.frommodule.health}* 
+  - *{event.frommodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.frommodule.hoppercapacity}* 
+  - *{event.frommodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.frommodule.hot}* 
+  - *{event.frommodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.frommodule.invariantName}* 
+  - *{event.frommodule.invariantName}*  - The invariant English name.
 
-  - *{event.frommodule.modification}* 
+  - *{event.frommodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.frommodule.modified}* 
+  - *{event.frommodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.frommodule.mount}* 
+  - *{event.frommodule.modified}*  - whether the module has been modified
 
-  - *{event.frommodule.name}* 
+  - *{event.frommodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.frommodule.position}* 
+  - *{event.frommodule.name}*  - The localized name.
 
-  - *{event.frommodule.power}* 
+  - *{event.frommodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.frommodule.price}* 
+  - *{event.frommodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.frommodule.priority}* 
+  - *{event.frommodule.price}*  - the price paid for the module, in credits
 
-  - *{event.frommodule.value}* 
+  - *{event.frommodule.priority}*  - the power priority of the module
+
+  - *{event.frommodule.value}*  - base value of the module, in credits
 
   - *{event.fromslot}*  - The slot from which the swap was initiated
 
@@ -55,47 +57,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.tomodule}*  - The module (object) to which the swap was finalised
 
-  - *{event.tomodule.ammoinclip}* 
+  - *{event.tomodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.tomodule.ammoinhopper}* 
+  - *{event.tomodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.tomodule.class}* 
+  - *{event.tomodule.class}*  - numeric class of the module
 
-  - *{event.tomodule.clipcapacity}* 
+  - *{event.tomodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.tomodule.enabled}* 
+  - *{event.tomodule.enabled}*  - whether the module is enabled
 
-  - *{event.tomodule.engineerlevel}* 
+  - *{event.tomodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.tomodule.engineerquality}* 
+  - *{event.tomodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.tomodule.grade}* 
+  - *{event.tomodule.grade}*  - letter grade of the module
 
-  - *{event.tomodule.health}* 
+  - *{event.tomodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.tomodule.hoppercapacity}* 
+  - *{event.tomodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.tomodule.hot}* 
+  - *{event.tomodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.tomodule.invariantName}* 
+  - *{event.tomodule.invariantName}*  - The invariant English name.
 
-  - *{event.tomodule.modification}* 
+  - *{event.tomodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.tomodule.modified}* 
+  - *{event.tomodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.tomodule.mount}* 
+  - *{event.tomodule.modified}*  - whether the module has been modified
 
-  - *{event.tomodule.name}* 
+  - *{event.tomodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.tomodule.position}* 
+  - *{event.tomodule.name}*  - The localized name.
 
-  - *{event.tomodule.power}* 
+  - *{event.tomodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.tomodule.price}* 
+  - *{event.tomodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.tomodule.priority}* 
+  - *{event.tomodule.price}*  - the price paid for the module, in credits
 
-  - *{event.tomodule.value}* 
+  - *{event.tomodule.priority}*  - the power priority of the module
+
+  - *{event.tomodule.value}*  - base value of the module, in credits
 
   - *{event.toslot}*  - The slot to which the swap was finalised
 
@@ -105,97 +109,101 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI module swapped frommodule ammoinclip}* 
+  - *{INT:EDDI module swapped frommodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module swapped frommodule ammoinhopper}* 
+  - *{INT:EDDI module swapped frommodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module swapped frommodule class}* 
+  - *{INT:EDDI module swapped frommodule class}* - numeric class of the module
 
-  - *{INT:EDDI module swapped frommodule clipcapacity}* 
+  - *{INT:EDDI module swapped frommodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI module swapped frommodule enabled}* 
+  - *{BOOL:EDDI module swapped frommodule enabled}* - whether the module is enabled
 
-  - *{INT:EDDI module swapped frommodule engineerlevel}* 
+  - *{INT:EDDI module swapped frommodule engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI module swapped frommodule engineerquality}* 
+  - *{DEC:EDDI module swapped frommodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI module swapped frommodule grade}* 
+  - *{TXT:EDDI module swapped frommodule grade}* - letter grade of the module
 
-  - *{DEC:EDDI module swapped frommodule health}* 
+  - *{DEC:EDDI module swapped frommodule health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI module swapped frommodule hoppercapacity}* 
+  - *{INT:EDDI module swapped frommodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI module swapped frommodule hot}* 
+  - *{BOOL:EDDI module swapped frommodule hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module swapped frommodule invariant name}* 
+  - *{TXT:EDDI module swapped frommodule invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI module swapped frommodule modification}* 
+  - *{DEC:EDDI module swapped frommodule merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI module swapped frommodule modified}* 
+  - *{TXT:EDDI module swapped frommodule modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI module swapped frommodule mount}* 
+  - *{BOOL:EDDI module swapped frommodule modified}* - whether the module has been modified
 
-  - *{TXT:EDDI module swapped frommodule name}* 
+  - *{TXT:EDDI module swapped frommodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI module swapped frommodule position}* 
+  - *{TXT:EDDI module swapped frommodule name}* - The localized name.
 
-  - *{DEC:EDDI module swapped frommodule power}* 
+  - *{INT:EDDI module swapped frommodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI module swapped frommodule price}* 
+  - *{DEC:EDDI module swapped frommodule power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI module swapped frommodule priority}* 
+  - *{DEC:EDDI module swapped frommodule price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI module swapped frommodule value}* 
+  - *{INT:EDDI module swapped frommodule priority}* - the power priority of the module
 
-  - *{TXT:EDDI module swapped fromslot}*  - The slot from which the swap was initiated
+  - *{DEC:EDDI module swapped frommodule value}* - base value of the module, in credits
 
-  - *{TXT:EDDI module swapped ship}*  - The ship for which the module was swapped
+  - *{TXT:EDDI module swapped fromslot}* - The slot from which the swap was initiated
 
-  - *{INT:EDDI module swapped shipid}*  - The ID of the ship for which the module was swapped
+  - *{TXT:EDDI module swapped ship}* - The ship for which the module was swapped
 
-  - *{INT:EDDI module swapped tomodule ammoinclip}* 
+  - *{INT:EDDI module swapped shipid}* - The ID of the ship for which the module was swapped
 
-  - *{INT:EDDI module swapped tomodule ammoinhopper}* 
+  - *{INT:EDDI module swapped tomodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module swapped tomodule class}* 
+  - *{INT:EDDI module swapped tomodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module swapped tomodule clipcapacity}* 
+  - *{INT:EDDI module swapped tomodule class}* - numeric class of the module
 
-  - *{BOOL:EDDI module swapped tomodule enabled}* 
+  - *{INT:EDDI module swapped tomodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{INT:EDDI module swapped tomodule engineerlevel}* 
+  - *{BOOL:EDDI module swapped tomodule enabled}* - whether the module is enabled
 
-  - *{DEC:EDDI module swapped tomodule engineerquality}* 
+  - *{INT:EDDI module swapped tomodule engineerlevel}* - the level of the engineering modification
 
-  - *{TXT:EDDI module swapped tomodule grade}* 
+  - *{DEC:EDDI module swapped tomodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{DEC:EDDI module swapped tomodule health}* 
+  - *{TXT:EDDI module swapped tomodule grade}* - letter grade of the module
 
-  - *{INT:EDDI module swapped tomodule hoppercapacity}* 
+  - *{DEC:EDDI module swapped tomodule health}* - the last reported health of the module, as a percentage
 
-  - *{BOOL:EDDI module swapped tomodule hot}* 
+  - *{INT:EDDI module swapped tomodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{TXT:EDDI module swapped tomodule invariant name}* 
+  - *{BOOL:EDDI module swapped tomodule hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module swapped tomodule modification}* 
+  - *{TXT:EDDI module swapped tomodule invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI module swapped tomodule modified}* 
+  - *{DEC:EDDI module swapped tomodule merc price}* - the price paid for the module, in merc coins
 
-  - *{TXT:EDDI module swapped tomodule mount}* 
+  - *{TXT:EDDI module swapped tomodule modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI module swapped tomodule name}* 
+  - *{BOOL:EDDI module swapped tomodule modified}* - whether the module has been modified
 
-  - *{INT:EDDI module swapped tomodule position}* 
+  - *{TXT:EDDI module swapped tomodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{DEC:EDDI module swapped tomodule power}* 
+  - *{TXT:EDDI module swapped tomodule name}* - The localized name.
 
-  - *{DEC:EDDI module swapped tomodule price}* 
+  - *{INT:EDDI module swapped tomodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{INT:EDDI module swapped tomodule priority}* 
+  - *{DEC:EDDI module swapped tomodule power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{DEC:EDDI module swapped tomodule value}* 
+  - *{DEC:EDDI module swapped tomodule price}* - the price paid for the module, in credits
 
-  - *{TXT:EDDI module swapped toslot}*  - The slot to which the swap was finalised
+  - *{INT:EDDI module swapped tomodule priority}* - the power priority of the module
+
+  - *{DEC:EDDI module swapped tomodule value}* - base value of the module, in credits
+
+  - *{TXT:EDDI module swapped toslot}* - The slot to which the swap was finalised
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

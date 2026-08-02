@@ -9,17 +9,19 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.commodity.avgprice}*  - The latest known average market price for the commodity
 
-  - *{event.commodity.Category}* 
+  - *{event.commodity.category}*  - the category of the commodity (e.g. Foods, Machinery, Technology)
 
-  - *{event.commodity.Category.invariantName}* 
+  - *{event.commodity.Category}*  - the category of the commodity, as an object
 
-  - *{event.commodity.Category.name}* 
+  - *{event.commodity.Category.invariantName}*  - The invariant English name.
+
+  - *{event.commodity.Category.name}*  - The localized name.
 
   - *{event.commodity.corrosive}*  - True if the commodity is known to be corrosive
 
-  - *{event.commodity.invariantName}* 
+  - *{event.commodity.invariantName}*  - The invariant English name.
 
-  - *{event.commodity.name}* 
+  - *{event.commodity.name}*  - The localized name.
 
   - *{event.commodity.rare}*  - True if the commodity is a rare market commodity
 
@@ -33,25 +35,27 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI search
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI search and rescue amount}*  - The amount of the item recovered
+  - *{INT:EDDI search and rescue amount}* - The amount of the item recovered
 
-  - *{DEC:EDDI search and rescue commodity avgprice}*  - The latest known average market price for the commodity
+  - *{DEC:EDDI search and rescue commodity avgprice}* - The latest known average market price for the commodity
 
-  - *{TXT:EDDI search and rescue commodity category invariant name}* 
+  - *{TXT:EDDI search and rescue commodity category}* - the category of the commodity (e.g. Foods, Machinery, Technology)
 
-  - *{TXT:EDDI search and rescue commodity category name}* 
+  - *{TXT:EDDI search and rescue commodity category invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI search and rescue commodity corrosive}*  - True if the commodity is known to be corrosive
+  - *{TXT:EDDI search and rescue commodity category name}* - The localized name.
 
-  - *{TXT:EDDI search and rescue commodity invariant name}* 
+  - *{BOOL:EDDI search and rescue commodity corrosive}* - True if the commodity is known to be corrosive
 
-  - *{TXT:EDDI search and rescue commodity name}* 
+  - *{TXT:EDDI search and rescue commodity invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI search and rescue commodity rare}*  - True if the commodity is a rare market commodity
+  - *{TXT:EDDI search and rescue commodity name}* - The localized name.
 
-  - *{TXT:EDDI search and rescue localizedcommodityname}*  - The localized name of the commodity recovered
+  - *{BOOL:EDDI search and rescue commodity rare}* - True if the commodity is a rare market commodity
 
-  - *{DEC:EDDI search and rescue reward}*  - The monetary reward for completing the search and rescue
+  - *{TXT:EDDI search and rescue localizedcommodityname}* - The localized name of the commodity recovered
+
+  - *{DEC:EDDI search and rescue reward}* - The monetary reward for completing the search and rescue
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

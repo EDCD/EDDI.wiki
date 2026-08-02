@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI undock
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI undocked market id}*  - Market ID of the station from which the commander has undocked
+  - *{DEC:EDDI undocked market id}* - Market ID of the station from which the commander has undocked
 
-  - *{TXT:EDDI undocked station}*  - The station from which the commander has undocked
+  - *{TXT:EDDI undocked station}* - The station from which the commander has undocked
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

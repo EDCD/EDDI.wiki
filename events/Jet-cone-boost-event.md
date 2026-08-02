@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jet co
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI jet cone boost}*  - the value of the boost
+  - *{DEC:EDDI jet cone boost}* - the value of the boost
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

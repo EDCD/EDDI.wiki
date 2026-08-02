@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI commodity refined commodity}*  - The name of the refined commodity
+  - *{TXT:EDDI commodity refined commodity}* - The name of the refined commodity
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

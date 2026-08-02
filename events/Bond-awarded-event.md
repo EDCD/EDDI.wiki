@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bond a
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI bond awarded awardingfaction}*  - The name of the faction awarding the bond
+  - *{TXT:EDDI bond awarded awardingfaction}* - The name of the faction awarding the bond
 
-  - *{DEC:EDDI bond awarded reward}*  - The number of credits received
+  - *{DEC:EDDI bond awarded reward}* - The number of credits received
 
-  - *{TXT:EDDI bond awarded victimfaction}*  - The name of the faction whose ship you destroyed
+  - *{TXT:EDDI bond awarded victimfaction}* - The name of the faction whose ship you destroyed
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

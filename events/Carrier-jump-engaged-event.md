@@ -11,9 +11,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
   - *{event.docked}*  - True if docked with the carrier as it jumps
 
@@ -81,63 +81,63 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI carrier jump engaged body id}*  - The numeric ID of the destination body, if any
+  - *{DEC:EDDI carrier jump engaged body id}* - The numeric ID of the destination body, if any
 
-  - *{TXT:EDDI carrier jump engaged bodyname}*  - The name of the destination body, if any
+  - *{TXT:EDDI carrier jump engaged bodyname}* - The name of the destination body, if any
 
-  - *{DEC:EDDI carrier jump engaged carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier jump engaged carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier jump engaged carrier type invariant name}* 
+  - *{TXT:EDDI carrier jump engaged carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jump engaged carrier type name}* 
+  - *{TXT:EDDI carrier jump engaged carrier type name}* - The localized name.
 
-  - *{BOOL:EDDI carrier jump engaged docked}*  - True if docked with the carrier as it jumps
+  - *{BOOL:EDDI carrier jump engaged docked}* - True if docked with the carrier as it jumps
 
-  - *{INT:EDDI carrier jump engaged id64 boxel id}*  - The numeric boxel ID.
+  - *{INT:EDDI carrier jump engaged id64 boxel id}* - The numeric boxel ID.
 
-  - *{INT:EDDI carrier jump engaged id64 boxel width ly}*  - Boxel width in light years.
+  - *{INT:EDDI carrier jump engaged id64 boxel width ly}* - Boxel width in light years.
 
-  - *{INT:EDDI carrier jump engaged id64 boxel x}*  - Boxel X coordinate.
+  - *{INT:EDDI carrier jump engaged id64 boxel x}* - Boxel X coordinate.
 
-  - *{INT:EDDI carrier jump engaged id64 boxel y}*  - Boxel Y coordinate.
+  - *{INT:EDDI carrier jump engaged id64 boxel y}* - Boxel Y coordinate.
 
-  - *{INT:EDDI carrier jump engaged id64 boxel z}*  - Boxel Z coordinate.
+  - *{INT:EDDI carrier jump engaged id64 boxel z}* - Boxel Z coordinate.
 
-  - *{TXT:EDDI carrier jump engaged id64 mass code}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+  - *{TXT:EDDI carrier jump engaged id64 mass code}* - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
 
-  - *{INT:EDDI carrier jump engaged id64 region id}*  - The stellar numeric region ID.
+  - *{INT:EDDI carrier jump engaged id64 region id}* - The stellar numeric region ID.
 
-  - *{TXT:EDDI carrier jump engaged id64 region name}*  - The stellar region name.
+  - *{TXT:EDDI carrier jump engaged id64 region name}* - The stellar region name.
 
-  - *{INT:EDDI carrier jump engaged id64 size class}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
+  - *{INT:EDDI carrier jump engaged id64 size class}* - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
 
-  - *{INT:EDDI carrier jump engaged origin id64 boxel id}*  - The numeric boxel ID.
+  - *{INT:EDDI carrier jump engaged origin id64 boxel id}* - The numeric boxel ID.
 
-  - *{INT:EDDI carrier jump engaged origin id64 boxel width ly}*  - Boxel width in light years.
+  - *{INT:EDDI carrier jump engaged origin id64 boxel width ly}* - Boxel width in light years.
 
-  - *{INT:EDDI carrier jump engaged origin id64 boxel x}*  - Boxel X coordinate.
+  - *{INT:EDDI carrier jump engaged origin id64 boxel x}* - Boxel X coordinate.
 
-  - *{INT:EDDI carrier jump engaged origin id64 boxel y}*  - Boxel Y coordinate.
+  - *{INT:EDDI carrier jump engaged origin id64 boxel y}* - Boxel Y coordinate.
 
-  - *{INT:EDDI carrier jump engaged origin id64 boxel z}*  - Boxel Z coordinate.
+  - *{INT:EDDI carrier jump engaged origin id64 boxel z}* - Boxel Z coordinate.
 
-  - *{TXT:EDDI carrier jump engaged origin id64 mass code}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+  - *{TXT:EDDI carrier jump engaged origin id64 mass code}* - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
 
-  - *{INT:EDDI carrier jump engaged origin id64 region id}*  - The stellar numeric region ID.
+  - *{INT:EDDI carrier jump engaged origin id64 region id}* - The stellar numeric region ID.
 
-  - *{TXT:EDDI carrier jump engaged origin id64 region name}*  - The stellar region name.
+  - *{TXT:EDDI carrier jump engaged origin id64 region name}* - The stellar region name.
 
-  - *{INT:EDDI carrier jump engaged origin id64 size class}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
+  - *{INT:EDDI carrier jump engaged origin id64 size class}* - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
 
-  - *{DEC:EDDI carrier jump engaged origin system address}*  - The numeric ID of the origin star system
+  - *{DEC:EDDI carrier jump engaged origin system address}* - The numeric ID of the origin star system
 
-  - *{TXT:EDDI carrier jump engaged origin system name}*  - The name of the origin star system
+  - *{TXT:EDDI carrier jump engaged origin system name}* - The name of the origin star system
 
-  - *{TXT:EDDI carrier jump engaged shortname}*  - The short name of the destination body, if any
+  - *{TXT:EDDI carrier jump engaged shortname}* - The short name of the destination body, if any
 
-  - *{DEC:EDDI carrier jump engaged system address}*  - The numeric system address of the destination star system
+  - *{DEC:EDDI carrier jump engaged system address}* - The numeric system address of the destination star system
 
-  - *{TXT:EDDI carrier jump engaged systemname}*  - The name of the destination star system
+  - *{TXT:EDDI carrier jump engaged systemname}* - The name of the destination star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

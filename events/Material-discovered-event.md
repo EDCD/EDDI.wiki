@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI material discovered name}*  - The name of the discovered material
+  - *{TXT:EDDI material discovered name}* - The name of the discovered material
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

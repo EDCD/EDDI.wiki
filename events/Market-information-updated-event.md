@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI market
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI market information updated market id}*  - The numeric market ID of the station
+  - *{DEC:EDDI market information updated market id}* - The numeric market ID of the station
 
-  - *{TXT:EDDI market information updated station name}*  - The name of the station
+  - *{TXT:EDDI market information updated station name}* - The name of the station
 
-  - *{TXT:EDDI market information updated system name}*  - The name of the star system
+  - *{TXT:EDDI market information updated system name}* - The name of the star system
 
-  - *{INT:EDDI market information updated updates}*  - A list of the updates triggering the event (which may include 'market', 'outfitting', and 'shipyard'
+  - *{INT:EDDI market information updated updates}* - A list of the updates triggering the event (which may include 'market', 'outfitting', and 'shipyard'
 
-  - *{TXT:EDDI market information updated updates \<index\>}* 
+  - *{TXT:EDDI market information updated updates \<index\>}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

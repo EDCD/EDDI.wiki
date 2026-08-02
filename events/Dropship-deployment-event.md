@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI dropsh
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI dropship deployment body id}*  - The numeric ID of the body where the commander is deployed
+  - *{INT:EDDI dropship deployment body id}* - The numeric ID of the body where the commander is deployed
 
-  - *{TXT:EDDI dropship deployment bodyname}*  - The name of the body where the commander is deployed
+  - *{TXT:EDDI dropship deployment bodyname}* - The name of the body where the commander is deployed
 
-  - *{DEC:EDDI dropship deployment system address}*  - The numeric system address of the star system where the commander is deployed
+  - *{DEC:EDDI dropship deployment system address}* - The numeric system address of the star system where the commander is deployed
 
-  - *{TXT:EDDI dropship deployment systemname}*  - The name of the star system where the commander is deployed
+  - *{TXT:EDDI dropship deployment systemname}* - The name of the star system where the commander is deployed
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

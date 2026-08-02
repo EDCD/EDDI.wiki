@@ -38,31 +38,31 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI route 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI route details count}*  - A count of missions, systems, or mission expiry seconds, depending on the route type
+  - *{DEC:EDDI route details count}* - A count of missions, systems, or mission expiry seconds, depending on the route type
 
-  - *{DEC:EDDI route details distance}*  - The distance to the next star system waypoint in ly
+  - *{DEC:EDDI route details distance}* - The distance to the next star system waypoint in ly
 
-  - *{DEC:EDDI route details market id}*  - The numeric ID of the station returned from the search, if applicable
+  - *{DEC:EDDI route details market id}* - The numeric ID of the station returned from the search, if applicable
 
-  - *{INT:EDDI route details missionids}*  - The mission ID(s) associated with the next waypoint star system, if applicable
+  - *{INT:EDDI route details missionids}* - The mission ID(s) associated with the next waypoint star system, if applicable
 
-  - *{DEC:EDDI route details missionids \<index\>}* 
+  - *{DEC:EDDI route details missionids \<index\>}*
 
-  - *{INT:EDDI route details route}*  - A list of the system names which are visited during the route, if applicable
+  - *{INT:EDDI route details route}* - A list of the system names which are visited during the route, if applicable
 
-  - *{TXT:EDDI route details route \<index\>}* 
+  - *{TXT:EDDI route details route \<index\>}*
 
-  - *{DEC:EDDI route details routedistance}*  - The total distance of the route in ly, if applicable
+  - *{DEC:EDDI route details routedistance}* - The total distance of the route in ly, if applicable
 
-  - *{TXT:EDDI route details routetype}*  - Type of route query
+  - *{TXT:EDDI route details routetype}* - Type of route query
 
-  - *{TXT:EDDI route details station}*  - The station returned from the search, if applicable
+  - *{TXT:EDDI route details station}* - The station returned from the search, if applicable
 
-  - *{TXT:EDDI route details system}*  - The next star system waypoint in the route
+  - *{TXT:EDDI route details system}* - The next star system waypoint in the route
 
-  - *{DEC:EDDI route details system address}*  - The numeric system address of the next star system waypoint in the route
+  - *{DEC:EDDI route details system address}* - The numeric system address of the next star system waypoint in the route
 
-  - *{INT:EDDI route details tritiumused}*  - Required total tritium required to complete the route, if applicable
+  - *{INT:EDDI route details tritiumused}* - Required total tritium required to complete the route, if applicable
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

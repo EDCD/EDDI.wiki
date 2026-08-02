@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI datali
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI datalink message}*  - Datalink message
+  - *{TXT:EDDI datalink message}* - Datalink message
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

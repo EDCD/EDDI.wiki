@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI commodity ejected abandoned}*  - True if the cargo has been abandoned
+  - *{BOOL:EDDI commodity ejected abandoned}* - True if the cargo has been abandoned
 
-  - *{INT:EDDI commodity ejected amount}*  - The amount of commodity ejected
+  - *{INT:EDDI commodity ejected amount}* - The amount of commodity ejected
 
-  - *{TXT:EDDI commodity ejected commodity}*  - The name of the commodity ejected
+  - *{TXT:EDDI commodity ejected commodity}* - The name of the commodity ejected
 
-  - *{DEC:EDDI commodity ejected missionid}*  - ID of the mission-related commodity, if applicable
+  - *{DEC:EDDI commodity ejected missionid}* - ID of the mission-related commodity, if applicable
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -9,27 +9,27 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.geology}*  - Details of codex entries for geology and anomalies.
 
-  - *{event.geology.invariantName}* 
+  - *{event.geology.invariantName}*  - The invariant English name.
 
-  - *{event.geology.localizedDescription}* 
+  - *{event.geology.localizedDescription}*  - localized description
 
-  - *{event.geology.name}* 
+  - *{event.geology.name}*  - The localized name.
 
-  - *{event.geology.type}* 
+  - *{event.geology.type}*  - type, as an object
 
-  - *{event.geology.type.description}* 
+  - *{event.geology.type.description}*  - localized description
 
-  - *{event.geology.type.invariantName}* 
+  - *{event.geology.type.invariantName}*  - The invariant English name.
 
-  - *{event.geology.type.name}* 
+  - *{event.geology.type.name}*  - The localized name.
 
   - *{event.guardian}*  - Details of codex entries for the Guardian civilization.
 
-  - *{event.guardian.invariantName}* 
+  - *{event.guardian.invariantName}*  - The invariant English name.
 
-  - *{event.guardian.localizedDescription}* 
+  - *{event.guardian.localizedDescription}*  - localized description
 
-  - *{event.guardian.name}* 
+  - *{event.guardian.name}*  - The localized name.
 
   - *{event.newEntry}*  - True if this is a new personal discovery galaxy-wide.
 
@@ -43,11 +43,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organic.genus}*  - Genus details
 
-  - *{event.organic.genus.invariantName}* 
+  - *{event.organic.genus.invariantName}*  - The invariant English name.
 
-  - *{event.organic.genus.localizedDescription}* 
+  - *{event.organic.genus.localizedDescription}*  - the organic genus's localized description
 
-  - *{event.organic.genus.name}* 
+  - *{event.organic.genus.name}*  - The localized name.
 
   - *{event.organic.invariantName}*  - The invariant name of the organic
 
@@ -59,19 +59,19 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organic.species.genus}*  - The genus for this species
 
-  - *{event.organic.species.genus.invariantName}* 
+  - *{event.organic.species.genus.invariantName}*  - The invariant English name.
 
-  - *{event.organic.species.genus.localizedDescription}* 
+  - *{event.organic.species.genus.localizedDescription}*  - the organic genus's localized description
 
-  - *{event.organic.species.genus.name}* 
+  - *{event.organic.species.genus.name}*  - The localized name.
 
-  - *{event.organic.species.invariantName}* 
+  - *{event.organic.species.invariantName}*  - The invariant English name.
 
-  - *{event.organic.species.localizedConditions}* 
+  - *{event.organic.species.localizedConditions}*  - the organic species's localized conditions
 
-  - *{event.organic.species.localizedDescription}* 
+  - *{event.organic.species.localizedDescription}*  - the organic species's localized description
 
-  - *{event.organic.species.name}* 
+  - *{event.organic.species.name}*  - The localized name.
 
   - *{event.organic.species.value}*  - The credit value for this species
 
@@ -79,25 +79,25 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organic.variant}*  - Variant details
 
-  - *{event.organic.variant.invariantName}* 
+  - *{event.organic.variant.invariantName}*  - The invariant English name.
 
-  - *{event.organic.variant.name}* 
+  - *{event.organic.variant.name}*  - The localized name.
 
   - *{event.region}*  - The stellar region where the discovery was found.
 
   - *{event.stellarBody}*  - Details of codex entries for stellar bodies.
 
-  - *{event.stellarBody.invariantName}* 
+  - *{event.stellarBody.invariantName}*  - The invariant English name.
 
-  - *{event.stellarBody.localizedDescription}* 
+  - *{event.stellarBody.localizedDescription}*  - localized description
 
-  - *{event.stellarBody.name}* 
+  - *{event.stellarBody.name}*  - The localized name.
 
-  - *{event.stellarBody.type}* 
+  - *{event.stellarBody.type}*  - type, as an object
 
-  - *{event.stellarBody.type.invariantName}* 
+  - *{event.stellarBody.type.invariantName}*  - The invariant English name.
 
-  - *{event.stellarBody.type.name}* 
+  - *{event.stellarBody.type.name}*  - The localized name.
 
   - *{event.subCategoryName}*  - An invariant subcategory for the entry.
 
@@ -107,11 +107,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.thargoid}*  - Details of codex entries for the Thargoid civilization.
 
-  - *{event.thargoid.invariantName}* 
+  - *{event.thargoid.invariantName}*  - The invariant English name.
 
-  - *{event.thargoid.localizedDescription}* 
+  - *{event.thargoid.localizedDescription}*  - localized description
 
-  - *{event.thargoid.name}* 
+  - *{event.thargoid.name}*  - The localized name.
 
   - *{event.voucherAmount}*  - The credit voucher amount awarded for the discovery, if any
 
@@ -121,95 +121,95 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI codex 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI codex entry obtained category name}*  - An invariant category for the entry.
+  - *{TXT:EDDI codex entry obtained category name}* - An invariant category for the entry.
 
-  - *{TXT:EDDI codex entry obtained entry name}*  - An invariant name of the entry.
+  - *{TXT:EDDI codex entry obtained entry name}* - An invariant name of the entry.
 
-  - *{TXT:EDDI codex entry obtained geology invariant name}* 
+  - *{TXT:EDDI codex entry obtained geology invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained geology localized description}* 
+  - *{TXT:EDDI codex entry obtained geology localized description}* - localized description
 
-  - *{TXT:EDDI codex entry obtained geology name}* 
+  - *{TXT:EDDI codex entry obtained geology name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained geology type description}* 
+  - *{TXT:EDDI codex entry obtained geology type description}* - localized description
 
-  - *{TXT:EDDI codex entry obtained geology type invariant name}* 
+  - *{TXT:EDDI codex entry obtained geology type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained geology type name}* 
+  - *{TXT:EDDI codex entry obtained geology type name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained guardian invariant name}* 
+  - *{TXT:EDDI codex entry obtained guardian invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained guardian localized description}* 
+  - *{TXT:EDDI codex entry obtained guardian localized description}* - localized description
 
-  - *{TXT:EDDI codex entry obtained guardian name}* 
+  - *{TXT:EDDI codex entry obtained guardian name}* - The localized name.
 
-  - *{BOOL:EDDI codex entry obtained new entry}*  - True if this is a new personal discovery galaxy-wide.
+  - *{BOOL:EDDI codex entry obtained new entry}* - True if this is a new personal discovery galaxy-wide.
 
-  - *{BOOL:EDDI codex entry obtained new region entry}*  - True if this is a new personal discovery within the current stellar region.
+  - *{BOOL:EDDI codex entry obtained new region entry}* - True if this is a new personal discovery within the current stellar region.
 
-  - *{BOOL:EDDI codex entry obtained new trait}*  - True if one or more new traits were discovered.
+  - *{BOOL:EDDI codex entry obtained new trait}* - True if one or more new traits were discovered.
 
-  - *{DEC:EDDI codex entry obtained organic bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
+  - *{DEC:EDDI codex entry obtained organic bonus}* - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
-  - *{TXT:EDDI codex entry obtained organic genus invariant name}* 
+  - *{TXT:EDDI codex entry obtained organic genus invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained organic genus localized description}* 
+  - *{TXT:EDDI codex entry obtained organic genus localized description}* - the organic genus's localized description
 
-  - *{TXT:EDDI codex entry obtained organic genus name}* 
+  - *{TXT:EDDI codex entry obtained organic genus name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained organic invariant name}*  - The invariant name of the organic
+  - *{TXT:EDDI codex entry obtained organic invariant name}* - The invariant name of the organic
 
-  - *{TXT:EDDI codex entry obtained organic localized name}*  - The localized name of the organic
+  - *{TXT:EDDI codex entry obtained organic localized name}* - The localized name of the organic
 
-  - *{INT:EDDI codex entry obtained organic minimum distance meters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
+  - *{INT:EDDI codex entry obtained organic minimum distance meters}* - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{TXT:EDDI codex entry obtained organic species genus invariant name}* 
+  - *{TXT:EDDI codex entry obtained organic species genus invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained organic species genus localized description}* 
+  - *{TXT:EDDI codex entry obtained organic species genus localized description}* - the organic genus's localized description
 
-  - *{TXT:EDDI codex entry obtained organic species genus name}* 
+  - *{TXT:EDDI codex entry obtained organic species genus name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained organic species invariant name}* 
+  - *{TXT:EDDI codex entry obtained organic species invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained organic species localized conditions}* 
+  - *{TXT:EDDI codex entry obtained organic species localized conditions}* - the organic species's localized conditions
 
-  - *{TXT:EDDI codex entry obtained organic species localized description}* 
+  - *{TXT:EDDI codex entry obtained organic species localized description}* - the organic species's localized description
 
-  - *{TXT:EDDI codex entry obtained organic species name}* 
+  - *{TXT:EDDI codex entry obtained organic species name}* - The localized name.
 
-  - *{DEC:EDDI codex entry obtained organic species value}*  - The credit value for this species
+  - *{DEC:EDDI codex entry obtained organic species value}* - The credit value for this species
 
-  - *{DEC:EDDI codex entry obtained organic value}*  - The base credit value, as awarded when selling organic data
+  - *{DEC:EDDI codex entry obtained organic value}* - The base credit value, as awarded when selling organic data
 
-  - *{TXT:EDDI codex entry obtained organic variant invariant name}* 
+  - *{TXT:EDDI codex entry obtained organic variant invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained organic variant name}* 
+  - *{TXT:EDDI codex entry obtained organic variant name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained region}*  - The stellar region where the discovery was found.
+  - *{TXT:EDDI codex entry obtained region}* - The stellar region where the discovery was found.
 
-  - *{TXT:EDDI codex entry obtained stellar body invariant name}* 
+  - *{TXT:EDDI codex entry obtained stellar body invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained stellar body localized description}* 
+  - *{TXT:EDDI codex entry obtained stellar body localized description}* - localized description
 
-  - *{TXT:EDDI codex entry obtained stellar body name}* 
+  - *{TXT:EDDI codex entry obtained stellar body name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained stellar body type invariant name}* 
+  - *{TXT:EDDI codex entry obtained stellar body type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained stellar body type name}* 
+  - *{TXT:EDDI codex entry obtained stellar body type name}* - The localized name.
 
-  - *{TXT:EDDI codex entry obtained sub category name}*  - An invariant subcategory for the entry.
+  - *{TXT:EDDI codex entry obtained sub category name}* - An invariant subcategory for the entry.
 
-  - *{DEC:EDDI codex entry obtained system address}*  - The system numerical address of the star system where the entry was discovered.
+  - *{DEC:EDDI codex entry obtained system address}* - The system numerical address of the star system where the entry was discovered.
 
-  - *{TXT:EDDI codex entry obtained system name}*  - The system name of the star system where the entry was discovered.
+  - *{TXT:EDDI codex entry obtained system name}* - The system name of the star system where the entry was discovered.
 
-  - *{TXT:EDDI codex entry obtained thargoid invariant name}* 
+  - *{TXT:EDDI codex entry obtained thargoid invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI codex entry obtained thargoid localized description}* 
+  - *{TXT:EDDI codex entry obtained thargoid localized description}* - localized description
 
-  - *{TXT:EDDI codex entry obtained thargoid name}* 
+  - *{TXT:EDDI codex entry obtained thargoid name}* - The localized name.
 
-  - *{INT:EDDI codex entry obtained voucher amount}*  - The credit voucher amount awarded for the discovery, if any
+  - *{INT:EDDI codex entry obtained voucher amount}* - The credit voucher amount awarded for the discovery, if any
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

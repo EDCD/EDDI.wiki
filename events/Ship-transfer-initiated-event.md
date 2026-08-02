@@ -23,19 +23,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship t
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI ship transfer initiated distance}*  - The distance that the transferred ship needs to travel, in light years
+  - *{DEC:EDDI ship transfer initiated distance}* - The distance that the transferred ship needs to travel, in light years
 
-  - *{TXT:EDDI ship transfer initiated phoneticname}*  - The phonetic name of the ship that is being transferred
+  - *{TXT:EDDI ship transfer initiated phoneticname}* - The phonetic name of the ship that is being transferred
 
-  - *{DEC:EDDI ship transfer initiated price}*  - The price of transferring the ship
+  - *{DEC:EDDI ship transfer initiated price}* - The price of transferring the ship
 
-  - *{TXT:EDDI ship transfer initiated ship}*  - The (invariant) ship model that is being transferred
+  - *{TXT:EDDI ship transfer initiated ship}* - The (invariant) ship model that is being transferred
 
-  - *{INT:EDDI ship transfer initiated shipid}*  - The ID of the ship that is being transferred
+  - *{INT:EDDI ship transfer initiated shipid}* - The ID of the ship that is being transferred
 
-  - *{TXT:EDDI ship transfer initiated system}*  - The system from which the ship is being transferred
+  - *{TXT:EDDI ship transfer initiated system}* - The system from which the ship is being transferred
 
-  - *{DEC:EDDI ship transfer initiated time}*  - The time in seconds to complete transferring the ship
+  - *{DEC:EDDI ship transfer initiated time}* - The time in seconds to complete transferring the ship
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI power commodity delivered amount}*  - The amount of the commodity the commander is delivering
+  - *{INT:EDDI power commodity delivered amount}* - The amount of the commodity the commander is delivering
 
-  - *{TXT:EDDI power commodity delivered commodity}*  - The name of the commodity the commander is delivering
+  - *{TXT:EDDI power commodity delivered commodity}* - The name of the commodity the commander is delivering
 
-  - *{TXT:EDDI power commodity delivered power}*  - The name of the power for which the commander is delivering the commodity
+  - *{TXT:EDDI power commodity delivered power}* - The name of the power for which the commander is delivering the commodity
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI ship refuelled amount}*  - The amount of fuel obtained
+  - *{DEC:EDDI ship refuelled amount}* - The amount of fuel obtained
 
-  - *{BOOL:EDDI ship refuelled full}*  - Whether this is a full refuel
+  - *{BOOL:EDDI ship refuelled full}* - Whether this is a full refuel
 
-  - *{DEC:EDDI ship refuelled price}*  - The price of refuelling (only available if the source is Market)
+  - *{DEC:EDDI ship refuelled price}* - The price of refuelling (only available if the source is Market)
 
-  - *{TXT:EDDI ship refuelled source}*  - The source of the fuel (Market or Scoop)
+  - *{TXT:EDDI ship refuelled source}* - The source of the fuel (Market or Scoop)
 
-  - *{DEC:EDDI ship refuelled total}*  - The new fuel level (only available if the source is Scoop)
+  - *{DEC:EDDI ship refuelled total}* - The new fuel level (only available if the source is Scoop)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

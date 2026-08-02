@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI under 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI under attack target}*  - The target of the attack (either 'Fighter', 'Mothership', or 'You')
+  - *{TXT:EDDI under attack target}* - The target of the attack (either 'Fighter', 'Mothership', or 'You')
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

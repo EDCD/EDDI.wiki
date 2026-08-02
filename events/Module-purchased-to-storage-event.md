@@ -3,51 +3,55 @@ Triggered when you purchase and store a module without installing it on your shi
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.buymercprice}*  - The price of the module being purchased, in merc coin, when applicable
+
   - *{event.buymodule}*  - The module (object) purchased
 
-  - *{event.buymodule.ammoinclip}* 
+  - *{event.buymodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.buymodule.ammoinhopper}* 
+  - *{event.buymodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.buymodule.class}* 
+  - *{event.buymodule.class}*  - numeric class of the module
 
-  - *{event.buymodule.clipcapacity}* 
+  - *{event.buymodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.buymodule.enabled}* 
+  - *{event.buymodule.enabled}*  - whether the module is enabled
 
-  - *{event.buymodule.engineerlevel}* 
+  - *{event.buymodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.buymodule.engineerquality}* 
+  - *{event.buymodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.buymodule.grade}* 
+  - *{event.buymodule.grade}*  - letter grade of the module
 
-  - *{event.buymodule.health}* 
+  - *{event.buymodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.buymodule.hoppercapacity}* 
+  - *{event.buymodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.buymodule.hot}* 
+  - *{event.buymodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.buymodule.invariantName}* 
+  - *{event.buymodule.invariantName}*  - The invariant English name.
 
-  - *{event.buymodule.modification}* 
+  - *{event.buymodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.buymodule.modified}* 
+  - *{event.buymodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.buymodule.mount}* 
+  - *{event.buymodule.modified}*  - whether the module has been modified
 
-  - *{event.buymodule.name}* 
+  - *{event.buymodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.buymodule.position}* 
+  - *{event.buymodule.name}*  - The localized name.
 
-  - *{event.buymodule.power}* 
+  - *{event.buymodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.buymodule.price}* 
+  - *{event.buymodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.buymodule.priority}* 
+  - *{event.buymodule.price}*  - the price paid for the module, in credits
 
-  - *{event.buymodule.value}* 
+  - *{event.buymodule.priority}*  - the power priority of the module
 
-  - *{event.buyprice}*  - The price of the module being purchased
+  - *{event.buymodule.value}*  - base value of the module, in credits
+
+  - *{event.buyprice}*  - The price of the module being purchased, in credits
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI module purchased to storage)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -55,49 +59,53 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI module purchased to storage buymodule ammoinclip}* 
+  - *{DEC:EDDI module purchased to storage buymercprice}* - The price of the module being purchased, in merc coin, when applicable
 
-  - *{INT:EDDI module purchased to storage buymodule ammoinhopper}* 
+  - *{INT:EDDI module purchased to storage buymodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module purchased to storage buymodule class}* 
+  - *{INT:EDDI module purchased to storage buymodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module purchased to storage buymodule clipcapacity}* 
+  - *{INT:EDDI module purchased to storage buymodule class}* - numeric class of the module
 
-  - *{BOOL:EDDI module purchased to storage buymodule enabled}* 
+  - *{INT:EDDI module purchased to storage buymodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{INT:EDDI module purchased to storage buymodule engineerlevel}* 
+  - *{BOOL:EDDI module purchased to storage buymodule enabled}* - whether the module is enabled
 
-  - *{DEC:EDDI module purchased to storage buymodule engineerquality}* 
+  - *{INT:EDDI module purchased to storage buymodule engineerlevel}* - the level of the engineering modification
 
-  - *{TXT:EDDI module purchased to storage buymodule grade}* 
+  - *{DEC:EDDI module purchased to storage buymodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{DEC:EDDI module purchased to storage buymodule health}* 
+  - *{TXT:EDDI module purchased to storage buymodule grade}* - letter grade of the module
 
-  - *{INT:EDDI module purchased to storage buymodule hoppercapacity}* 
+  - *{DEC:EDDI module purchased to storage buymodule health}* - the last reported health of the module, as a percentage
 
-  - *{BOOL:EDDI module purchased to storage buymodule hot}* 
+  - *{INT:EDDI module purchased to storage buymodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{TXT:EDDI module purchased to storage buymodule invariant name}* 
+  - *{BOOL:EDDI module purchased to storage buymodule hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module purchased to storage buymodule modification}* 
+  - *{TXT:EDDI module purchased to storage buymodule invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI module purchased to storage buymodule modified}* 
+  - *{DEC:EDDI module purchased to storage buymodule merc price}* - the price paid for the module, in merc coins
 
-  - *{TXT:EDDI module purchased to storage buymodule mount}* 
+  - *{TXT:EDDI module purchased to storage buymodule modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI module purchased to storage buymodule name}* 
+  - *{BOOL:EDDI module purchased to storage buymodule modified}* - whether the module has been modified
 
-  - *{INT:EDDI module purchased to storage buymodule position}* 
+  - *{TXT:EDDI module purchased to storage buymodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{DEC:EDDI module purchased to storage buymodule power}* 
+  - *{TXT:EDDI module purchased to storage buymodule name}* - The localized name.
 
-  - *{DEC:EDDI module purchased to storage buymodule price}* 
+  - *{INT:EDDI module purchased to storage buymodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{INT:EDDI module purchased to storage buymodule priority}* 
+  - *{DEC:EDDI module purchased to storage buymodule power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{DEC:EDDI module purchased to storage buymodule value}* 
+  - *{DEC:EDDI module purchased to storage buymodule price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI module purchased to storage buyprice}*  - The price of the module being purchased
+  - *{INT:EDDI module purchased to storage buymodule priority}* - the power priority of the module
+
+  - *{DEC:EDDI module purchased to storage buymodule value}* - base value of the module, in credits
+
+  - *{DEC:EDDI module purchased to storage buyprice}* - The price of the module being purchased, in credits
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

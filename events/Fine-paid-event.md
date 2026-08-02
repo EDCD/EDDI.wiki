@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fine p
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI fine paid allfines}*  - Whether this payment covers all current fines (true or false)
+  - *{BOOL:EDDI fine paid allfines}* - Whether this payment covers all current fines (true or false)
 
-  - *{DEC:EDDI fine paid amount}*  - The amount of the fine paid
+  - *{DEC:EDDI fine paid amount}* - The amount of the fine paid
 
-  - *{DEC:EDDI fine paid brokerpercentage}*  - Broker percentage (if paid via a Broker)
+  - *{DEC:EDDI fine paid brokerpercentage}* - Broker percentage (if paid via a Broker)
 
-  - *{TXT:EDDI fine paid faction}*  - The faction to which the fine was paid (if the payment does not cover all current fines)
+  - *{TXT:EDDI fine paid faction}* - The faction to which the fine was paid (if the payment does not cover all current fines)
 
-  - *{INT:EDDI fine paid shipid}*  - The ship id of the ship associated with the fine (if any)
+  - *{INT:EDDI fine paid shipid}* - The ship id of the ship associated with the fine (if any)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

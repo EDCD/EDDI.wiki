@@ -22,9 +22,26 @@ The profile is available in the EDDI installation directory (normally "C:\Progra
 
 # EDDI Variables in VoiceAttack
 
-EDDI makes a large number of values available to augment your existing scripts.  These variables are available at all times.
+EDDI makes values available to VoiceAttack in two forms: standard variables that are updated while EDDI is running, and event variables that are set when an EDDI event command is invoked.
 
-Where values are indexed (the compartments on a ship for example), the zero-based index will be represented by '*\<index\>*' and a value ending in 'entries' will identify the total number of entries in that index. For example, if index values of 0 and 1 are available then the value of the corresponding 'entries' variable will be 2.
+VoiceAttack variables use VoiceAttack's typed variable syntax, for example `{TXT:Environment}` or `{BOOL:cAPI active}`. Indexed event variables use one-based indexes at runtime, while documentation uses `\<index\>` as a placeholder.
+
+The standard variables listed below are generated from EDDI's runtime. Some older standard variable families will be retained in the legacy variables section until they've been updated to match the generated variable pattern.
+
+## Generated Standard Variables
+
+  - *{BOOL:cAPI active}* - True if the Frontier companion API is active.
+  - *{DEC:Destination system distance}* - The distance to the destination system, in light years.
+  - *{TXT:EDDI version}* - The current EDDI version.
+  - *{TXT:Environment}* - The commander's current environment.
+  - *{BOOL:horizons}* - True if the current game session is Horizons.
+  - *{BOOL:icao active}* - True if ICAO speech processing is enabled.
+  - *{BOOL:ipa active}* - True if IPA speech processing is enabled.
+  - *{BOOL:odyssey}* - True if the current game session is Odyssey.
+  - *{DEC:Search system distance}* - The active search distance, in light years.
+  - *{TXT:Vehicle}* - The commander's current vehicle.
+
+## Legacy Standard Variables
 
 ## Commander Variables
 
@@ -372,20 +389,12 @@ Data is primarily updated from the `Carrier stats` event and Frontier API data i
   * {DEC:Carrier bank available balance}: The last reported available bank balance of the carrier
 
 ### Squadron Carrier Variables
-  * Like "Fleet Carrier Variables", except prefixed with `Squadron `, e.g. {TXT: Squadron carrier name}. Any values might be missing, depending on EDDI's configuration and the information available about the squadron carrier. Information is likely to be sparse if you are not the squadron carrier owner. 
+  * Like "Fleet Carrier Variables", except prefixed with `Squadron `, e.g. {TXT: Squadron carrier name}. Any values might be missing, depending on EDDI's configuration and the information available about the squadron carrier. Information is likely to be sparse if you are not the squadron carrier owner.
 
 ## Miscellaneous Variables
 
-  * {TXT:Environment}: the environment the ship is in ("Docked", "Landed", "Normal space", "Supercruise" or "Witch space") 
-  * {TXT:Vehicle}: the vehicle the commander is currently controlling ("Ship", "SRV" or "Fighter")
-  * {BOOL:cAPI active}: true if the cAPI is currently active 
-  * {BOOL:icao active}: true if use of ICAO text replacements are currently enabled 
-  * {BOOL:ipa active}: true if phonetic speech ssml tags are currently enabled
-  * {BOOL:horizons}: true if the Horizons expansion is currently active
-  * {BOOL:odyssey}: true if the Odyssey expansion is currently active
   * {TXT:EDDI uri}: uri's for Inara, Coriolis, and EDShipyard are written here when the appropriate plugin command is invoked.
   * {BOOL:EDDI speaking}: true if EDDI is currently speaking
-  * {TXT:EDDI version}: The currently active version of EDDI
 
 # Running Commands on EDDI Events
 
@@ -631,3 +640,4 @@ Sets a comment on the current star system on the website EDSM.net. You must have
 - 'EDDI system comment' (text variable) is a mandatory parameter containing the comment to add to the current star system on EDSM.net.
 
 To use this function in your own commands set the 'EDDI system comment' parameter then use the 'Execute an external plugin function' command with the plugin context set to 'system comment'.
+

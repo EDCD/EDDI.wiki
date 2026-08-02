@@ -8,9 +8,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.contributions}*  - The commodities and amounts you have contributed
 
-  - *{event.contributions[\<index\>].amount}* 
+  - *{event.contributions[\<index\>].amount}*  - amount
 
-  - *{event.contributions[\<index\>].commodity}* 
+  - *{event.contributions[\<index\>].commodity}*  - localized commodity name
 
   - *{event.marketID}*  - The numeric market ID of the location receiving your contribution
 
@@ -20,13 +20,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI coloni
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI colonisation contribution contributions}*  - The commodities and amounts you have contributed
+  - *{INT:EDDI colonisation contribution contributions}* - The commodities and amounts you have contributed
 
-  - *{INT:EDDI colonisation contribution contributions \<index\> amount}* 
+  - *{INT:EDDI colonisation contribution contributions \<index\> amount}* - amount
 
-  - *{TXT:EDDI colonisation contribution contributions \<index\> commodity}* 
+  - *{TXT:EDDI colonisation contribution contributions \<index\> commodity}* - localized commodity name
 
-  - *{DEC:EDDI colonisation contribution market id}*  - The numeric market ID of the location receiving your contribution
+  - *{DEC:EDDI colonisation contribution market id}* - The numeric market ID of the location receiving your contribution
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

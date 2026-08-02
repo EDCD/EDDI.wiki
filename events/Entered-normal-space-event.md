@@ -25,21 +25,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI entered normal space body id}*  - The numeric ID of the nearest body to the commander when entering normal space (if any)
+  - *{INT:EDDI entered normal space body id}* - The numeric ID of the nearest body to the commander when entering normal space (if any)
 
-  - *{TXT:EDDI entered normal space bodyname}*  - The nearest body to the commander when entering normal space (if any)
+  - *{TXT:EDDI entered normal space bodyname}* - The nearest body to the commander when entering normal space (if any)
 
-  - *{TXT:EDDI entered normal space bodytype}*  - The localized type of the nearest body to the commander when entering normal space
+  - *{TXT:EDDI entered normal space bodytype}* - The localized type of the nearest body to the commander when entering normal space
 
-  - *{TXT:EDDI entered normal space bodytype invariant}*  - The invariant type of the nearest body to the commander when entering normal space
+  - *{TXT:EDDI entered normal space bodytype invariant}* - The invariant type of the nearest body to the commander when entering normal space
 
-  - *{BOOL:EDDI entered normal space multicrew}*  - True if the ship is belongs to another player
+  - *{BOOL:EDDI entered normal space multicrew}* - True if the ship is belongs to another player
 
-  - *{DEC:EDDI entered normal space system address}*  - The numeric system address of the star system at which the commander has entered normal space
+  - *{DEC:EDDI entered normal space system address}* - The numeric system address of the star system at which the commander has entered normal space
 
-  - *{TXT:EDDI entered normal space systemname}*  - The system at which the commander has entered normal space
+  - *{TXT:EDDI entered normal space systemname}* - The system at which the commander has entered normal space
 
-  - *{BOOL:EDDI entered normal space taxi}*  - True if the ship is an transport (e.g. taxi or dropship)
+  - *{BOOL:EDDI entered normal space taxi}* - True if the ship is an transport (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

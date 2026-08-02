@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI afmu r
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI afmu repairs health}*  - The health of the module (1.000000 = fully repaired)
+  - *{DEC:EDDI afmu repairs health}* - The health of the module (1.000000 = fully repaired)
 
-  - *{TXT:EDDI afmu repairs item}*  - The module that was repaired
+  - *{TXT:EDDI afmu repairs item}* - The module that was repaired
 
-  - *{BOOL:EDDI afmu repairs repairedfully}*  - Whether the module was fully repaired (true/false)
+  - *{BOOL:EDDI afmu repairs repairedfully}* - Whether the module was fully repaired (true/false)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI system
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI system scan complete count}*  - The count of bodies from the scanned system
+  - *{INT:EDDI system scan complete count}* - The count of bodies from the scanned system
 
-  - *{DEC:EDDI system scan complete system address}*  - The numeric system address of the scanned star system
+  - *{DEC:EDDI system scan complete system address}* - The numeric system address of the scanned star system
 
-  - *{TXT:EDDI system scan complete systemname}*  - The name of the scanned system
+  - *{TXT:EDDI system scan complete systemname}* - The name of the scanned system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

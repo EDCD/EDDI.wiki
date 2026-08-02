@@ -7,9 +7,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
   - *{event.days}*  - The days component of the time remaining before the fleet carrier is decommissioned
 
@@ -27,21 +27,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI carrier decommission scheduled carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier decommission scheduled carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier decommission scheduled carrier type invariant name}* 
+  - *{TXT:EDDI carrier decommission scheduled carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier decommission scheduled carrier type name}* 
+  - *{TXT:EDDI carrier decommission scheduled carrier type name}* - The localized name.
 
-  - *{INT:EDDI carrier decommission scheduled days}*  - The days component of the time remaining before the fleet carrier is decommissioned
+  - *{INT:EDDI carrier decommission scheduled days}* - The days component of the time remaining before the fleet carrier is decommissioned
 
-  - *{INT:EDDI carrier decommission scheduled hours}*  - The hours component of the time remaining before the fleet carrier is decommissioned
+  - *{INT:EDDI carrier decommission scheduled hours}* - The hours component of the time remaining before the fleet carrier is decommissioned
 
-  - *{INT:EDDI carrier decommission scheduled minutes}*  - The minutes component of the time remaining before the fleet carrier is decommissioned
+  - *{INT:EDDI carrier decommission scheduled minutes}* - The minutes component of the time remaining before the fleet carrier is decommissioned
 
-  - *{DEC:EDDI carrier decommission scheduled refund}*  - The amount which will be refunded to you when the fleet carrier is decommissioned
+  - *{DEC:EDDI carrier decommission scheduled refund}* - The amount which will be refunded to you when the fleet carrier is decommissioned
 
-  - *{DEC:EDDI carrier decommission scheduled total days}*  - The total days until the fleet carrier is decommissioned, expressed as a decimal
+  - *{DEC:EDDI carrier decommission scheduled total days}* - The total days until the fleet carrier is decommissioned, expressed as a decimal
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

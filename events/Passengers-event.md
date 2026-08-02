@@ -8,13 +8,13 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.passengers}*  - The manifest of passengers on your ship (as objects)
 
-  - *{event.passengers[\<index\>].amount}* 
+  - *{event.passengers[\<index\>].amount}*  - the number of passengers
 
-  - *{event.passengers[\<index\>].type}* 
+  - *{event.passengers[\<index\>].type}*  - the passenger's type
 
-  - *{event.passengers[\<index\>].vip}* 
+  - *{event.passengers[\<index\>].vip}*  - whether the passenger is a VIP
 
-  - *{event.passengers[\<index\>].wanted}* 
+  - *{event.passengers[\<index\>].wanted}*  - whether the passenger is wanted
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI passengers)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI passen
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI passengers passengers}*  - The manifest of passengers on your ship (as objects)
+  - *{INT:EDDI passengers passengers}* - The manifest of passengers on your ship (as objects)
 
-  - *{INT:EDDI passengers passengers \<index\> amount}* 
+  - *{INT:EDDI passengers passengers \<index\> amount}* - the number of passengers
 
-  - *{TXT:EDDI passengers passengers \<index\> type}* 
+  - *{TXT:EDDI passengers passengers \<index\> type}* - the passenger's type
 
-  - *{BOOL:EDDI passengers passengers \<index\> vip}* 
+  - *{BOOL:EDDI passengers passengers \<index\> vip}* - whether the passenger is a VIP
 
-  - *{BOOL:EDDI passengers passengers \<index\> wanted}* 
+  - *{BOOL:EDDI passengers passengers \<index\> wanted}* - whether the passenger is wanted
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

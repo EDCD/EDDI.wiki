@@ -29,25 +29,25 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bookma
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI bookmark details bodyname}*  - The bookmarked body name, if applicable
+  - *{TXT:EDDI bookmark details bodyname}* - The bookmarked body name, if applicable
 
-  - *{TXT:EDDI bookmark details bodyshortname}*  - The bookmarked body short name, if applicable
+  - *{TXT:EDDI bookmark details bodyshortname}* - The bookmarked body short name, if applicable
 
-  - *{TXT:EDDI bookmark details comment}*  - The bookmarked comment, if applicable
+  - *{TXT:EDDI bookmark details comment}* - The bookmarked comment, if applicable
 
-  - *{BOOL:EDDI bookmark details isstation}*  - True if the point of interest is a station
+  - *{BOOL:EDDI bookmark details isstation}* - True if the point of interest is a station
 
-  - *{BOOL:EDDI bookmark details landable}*  - True if the body is 'landable'
+  - *{BOOL:EDDI bookmark details landable}* - True if the body is 'landable'
 
-  - *{DEC:EDDI bookmark details latitude}*  - The latitude on the surface of a landable body
+  - *{DEC:EDDI bookmark details latitude}* - The latitude on the surface of a landable body
 
-  - *{DEC:EDDI bookmark details longitude}*  - The longitude on the surface of a landable body
+  - *{DEC:EDDI bookmark details longitude}* - The longitude on the surface of a landable body
 
-  - *{TXT:EDDI bookmark details poi}*  - The bookmarked 'point of interest', if applicable
+  - *{TXT:EDDI bookmark details poi}* - The bookmarked 'point of interest', if applicable
 
-  - *{TXT:EDDI bookmark details request}*  - The bookmark request type (location, update, add, remove)
+  - *{TXT:EDDI bookmark details request}* - The bookmark request type (location, update, add, remove)
 
-  - *{TXT:EDDI bookmark details systemname}*  - The bookmarked system name
+  - *{TXT:EDDI bookmark details systemname}* - The bookmarked system name
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

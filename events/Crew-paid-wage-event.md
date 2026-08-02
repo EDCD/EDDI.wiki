@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew p
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI crew paid wage amount}*  - The amount paid to the crewmember
+  - *{DEC:EDDI crew paid wage amount}* - The amount paid to the crewmember
 
-  - *{DEC:EDDI crew paid wage crewid}*  - The ID of the crewmember
+  - *{DEC:EDDI crew paid wage crewid}* - The ID of the crewmember
 
-  - *{TXT:EDDI crew paid wage name}*  - The name of the crewmember
+  - *{TXT:EDDI crew paid wage name}* - The name of the crewmember
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

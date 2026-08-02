@@ -8,21 +8,21 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.tocarrier}*  - The commodities and amounts being transferred to your carrier
 
-  - *{event.tocarrier[\<index\>].amount}* 
+  - *{event.tocarrier[\<index\>].amount}*  - amount
 
-  - *{event.tocarrier[\<index\>].commodity}* 
+  - *{event.tocarrier[\<index\>].commodity}*  - localized commodity name
 
   - *{event.toship}*  - The commodities and amounts being transferred to your ship
 
-  - *{event.toship[\<index\>].amount}* 
+  - *{event.toship[\<index\>].amount}*  - amount
 
-  - *{event.toship[\<index\>].commodity}* 
+  - *{event.toship[\<index\>].commodity}*  - localized commodity name
 
   - *{event.tosrv}*  - The commodities and amounts being transferred to your SRV
 
-  - *{event.tosrv[\<index\>].amount}* 
+  - *{event.tosrv[\<index\>].amount}*  - amount
 
-  - *{event.tosrv[\<index\>].commodity}* 
+  - *{event.tosrv[\<index\>].commodity}*  - localized commodity name
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo transfer)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -30,23 +30,23 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI cargo transfer tocarrier}*  - The commodities and amounts being transferred to your carrier
+  - *{INT:EDDI cargo transfer tocarrier}* - The commodities and amounts being transferred to your carrier
 
-  - *{INT:EDDI cargo transfer tocarrier \<index\> amount}* 
+  - *{INT:EDDI cargo transfer tocarrier \<index\> amount}* - amount
 
-  - *{TXT:EDDI cargo transfer tocarrier \<index\> commodity}* 
+  - *{TXT:EDDI cargo transfer tocarrier \<index\> commodity}* - localized commodity name
 
-  - *{INT:EDDI cargo transfer toship}*  - The commodities and amounts being transferred to your ship
+  - *{INT:EDDI cargo transfer toship}* - The commodities and amounts being transferred to your ship
 
-  - *{INT:EDDI cargo transfer toship \<index\> amount}* 
+  - *{INT:EDDI cargo transfer toship \<index\> amount}* - amount
 
-  - *{TXT:EDDI cargo transfer toship \<index\> commodity}* 
+  - *{TXT:EDDI cargo transfer toship \<index\> commodity}* - localized commodity name
 
-  - *{INT:EDDI cargo transfer tosrv}*  - The commodities and amounts being transferred to your SRV
+  - *{INT:EDDI cargo transfer tosrv}* - The commodities and amounts being transferred to your SRV
 
-  - *{INT:EDDI cargo transfer tosrv \<index\> amount}* 
+  - *{INT:EDDI cargo transfer tosrv \<index\> amount}* - amount
 
-  - *{TXT:EDDI cargo transfer tosrv \<index\> commodity}* 
+  - *{TXT:EDDI cargo transfer tosrv \<index\> commodity}* - localized commodity name
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

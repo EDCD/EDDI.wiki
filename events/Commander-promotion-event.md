@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI commander promotion rank}*  - The commander's new rank
+  - *{TXT:EDDI commander promotion rank}* - The commander's new rank
 
-  - *{TXT:EDDI commander promotion rank invariant}*  - The commander's new invariant rank
+  - *{TXT:EDDI commander promotion rank invariant}* - The commander's new invariant rank
 
-  - *{TXT:EDDI commander promotion rank type}*  - The type of rank being promoted
+  - *{TXT:EDDI commander promotion rank type}* - The type of rank being promoted
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

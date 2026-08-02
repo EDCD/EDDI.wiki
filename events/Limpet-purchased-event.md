@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI limpet
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI limpet purchased amount}*  - The amount of limpets purchased
+  - *{INT:EDDI limpet purchased amount}* - The amount of limpets purchased
 
-  - *{INT:EDDI limpet purchased price}*  - The price paid per limpet
+  - *{INT:EDDI limpet purchased price}* - The price paid per limpet
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

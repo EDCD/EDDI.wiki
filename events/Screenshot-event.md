@@ -23,19 +23,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI screen
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI screenshot body}*  - The name of the nearest body to where the screenshot was taken
+  - *{TXT:EDDI screenshot body}* - The name of the nearest body to where the screenshot was taken
 
-  - *{TXT:EDDI screenshot filename}*  - The name of the file where the screenshot has been saved
+  - *{TXT:EDDI screenshot filename}* - The name of the file where the screenshot has been saved
 
-  - *{INT:EDDI screenshot height}*  - The height in pixels of the screenshot
+  - *{INT:EDDI screenshot height}* - The height in pixels of the screenshot
 
-  - *{DEC:EDDI screenshot latitude}*  - The latitude where the screenshot was taken (if applicable)
+  - *{DEC:EDDI screenshot latitude}* - The latitude where the screenshot was taken (if applicable)
 
-  - *{DEC:EDDI screenshot longitude}*  - The longitude where the screenshot was taken (if applicable)
+  - *{DEC:EDDI screenshot longitude}* - The longitude where the screenshot was taken (if applicable)
 
-  - *{TXT:EDDI screenshot system}*  - The name of the system where the screenshot was taken
+  - *{TXT:EDDI screenshot system}* - The name of the system where the screenshot was taken
 
-  - *{INT:EDDI screenshot width}*  - The width in pixels of the screenshot
+  - *{INT:EDDI screenshot width}* - The width in pixels of the screenshot
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

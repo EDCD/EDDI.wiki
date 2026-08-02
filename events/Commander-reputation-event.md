@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI commander reputation alliance}*  - The percentage progress of the commander's alliance superpower reputation
+  - *{DEC:EDDI commander reputation alliance}* - The percentage progress of the commander's alliance superpower reputation
 
-  - *{DEC:EDDI commander reputation empire}*  - The percentage progress of the commander's empire superpower reputation
+  - *{DEC:EDDI commander reputation empire}* - The percentage progress of the commander's empire superpower reputation
 
-  - *{DEC:EDDI commander reputation federation}*  - The percentage progress of the commander's federation superpower reputation
+  - *{DEC:EDDI commander reputation federation}* - The percentage progress of the commander's federation superpower reputation
 
-  - *{DEC:EDDI commander reputation independent}*  - The percentage progress of the commander's independent faction reputation
+  - *{DEC:EDDI commander reputation independent}* - The percentage progress of the commander's independent faction reputation
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

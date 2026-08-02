@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI bounty redeemed amount}*  - The amount rewarded (after any broker fees)
+  - *{DEC:EDDI bounty redeemed amount}* - The amount rewarded (after any broker fees)
 
-  - *{DEC:EDDI bounty redeemed brokerpercentage}*  - Broker precentage fee (if paid via a Broker)
+  - *{DEC:EDDI bounty redeemed brokerpercentage}* - Broker precentage fee (if paid via a Broker)
 
-  - *{INT:EDDI bounty redeemed rewards}*  - The rewards obtained broken down by faction
+  - *{INT:EDDI bounty redeemed rewards}* - The rewards obtained broken down by faction
 
-  - *{DEC:EDDI bounty redeemed rewards \<index\> amount}* 
+  - *{DEC:EDDI bounty redeemed rewards \<index\> amount}*
 
-  - *{TXT:EDDI bounty redeemed rewards \<index\> faction}* 
+  - *{TXT:EDDI bounty redeemed rewards \<index\> faction}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

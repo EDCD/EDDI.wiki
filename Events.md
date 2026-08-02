@@ -294,12 +294,6 @@ Triggered when you purchase exploration data.
 ## [Exploration data sold](Exploration-data-sold-event)
 Triggered when you sell exploration data.
 
-## [Fighter docked](Fighter-docked-event)
-Triggered when you dock a fighter with your ship.
-
-## [Fighter launched](Fighter-launched-event)
-Triggered when you launch a fighter from your ship.
-
 ## [Fighter rebuilt](Fighter-rebuilt-event)
 Triggered when a ship's fighter is rebuilt in the hangar.
 
@@ -687,12 +681,6 @@ Triggered at startup to provide basic squadron information.
 ## [Squadron status](Squadron-status-event)
 Triggered when your status with a squadron has changed.
 
-## [SRV docked](SRV-docked-event)
-Triggered when you dock an SRV with your ship.
-
-## [SRV launched](SRV-launched-event)
-Triggered when you launch an SRV from your ship.
-
 ## [SRV turret](SRV-turret-event)
 Triggered when you deploy or retract your SRV's turret.
 
@@ -748,7 +736,7 @@ Triggered when there is a change in the state of a watched system.
 Triggered when using the Technology Broker to unlock new purchasable technology.
 
 ## [Touchdown](Touchdown-event)
-Triggered when your ship touches down on a planet's surface.
+Triggered when your ship or vessel touches down on a planet's surface.
 
 ## [Trade data purchased](Trade-data-purchased-event)
 Triggered when you purchase trade data.
@@ -768,6 +756,12 @@ Triggered when EDDI encounters an event that we don't otherwise handle.
 ## [VA initialized](VA-initialized-event)
 Triggered when the VoiceAttack plugin is first initialized.
 
-## [Vehicle destroyed](Vehicle-destroyed-event)
-Triggered when your vehicle (fighter or SRV) is destroyed.
+## [Vessel destroyed](Vessel-destroyed-event)
+Triggered when your vessel (fighter, SRV, etc.) is destroyed.
+
+## [Vessel docked](Vessel-docked-event)
+Triggered when you dock a vessel (fighter, SRV, etc) with your ship.
+
+## [Vessel launched](Vessel-launched-event)
+Triggered when you launch a vessel (fighter, SRV, etc.) from your ship.
 

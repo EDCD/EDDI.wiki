@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI trade 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI trade voucher redeemed amount}*  - The amount rewarded (after any broker fees)
+  - *{DEC:EDDI trade voucher redeemed amount}* - The amount rewarded (after any broker fees)
 
-  - *{DEC:EDDI trade voucher redeemed brokerpercentage}*  - Broker precentage fee (if paid via a Broker)
+  - *{DEC:EDDI trade voucher redeemed brokerpercentage}* - Broker precentage fee (if paid via a Broker)
 
-  - *{INT:EDDI trade voucher redeemed rewards}*  - The rewards obtained broken down by faction (as a list of Rewards objects)
+  - *{INT:EDDI trade voucher redeemed rewards}* - The rewards obtained broken down by faction (as a list of Rewards objects)
 
-  - *{DEC:EDDI trade voucher redeemed rewards \<index\> amount}* 
+  - *{DEC:EDDI trade voucher redeemed rewards \<index\> amount}*
 
-  - *{TXT:EDDI trade voucher redeemed rewards \<index\> faction}* 
+  - *{TXT:EDDI trade voucher redeemed rewards \<index\> faction}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

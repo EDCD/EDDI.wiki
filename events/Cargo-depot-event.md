@@ -27,23 +27,23 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI cargo depot amount}*  - The amount of cargo being collected or delivered for this event
+  - *{INT:EDDI cargo depot amount}* - The amount of cargo being collected or delivered for this event
 
-  - *{INT:EDDI cargo depot collected}*  - The total amount of cargo collected
+  - *{INT:EDDI cargo depot collected}* - The total amount of cargo collected
 
-  - *{TXT:EDDI cargo depot commodity}*  - The type of cargo (commodity)
+  - *{TXT:EDDI cargo depot commodity}* - The type of cargo (commodity)
 
-  - *{INT:EDDI cargo depot delivered}*  - The total amount of cargo delivered
+  - *{INT:EDDI cargo depot delivered}* - The total amount of cargo delivered
 
-  - *{DEC:EDDI cargo depot endmarketid}*  - The Market ID of the 'delivery' mission depot
+  - *{DEC:EDDI cargo depot endmarketid}* - The Market ID of the 'delivery' mission depot
 
-  - *{DEC:EDDI cargo depot missionid}*  - The ID of the mission
+  - *{DEC:EDDI cargo depot missionid}* - The ID of the mission
 
-  - *{DEC:EDDI cargo depot startmarketid}*  - The Market ID of the 'collection' mission depot, 0 if not applicable
+  - *{DEC:EDDI cargo depot startmarketid}* - The Market ID of the 'collection' mission depot, 0 if not applicable
 
-  - *{INT:EDDI cargo depot totaltodeliver}*  - The total amount of cargo to deliver to complete the mission
+  - *{INT:EDDI cargo depot totaltodeliver}* - The total amount of cargo to deliver to complete the mission
 
-  - *{TXT:EDDI cargo depot updatetype}*  - The update type. One of: 'Collect', 'Deliver', 'WingUpdate'
+  - *{TXT:EDDI cargo depot updatetype}* - The update type. One of: 'Collect', 'Deliver', 'WingUpdate'
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

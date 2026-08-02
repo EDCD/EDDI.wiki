@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI bounty incurred bounty}*  - The number of credits issued as the bounty
+  - *{DEC:EDDI bounty incurred bounty}* - The number of credits issued as the bounty
 
-  - *{TXT:EDDI bounty incurred crime}*  - The description of the crime committed
+  - *{TXT:EDDI bounty incurred crime}* - The description of the crime committed
 
-  - *{TXT:EDDI bounty incurred crimetype}*  - The type of crime committed
+  - *{TXT:EDDI bounty incurred crimetype}* - The type of crime committed
 
-  - *{TXT:EDDI bounty incurred faction}*  - The name of the faction issuing the bounty
+  - *{TXT:EDDI bounty incurred faction}* - The name of the faction issuing the bounty
 
-  - *{TXT:EDDI bounty incurred victim}*  - The name of the victim of the crime
+  - *{TXT:EDDI bounty incurred victim}* - The name of the victim of the crime
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

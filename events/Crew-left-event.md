@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew l
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI crew left captain}*  - The name of the captain of the crew you have left
+  - *{TXT:EDDI crew left captain}* - The name of the captain of the crew you have left
 
-  - *{BOOL:EDDI crew left telepresence}*  - True if you joined via telepresence
+  - *{BOOL:EDDI crew left telepresence}* - True if you joined via telepresence
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

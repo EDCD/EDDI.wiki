@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI coloni
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI colonisation claim processed claim staked}*  - True when staking a claim and false when releasing a claim
+  - *{BOOL:EDDI colonisation claim processed claim staked}* - True when staking a claim and false when releasing a claim
 
-  - *{DEC:EDDI colonisation claim processed system address}*  - The numeric system address of the claimed star system
+  - *{DEC:EDDI colonisation claim processed system address}* - The numeric system address of the claimed star system
 
-  - *{TXT:EDDI colonisation claim processed systemname}*  - The name of the claimed star system
+  - *{TXT:EDDI colonisation claim processed systemname}* - The name of the claimed star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

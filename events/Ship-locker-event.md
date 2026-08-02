@@ -24,17 +24,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship l
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI ship locker inventory}*  - The items stored in your ship's micro-resource materials locker (as a list of objects with `name`, `category`, and `amount` properties)
+  - *{INT:EDDI ship locker inventory}* - The items stored in your ship's micro-resource materials locker (as a list of objects with `name`, `category`, and `amount` properties)
 
-  - *{INT:EDDI ship locker inventory \<index\> amount}*  - The amount of the micro resource
+  - *{INT:EDDI ship locker inventory \<index\> amount}* - The amount of the micro resource
 
-  - *{TXT:EDDI ship locker inventory \<index\> category}*  - The localized category of the micro resource
+  - *{TXT:EDDI ship locker inventory \<index\> category}* - The localized category of the micro resource
 
-  - *{TXT:EDDI ship locker inventory \<index\> invariant category}*  - The invariant category of the micro resource
+  - *{TXT:EDDI ship locker inventory \<index\> invariant category}* - The invariant category of the micro resource
 
-  - *{TXT:EDDI ship locker inventory \<index\> invariant name}*  - The invariant name of the micro resource
+  - *{TXT:EDDI ship locker inventory \<index\> invariant name}* - The invariant name of the micro resource
 
-  - *{TXT:EDDI ship locker inventory \<index\> name}*  - The localized name of the micro resource
+  - *{TXT:EDDI ship locker inventory \<index\> name}* - The localized name of the micro resource
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

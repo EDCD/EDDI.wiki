@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI ship renamed ident}*  - The new ident of the ship
+  - *{TXT:EDDI ship renamed ident}* - The new ident of the ship
 
-  - *{TXT:EDDI ship renamed name}*  - The new name of the ship
+  - *{TXT:EDDI ship renamed name}* - The new name of the ship
 
-  - *{TXT:EDDI ship renamed ship}*  - The model of the ship that was renamed
+  - *{TXT:EDDI ship renamed ship}* - The model of the ship that was renamed
 
-  - *{INT:EDDI ship renamed shipid}*  - The ID of the ship that was renamed
+  - *{INT:EDDI ship renamed shipid}* - The ID of the ship that was renamed
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

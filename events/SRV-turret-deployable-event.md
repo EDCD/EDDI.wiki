@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI srv tu
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI srv turret deployable}*  - A boolean value. True if you are leaving the restriction zone around a ship.
+  - *{BOOL:EDDI srv turret deployable}* - A boolean value. True if you are leaving the restriction zone around a ship.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

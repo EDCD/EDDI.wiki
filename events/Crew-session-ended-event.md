@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI crew session ended on crime}*  - True if the multicrew session was disbanded after a crime was committed
+  - *{BOOL:EDDI crew session ended on crime}* - True if the multicrew session was disbanded after a crime was committed
 
-  - *{BOOL:EDDI crew session ended telepresence}*  - True if this was a telepresence multicrew session
+  - *{BOOL:EDDI crew session ended telepresence}* - True if this was a telepresence multicrew session
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

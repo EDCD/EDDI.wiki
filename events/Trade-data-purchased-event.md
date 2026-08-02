@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI trade 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI trade data purchased price}*  - The price of the purchase
+  - *{DEC:EDDI trade data purchased price}* - The price of the purchase
 
-  - *{TXT:EDDI trade data purchased system}*  - The system for which trade data was purchased
+  - *{TXT:EDDI trade data purchased system}* - The system for which trade data was purchased
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

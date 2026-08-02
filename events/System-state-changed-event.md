@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI system
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI system state changed match}*  - The name of the pattern that this event matched
+  - *{TXT:EDDI system state changed match}* - The name of the pattern that this event matched
 
-  - *{TXT:EDDI system state changed newstate}*  - The new state of the system
+  - *{TXT:EDDI system state changed newstate}* - The new state of the system
 
-  - *{TXT:EDDI system state changed oldstate}*  - The old state of the system
+  - *{TXT:EDDI system state changed oldstate}* - The old state of the system
 
-  - *{TXT:EDDI system state changed system}*  - The name of the system
+  - *{TXT:EDDI system state changed system}* - The name of the system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew m
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI crew member launched crew}*  - The name of the crew member who launched
+  - *{TXT:EDDI crew member launched crew}* - The name of the crew member who launched
 
-  - *{BOOL:EDDI crew member launched telepresence}*  - True if the crew member joined via telepresence
+  - *{BOOL:EDDI crew member launched telepresence}* - True if the crew member joined via telepresence
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

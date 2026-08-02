@@ -45,41 +45,41 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship f
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI ship fsd hyperdrive charging}*  - (OBSOLETE) True if the FSD is currently charging for a jump to hyperspace.
+  - *{BOOL:EDDI ship fsd hyperdrive charging}* - (OBSOLETE) True if the FSD is currently charging for a jump to hyperspace.
 
-  - *{BOOL:EDDI ship fsd is cooldown}*  - True if the FSD is currently cooling down after a jump to hyperspace or supercruise.
+  - *{BOOL:EDDI ship fsd is cooldown}* - True if the FSD is currently cooling down after a jump to hyperspace or supercruise.
 
-  - *{BOOL:EDDI ship fsd is hyperdrive charging}*  - True if the FSD is currently charging for a jump to hyperspace.
+  - *{BOOL:EDDI ship fsd is hyperdrive charging}* - True if the FSD is currently charging for a jump to hyperspace.
 
-  - *{BOOL:EDDI ship fsd is hyperspace}*  - True if the FSD is currently in hyperspace.
+  - *{BOOL:EDDI ship fsd is hyperspace}* - True if the FSD is currently in hyperspace.
 
-  - *{BOOL:EDDI ship fsd is mass locked}*  - True if the FSD is currently mass locked.
+  - *{BOOL:EDDI ship fsd is mass locked}* - True if the FSD is currently mass locked.
 
-  - *{BOOL:EDDI ship fsd is supercruise}*  - True if the FSD is currently in supercruise.
+  - *{BOOL:EDDI ship fsd is supercruise}* - True if the FSD is currently in supercruise.
 
-  - *{BOOL:EDDI ship fsd is supercruise assisted}*  - True if FSD supercruise assist (SCA) mode is currently activated.
+  - *{BOOL:EDDI ship fsd is supercruise assisted}* - True if FSD supercruise assist (SCA) mode is currently activated.
 
-  - *{BOOL:EDDI ship fsd is supercruise boosting}*  - True if FSD supercruise overdrive (SCO) mode is currently activated.
+  - *{BOOL:EDDI ship fsd is supercruise boosting}* - True if FSD supercruise overdrive (SCO) mode is currently activated.
 
-  - *{BOOL:EDDI ship fsd is supercruise charging}*  - True if the FSD is currently charging for a jump to supercruise.
+  - *{BOOL:EDDI ship fsd is supercruise charging}* - True if the FSD is currently charging for a jump to supercruise.
 
-  - *{TXT:EDDI ship fsd status}*  - The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
+  - *{TXT:EDDI ship fsd status}* - The status of your ship's fsd as a string ('cooldown', 'cooldown complete', 'charging', 'charging cancelled', 'charging complete', 'masslock', or 'masslock cleared')
 
-  - *{BOOL:EDDI ship fsd was cooldown}*  - True if the FSD was cooling down after a jump to hyperspace or supercruise.
+  - *{BOOL:EDDI ship fsd was cooldown}* - True if the FSD was cooling down after a jump to hyperspace or supercruise.
 
-  - *{BOOL:EDDI ship fsd was hyperdrive charging}*  - True if the FSD was charging for a jump to hyperspace.
+  - *{BOOL:EDDI ship fsd was hyperdrive charging}* - True if the FSD was charging for a jump to hyperspace.
 
-  - *{BOOL:EDDI ship fsd was hyperspace}*  - True if the FSD was in hyperspace.
+  - *{BOOL:EDDI ship fsd was hyperspace}* - True if the FSD was in hyperspace.
 
-  - *{BOOL:EDDI ship fsd was mass locked}*  - True if the FSD was mass locked.
+  - *{BOOL:EDDI ship fsd was mass locked}* - True if the FSD was mass locked.
 
-  - *{BOOL:EDDI ship fsd was supercruise}*  - True if the FSD was in supercruise.
+  - *{BOOL:EDDI ship fsd was supercruise}* - True if the FSD was in supercruise.
 
-  - *{BOOL:EDDI ship fsd was supercruise assisted}*  - True if FSD supercruise assist (SCA) mode was activated.
+  - *{BOOL:EDDI ship fsd was supercruise assisted}* - True if FSD supercruise assist (SCA) mode was activated.
 
-  - *{BOOL:EDDI ship fsd was supercruise boosting}*  - True if FSD supercruise overdrive (SCO) mode was activated.
+  - *{BOOL:EDDI ship fsd was supercruise boosting}* - True if FSD supercruise overdrive (SCO) mode was activated.
 
-  - *{BOOL:EDDI ship fsd was supercruise charging}*  - True if the FSD was charging for a jump to supercruise.
+  - *{BOOL:EDDI ship fsd was supercruise charging}* - True if the FSD was charging for a jump to supercruise.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

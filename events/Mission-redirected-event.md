@@ -21,17 +21,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI mission redirected missionid}*  - The ID of the mission
+  - *{DEC:EDDI mission redirected missionid}* - The ID of the mission
 
-  - *{TXT:EDDI mission redirected name}*  - The name of the mission
+  - *{TXT:EDDI mission redirected name}* - The name of the mission
 
-  - *{TXT:EDDI mission redirected newdestinationstation}*  - The new destination station for the mission
+  - *{TXT:EDDI mission redirected newdestinationstation}* - The new destination station for the mission
 
-  - *{TXT:EDDI mission redirected newdestinationsystem}*  - The new destination system for the mission
+  - *{TXT:EDDI mission redirected newdestinationsystem}* - The new destination system for the mission
 
-  - *{TXT:EDDI mission redirected olddestinationstation}*  - The old destination station for the mission
+  - *{TXT:EDDI mission redirected olddestinationstation}* - The old destination station for the mission
 
-  - *{TXT:EDDI mission redirected olddestinationsystem}*  - The old destination system for the mission
+  - *{TXT:EDDI mission redirected olddestinationsystem}* - The old destination system for the mission
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

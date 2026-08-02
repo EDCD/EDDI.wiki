@@ -21,17 +21,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI near s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI near surface approaching surface}*  - A boolean value. True if you are entering the gravity well and and false if you are leaving
+  - *{BOOL:EDDI near surface approaching surface}* - A boolean value. True if you are entering the gravity well and and false if you are leaving
 
-  - *{DEC:EDDI near surface body id}*  - The numeric ID of the body
+  - *{DEC:EDDI near surface body id}* - The numeric ID of the body
 
-  - *{TXT:EDDI near surface bodyname}*  - The name of the body
+  - *{TXT:EDDI near surface bodyname}* - The name of the body
 
-  - *{TXT:EDDI near surface shortname}*  - The short name of the body, less the system name
+  - *{TXT:EDDI near surface shortname}* - The short name of the body, less the system name
 
-  - *{DEC:EDDI near surface system address}*  - The numeric system address of the star system
+  - *{DEC:EDDI near surface system address}* - The numeric system address of the star system
 
-  - *{TXT:EDDI near surface systemname}*  - The name of the starsystem
+  - *{TXT:EDDI near surface systemname}* - The name of the starsystem
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

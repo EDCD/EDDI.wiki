@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI comman
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI commander loading name}*  - The name of the player account being loaded
+  - *{TXT:EDDI commander loading name}* - The name of the player account being loaded
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI entered cqc commander}*  - The commander's name
+  - *{TXT:EDDI entered cqc commander}* - The commander's name
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

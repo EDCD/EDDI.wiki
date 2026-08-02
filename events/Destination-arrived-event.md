@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI destin
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI destination arrived invariant name}*  - The invariant name of the destination location
+  - *{TXT:EDDI destination arrived invariant name}* - The invariant name of the destination location
 
-  - *{BOOL:EDDI destination arrived is signal source}*  - True if the destination is a signal source
+  - *{BOOL:EDDI destination arrived is signal source}* - True if the destination is a signal source
 
-  - *{TXT:EDDI destination arrived name}*  - The name of the destination location, localized when applicable
+  - *{TXT:EDDI destination arrived name}* - The name of the destination location, localized when applicable
 
-  - *{INT:EDDI destination arrived threat}*  - The threat level at the destination location (0 is lowest) (typically only used for unidentified signal sources)
+  - *{INT:EDDI destination arrived threat}* - The threat level at the destination location (0 is lowest) (typically only used for unidentified signal sources)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI powerp
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI powerplay merits}*  - Your merits with the power
+  - *{INT:EDDI powerplay merits}* - Your merits with the power
 
-  - *{TXT:EDDI powerplay power}*  - The name of the power to whom you are pledged
+  - *{TXT:EDDI powerplay power}* - The name of the power to whom you are pledged
 
-  - *{INT:EDDI powerplay rank}*  - Your rank with the power
+  - *{INT:EDDI powerplay rank}* - Your rank with the power
 
-  - *{INT:EDDI powerplay timepledgeddays}*  - The amount of time that you've been pledged, in days
+  - *{INT:EDDI powerplay timepledgeddays}* - The amount of time that you've been pledged, in days
 
-  - *{DEC:EDDI powerplay timepledgedweeks}*  - The amount of time that you've been pledged, in weeks
+  - *{DEC:EDDI powerplay timepledgedweeks}* - The amount of time that you've been pledged, in weeks
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

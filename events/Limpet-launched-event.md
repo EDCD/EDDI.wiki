@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI limpet
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI limpet launched kind}*  - The kind of limpet launched from the limpet launcher
+  - *{TXT:EDDI limpet launched kind}* - The kind of limpet launched from the limpet launcher
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

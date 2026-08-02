@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew m
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI crew member role changed crew}*  - The name of the crew member who changed their role
+  - *{TXT:EDDI crew member role changed crew}* - The name of the crew member who changed their role
 
-  - *{TXT:EDDI crew member role changed role}*  - The new role of the crew member
+  - *{TXT:EDDI crew member role changed role}* - The new role of the crew member
 
-  - *{BOOL:EDDI crew member role changed telepresence}*  - True if the crew member joined via telepresence
+  - *{BOOL:EDDI crew member role changed telepresence}* - True if the crew member joined via telepresence
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

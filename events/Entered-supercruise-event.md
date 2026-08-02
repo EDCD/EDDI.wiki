@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI entere
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI entered supercruise multicrew}*  - True if the ship is belongs to another player
+  - *{BOOL:EDDI entered supercruise multicrew}* - True if the ship is belongs to another player
 
-  - *{TXT:EDDI entered supercruise system}*  - The system at which the commander has entered supercruise
+  - *{TXT:EDDI entered supercruise system}* - The system at which the commander has entered supercruise
 
-  - *{DEC:EDDI entered supercruise system address}*  - The numeric system address of the star system at which the commander has entered supercruise
+  - *{DEC:EDDI entered supercruise system address}* - The numeric system address of the star system at which the commander has entered supercruise
 
-  - *{BOOL:EDDI entered supercruise taxi}*  - True if the ship is a transport (e.g. taxi or dropship)
+  - *{BOOL:EDDI entered supercruise taxi}* - True if the ship is a transport (e.g. taxi or dropship)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

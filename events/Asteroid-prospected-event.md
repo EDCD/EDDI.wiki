@@ -8,9 +8,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.commodities}*  - A list of objects describing the contents of the asteroid
 
-  - *{event.commodities[\<index\>].commodity}* 
+  - *{event.commodities[\<index\>].commodity}*  - localized commodity name
 
-  - *{event.commodities[\<index\>].percentage}* 
+  - *{event.commodities[\<index\>].percentage}*  - percentage present
 
   - *{event.materialcontent}*  - The material content of the asteroid (high, medium, or low)
 
@@ -24,17 +24,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI astero
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI asteroid prospected commodities}*  - A list of objects describing the contents of the asteroid
+  - *{INT:EDDI asteroid prospected commodities}* - A list of objects describing the contents of the asteroid
 
-  - *{TXT:EDDI asteroid prospected commodities \<index\> commodity}* 
+  - *{TXT:EDDI asteroid prospected commodities \<index\> commodity}* - localized commodity name
 
-  - *{DEC:EDDI asteroid prospected commodities \<index\> percentage}* 
+  - *{DEC:EDDI asteroid prospected commodities \<index\> percentage}* - percentage present
 
-  - *{TXT:EDDI asteroid prospected materialcontent}*  - The material content of the asteroid (high, medium, or low)
+  - *{TXT:EDDI asteroid prospected materialcontent}* - The material content of the asteroid (high, medium, or low)
 
-  - *{TXT:EDDI asteroid prospected motherlode}*  - The asteroid's motherlode (if any)
+  - *{TXT:EDDI asteroid prospected motherlode}* - The asteroid's motherlode (if any)
 
-  - *{DEC:EDDI asteroid prospected remaining}*  - The percentage of the asteroid's contents which remain available for surface mining
+  - *{DEC:EDDI asteroid prospected remaining}* - The percentage of the asteroid's contents which remain available for surface mining
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

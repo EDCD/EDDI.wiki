@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cancel
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI cancel transport refund}*  - The credits that you were refunded for the cancelled transport)
+  - *{INT:EDDI cancel transport refund}* - The credits that you were refunded for the cancelled transport)
 
-  - *{TXT:EDDI cancel transport transporttype}*  - The type of transport being cancelled (e.g. "Taxi", "Dropship")
+  - *{TXT:EDDI cancel transport transporttype}* - The type of transport being cancelled (e.g. "Taxi", "Dropship")
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -7,9 +7,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI carrier pads locked)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -17,11 +17,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI carrier pads locked carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier pads locked carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier pads locked carrier type invariant name}* 
+  - *{TXT:EDDI carrier pads locked carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier pads locked carrier type name}* 
+  - *{TXT:EDDI carrier pads locked carrier type name}* - The localized name.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI cargo scoop deployed}*  - A boolean value. True if your cargo scoop is deployed.
+  - *{BOOL:EDDI cargo scoop deployed}* - A boolean value. True if your cargo scoop is deployed.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

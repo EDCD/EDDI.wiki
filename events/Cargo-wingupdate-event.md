@@ -23,19 +23,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI cargo 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI cargo wingupdate amount}*  - The amount of cargo collected or delivered for this event
+  - *{INT:EDDI cargo wingupdate amount}* - The amount of cargo collected or delivered for this event
 
-  - *{INT:EDDI cargo wingupdate collected}*  - The total amount of cargo collected
+  - *{INT:EDDI cargo wingupdate collected}* - The total amount of cargo collected
 
-  - *{TXT:EDDI cargo wingupdate commodity}*  - The type of cargo (commodity)
+  - *{TXT:EDDI cargo wingupdate commodity}* - The type of cargo (commodity)
 
-  - *{INT:EDDI cargo wingupdate delivered}*  - The total amount of cargo delivered
+  - *{INT:EDDI cargo wingupdate delivered}* - The total amount of cargo delivered
 
-  - *{DEC:EDDI cargo wingupdate missionid}*  - The ID of the mission
+  - *{DEC:EDDI cargo wingupdate missionid}* - The ID of the mission
 
-  - *{INT:EDDI cargo wingupdate totaltodeliver}*  - The total amount of cargo to deliver to complete the mission
+  - *{INT:EDDI cargo wingupdate totaltodeliver}* - The total amount of cargo to deliver to complete the mission
 
-  - *{TXT:EDDI cargo wingupdate updatetype}*  - The update type. 'Collect' or 'Deliver'
+  - *{TXT:EDDI cargo wingupdate updatetype}* - The update type. 'Collect' or 'Deliver'
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

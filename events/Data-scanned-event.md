@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI data s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI data scanned datalinktype}*  - The type of Data Link scanned
+  - *{TXT:EDDI data scanned datalinktype}* - The type of Data Link scanned
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

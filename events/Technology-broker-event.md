@@ -10,75 +10,77 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.commodities}*  - The commodities and quantities used in the crafting (as objects)
 
-  - *{event.commodities[\<index\>].amount}* 
+  - *{event.commodities[\<index\>].amount}*  - amount
 
-  - *{event.commodities[\<index\>].commodity}* 
+  - *{event.commodities[\<index\>].commodity}*  - localized commodity name
 
   - *{event.items}*  - The items unlocked in the transaction (as objects)
 
-  - *{event.items[\<index\>].ammoinclip}* 
+  - *{event.items[\<index\>].ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.items[\<index\>].ammoinhopper}* 
+  - *{event.items[\<index\>].ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.items[\<index\>].class}* 
+  - *{event.items[\<index\>].class}*  - numeric class of the module
 
-  - *{event.items[\<index\>].clipcapacity}* 
+  - *{event.items[\<index\>].clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.items[\<index\>].enabled}* 
+  - *{event.items[\<index\>].enabled}*  - whether the module is enabled
 
-  - *{event.items[\<index\>].engineerlevel}* 
+  - *{event.items[\<index\>].engineerlevel}*  - the level of the engineering modification
 
-  - *{event.items[\<index\>].engineerquality}* 
+  - *{event.items[\<index\>].engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.items[\<index\>].grade}* 
+  - *{event.items[\<index\>].grade}*  - letter grade of the module
 
-  - *{event.items[\<index\>].health}* 
+  - *{event.items[\<index\>].health}*  - the last reported health of the module, as a percentage
 
-  - *{event.items[\<index\>].hoppercapacity}* 
+  - *{event.items[\<index\>].hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.items[\<index\>].hot}* 
+  - *{event.items[\<index\>].hot}*  - whether the module is legally 'hot'
 
-  - *{event.items[\<index\>].invariantName}* 
+  - *{event.items[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.items[\<index\>].modification}* 
+  - *{event.items[\<index\>].mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.items[\<index\>].modified}* 
+  - *{event.items[\<index\>].modification}*  - the localized name of the engineering modification
 
-  - *{event.items[\<index\>].mount}* 
+  - *{event.items[\<index\>].modified}*  - whether the module has been modified
 
-  - *{event.items[\<index\>].name}* 
+  - *{event.items[\<index\>].mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.items[\<index\>].position}* 
+  - *{event.items[\<index\>].name}*  - The localized name.
 
-  - *{event.items[\<index\>].power}* 
+  - *{event.items[\<index\>].position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.items[\<index\>].price}* 
+  - *{event.items[\<index\>].power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.items[\<index\>].priority}* 
+  - *{event.items[\<index\>].price}*  - the price paid for the module, in credits
 
-  - *{event.items[\<index\>].value}* 
+  - *{event.items[\<index\>].priority}*  - the power priority of the module
+
+  - *{event.items[\<index\>].value}*  - base value of the module, in credits
 
   - *{event.materials}*  - The materials and quantities used in the crafting (as objects)
 
-  - *{event.materials[\<index\>].amount}* 
+  - *{event.materials[\<index\>].amount}*  - the amount
 
-  - *{event.materials[\<index\>].category}* 
+  - *{event.materials[\<index\>].category}*  - the material's localized category
 
-  - *{event.materials[\<index\>].desired}* 
+  - *{event.materials[\<index\>].desired}*  - your desired amount
 
-  - *{event.materials[\<index\>].material}* 
+  - *{event.materials[\<index\>].material}*  - the material's localized name
 
-  - *{event.materials[\<index\>].maximum}* 
+  - *{event.materials[\<index\>].maximum}*  - your maximum amount
 
-  - *{event.materials[\<index\>].minimum}* 
+  - *{event.materials[\<index\>].minimum}*  - your minimum amount
 
-  - *{event.materials[\<index\>].Rarity}* 
+  - *{event.materials[\<index\>].Rarity}*  - the material's rarity, as an object
 
-  - *{event.materials[\<index\>].Rarity.invariantName}* 
+  - *{event.materials[\<index\>].Rarity.invariantName}*  - The invariant English name.
 
-  - *{event.materials[\<index\>].Rarity.level}* 
+  - *{event.materials[\<index\>].Rarity.level}*  - the level of the rarity (0 == Very common, 5 == Very rare)
 
-  - *{event.materials[\<index\>].Rarity.name}* 
+  - *{event.materials[\<index\>].Rarity.name}*  - The localized name.
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI technology broker)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -86,77 +88,79 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI techno
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI technology broker brokertype}*  - The technology broker's type (e.g. "Human")
+  - *{TXT:EDDI technology broker brokertype}* - The technology broker's type (e.g. "Human")
 
-  - *{INT:EDDI technology broker commodities}*  - The commodities and quantities used in the crafting (as objects)
+  - *{INT:EDDI technology broker commodities}* - The commodities and quantities used in the crafting (as objects)
 
-  - *{INT:EDDI technology broker commodities \<index\> amount}* 
+  - *{INT:EDDI technology broker commodities \<index\> amount}* - amount
 
-  - *{TXT:EDDI technology broker commodities \<index\> commodity}* 
+  - *{TXT:EDDI technology broker commodities \<index\> commodity}* - localized commodity name
 
-  - *{INT:EDDI technology broker items}*  - The items unlocked in the transaction (as objects)
+  - *{INT:EDDI technology broker items}* - The items unlocked in the transaction (as objects)
 
-  - *{INT:EDDI technology broker items \<index\> ammoinclip}* 
+  - *{INT:EDDI technology broker items \<index\> ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI technology broker items \<index\> ammoinhopper}* 
+  - *{INT:EDDI technology broker items \<index\> ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI technology broker items \<index\> class}* 
+  - *{INT:EDDI technology broker items \<index\> class}* - numeric class of the module
 
-  - *{INT:EDDI technology broker items \<index\> clipcapacity}* 
+  - *{INT:EDDI technology broker items \<index\> clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI technology broker items \<index\> enabled}* 
+  - *{BOOL:EDDI technology broker items \<index\> enabled}* - whether the module is enabled
 
-  - *{INT:EDDI technology broker items \<index\> engineerlevel}* 
+  - *{INT:EDDI technology broker items \<index\> engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI technology broker items \<index\> engineerquality}* 
+  - *{DEC:EDDI technology broker items \<index\> engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI technology broker items \<index\> grade}* 
+  - *{TXT:EDDI technology broker items \<index\> grade}* - letter grade of the module
 
-  - *{DEC:EDDI technology broker items \<index\> health}* 
+  - *{DEC:EDDI technology broker items \<index\> health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI technology broker items \<index\> hoppercapacity}* 
+  - *{INT:EDDI technology broker items \<index\> hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI technology broker items \<index\> hot}* 
+  - *{BOOL:EDDI technology broker items \<index\> hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI technology broker items \<index\> invariant name}* 
+  - *{TXT:EDDI technology broker items \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI technology broker items \<index\> modification}* 
+  - *{DEC:EDDI technology broker items \<index\> merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI technology broker items \<index\> modified}* 
+  - *{TXT:EDDI technology broker items \<index\> modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI technology broker items \<index\> mount}* 
+  - *{BOOL:EDDI technology broker items \<index\> modified}* - whether the module has been modified
 
-  - *{TXT:EDDI technology broker items \<index\> name}* 
+  - *{TXT:EDDI technology broker items \<index\> mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI technology broker items \<index\> position}* 
+  - *{TXT:EDDI technology broker items \<index\> name}* - The localized name.
 
-  - *{DEC:EDDI technology broker items \<index\> power}* 
+  - *{INT:EDDI technology broker items \<index\> position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI technology broker items \<index\> price}* 
+  - *{DEC:EDDI technology broker items \<index\> power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI technology broker items \<index\> priority}* 
+  - *{DEC:EDDI technology broker items \<index\> price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI technology broker items \<index\> value}* 
+  - *{INT:EDDI technology broker items \<index\> priority}* - the power priority of the module
 
-  - *{INT:EDDI technology broker materials}*  - The materials and quantities used in the crafting (as objects)
+  - *{DEC:EDDI technology broker items \<index\> value}* - base value of the module, in credits
 
-  - *{INT:EDDI technology broker materials \<index\> amount}* 
+  - *{INT:EDDI technology broker materials}* - The materials and quantities used in the crafting (as objects)
 
-  - *{TXT:EDDI technology broker materials \<index\> category}* 
+  - *{INT:EDDI technology broker materials \<index\> amount}* - the amount
 
-  - *{INT:EDDI technology broker materials \<index\> desired}* 
+  - *{TXT:EDDI technology broker materials \<index\> category}* - the material's localized category
 
-  - *{TXT:EDDI technology broker materials \<index\> material}* 
+  - *{INT:EDDI technology broker materials \<index\> desired}* - your desired amount
 
-  - *{INT:EDDI technology broker materials \<index\> maximum}* 
+  - *{TXT:EDDI technology broker materials \<index\> material}* - the material's localized name
 
-  - *{INT:EDDI technology broker materials \<index\> minimum}* 
+  - *{INT:EDDI technology broker materials \<index\> maximum}* - your maximum amount
 
-  - *{TXT:EDDI technology broker materials \<index\> rarity invariant name}* 
+  - *{INT:EDDI technology broker materials \<index\> minimum}* - your minimum amount
 
-  - *{INT:EDDI technology broker materials \<index\> rarity level}* 
+  - *{TXT:EDDI technology broker materials \<index\> rarity invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI technology broker materials \<index\> rarity name}* 
+  - *{INT:EDDI technology broker materials \<index\> rarity level}* - the level of the rarity (0 == Very common, 5 == Very rare)
+
+  - *{TXT:EDDI technology broker materials \<index\> rarity name}* - The localized name.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

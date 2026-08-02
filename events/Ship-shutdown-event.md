@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI ship shutdown partialshutdown}*  - True if shutdown is momentary, with flickering power which does not fully disable the ship
+  - *{BOOL:EDDI ship shutdown partialshutdown}* - True if shutdown is momentary, with flickering power which does not fully disable the ship
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

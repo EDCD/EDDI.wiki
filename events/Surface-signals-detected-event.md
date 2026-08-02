@@ -14,17 +14,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.genera}*  - A list of the genus of each detected biological signal (as objects, when biological signals are detected after mapping the surface)
 
-  - *{event.genera[\<index\>].invariantName}* 
+  - *{event.genera[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.genera[\<index\>].localizedDescription}* 
+  - *{event.genera[\<index\>].localizedDescription}*  - the organic genus's localized description
 
-  - *{event.genera[\<index\>].name}* 
+  - *{event.genera[\<index\>].name}*  - The localized name.
 
   - *{event.surfacesignals}*  - A list of signals (as objects)
 
-  - *{event.surfacesignals[\<index\>].amount}* 
+  - *{event.surfacesignals[\<index\>].amount}*  - the amount of the signal
 
-  - *{event.surfacesignals[\<index\>].source}* 
+  - *{event.surfacesignals[\<index\>].source}*  - the localized name of the source of the signal
 
   - *{event.systemAddress}*  - The numeric system address of the star system containing the surface signal
 
@@ -34,27 +34,27 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI surfac
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI surface signals detected body id}*  - The numeric ID of the body where surface signals were detected
+  - *{DEC:EDDI surface signals detected body id}* - The numeric ID of the body where surface signals were detected
 
-  - *{TXT:EDDI surface signals detected bodyname}*  - The body where surface signals were detected
+  - *{TXT:EDDI surface signals detected bodyname}* - The body where surface signals were detected
 
-  - *{TXT:EDDI surface signals detected detection type}*  - The signal detection type (either 'FSS' or 'SAA'
+  - *{TXT:EDDI surface signals detected detection type}* - The signal detection type (either 'FSS' or 'SAA'
 
-  - *{INT:EDDI surface signals detected genera}*  - A list of the genus of each detected biological signal (as objects, when biological signals are detected after mapping the surface)
+  - *{INT:EDDI surface signals detected genera}* - A list of the genus of each detected biological signal (as objects, when biological signals are detected after mapping the surface)
 
-  - *{TXT:EDDI surface signals detected genera \<index\> invariant name}* 
+  - *{TXT:EDDI surface signals detected genera \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI surface signals detected genera \<index\> localized description}* 
+  - *{TXT:EDDI surface signals detected genera \<index\> localized description}* - the organic genus's localized description
 
-  - *{TXT:EDDI surface signals detected genera \<index\> name}* 
+  - *{TXT:EDDI surface signals detected genera \<index\> name}* - The localized name.
 
-  - *{INT:EDDI surface signals detected surfacesignals}*  - A list of signals (as objects)
+  - *{INT:EDDI surface signals detected surfacesignals}* - A list of signals (as objects)
 
-  - *{INT:EDDI surface signals detected surfacesignals \<index\> amount}* 
+  - *{INT:EDDI surface signals detected surfacesignals \<index\> amount}* - the amount of the signal
 
-  - *{TXT:EDDI surface signals detected surfacesignals \<index\> source}* 
+  - *{TXT:EDDI surface signals detected surfacesignals \<index\> source}* - the localized name of the source of the signal
 
-  - *{DEC:EDDI surface signals detected system address}*  - The numeric system address of the star system containing the surface signal
+  - *{DEC:EDDI surface signals detected system address}* - The numeric system address of the star system containing the surface signal
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

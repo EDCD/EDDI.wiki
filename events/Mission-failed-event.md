@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI mission failed fine}*  - The fine levied
+  - *{DEC:EDDI mission failed fine}* - The fine levied
 
-  - *{DEC:EDDI mission failed missionid}*  - The ID of the mission
+  - *{DEC:EDDI mission failed missionid}* - The ID of the mission
 
-  - *{TXT:EDDI mission failed name}*  - The name of the mission
+  - *{TXT:EDDI mission failed name}* - The name of the mission
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI material discarded amount}*  - The amount of the discarded material
+  - *{INT:EDDI material discarded amount}* - The amount of the discarded material
 
-  - *{TXT:EDDI material discarded name}*  - The name of the discarded material
+  - *{TXT:EDDI material discarded name}* - The name of the discarded material
 
-  - *{INT:EDDI material discarded total}*  - The total amount of the discarded material remaining in your inventory
+  - *{INT:EDDI material discarded total}* - The total amount of the discarded material remaining in your inventory
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

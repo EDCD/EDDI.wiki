@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI book t
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI book transport destination}*  - The destination location name
+  - *{TXT:EDDI book transport destination}* - The destination location name
 
-  - *{INT:EDDI book transport price}*  - The credits that you paid for the transport)
+  - *{INT:EDDI book transport price}* - The credits that you paid for the transport)
 
-  - *{TXT:EDDI book transport starsystem}*  - The destination star system
+  - *{TXT:EDDI book transport starsystem}* - The destination star system
 
-  - *{TXT:EDDI book transport transporttype}*  - The type of transport being booked (e.g. "Taxi", "Dropship")
+  - *{TXT:EDDI book transport transporttype}* - The type of transport being booked (e.g. "Taxi", "Dropship")
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

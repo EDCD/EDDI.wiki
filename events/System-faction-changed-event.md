@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI system
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI system faction changed match}*  - The name of the pattern that this event matched
+  - *{TXT:EDDI system faction changed match}* - The name of the pattern that this event matched
 
-  - *{TXT:EDDI system faction changed newfaction}*  - The name of the new controlling faction of the system
+  - *{TXT:EDDI system faction changed newfaction}* - The name of the new controlling faction of the system
 
-  - *{TXT:EDDI system faction changed oldfaction}*  - The name of the old controlling faction of the system
+  - *{TXT:EDDI system faction changed oldfaction}* - The name of the old controlling faction of the system
 
-  - *{TXT:EDDI system faction changed system}*  - The name of the system
+  - *{TXT:EDDI system faction changed system}* - The name of the system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

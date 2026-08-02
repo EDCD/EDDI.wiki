@@ -14,11 +14,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics[\<index\>].genus}*  - Genus details
 
-  - *{event.organics[\<index\>].genus.invariantName}* 
+  - *{event.organics[\<index\>].genus.invariantName}*  - The invariant English name.
 
-  - *{event.organics[\<index\>].genus.localizedDescription}* 
+  - *{event.organics[\<index\>].genus.localizedDescription}*  - the organic genus's localized description
 
-  - *{event.organics[\<index\>].genus.name}* 
+  - *{event.organics[\<index\>].genus.name}*  - The localized name.
 
   - *{event.organics[\<index\>].invariantName}*  - The invariant name of the organic
 
@@ -30,19 +30,19 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics[\<index\>].species.genus}*  - The genus for this species
 
-  - *{event.organics[\<index\>].species.genus.invariantName}* 
+  - *{event.organics[\<index\>].species.genus.invariantName}*  - The invariant English name.
 
-  - *{event.organics[\<index\>].species.genus.localizedDescription}* 
+  - *{event.organics[\<index\>].species.genus.localizedDescription}*  - the organic genus's localized description
 
-  - *{event.organics[\<index\>].species.genus.name}* 
+  - *{event.organics[\<index\>].species.genus.name}*  - The localized name.
 
-  - *{event.organics[\<index\>].species.invariantName}* 
+  - *{event.organics[\<index\>].species.invariantName}*  - The invariant English name.
 
-  - *{event.organics[\<index\>].species.localizedConditions}* 
+  - *{event.organics[\<index\>].species.localizedConditions}*  - the organic species's localized conditions
 
-  - *{event.organics[\<index\>].species.localizedDescription}* 
+  - *{event.organics[\<index\>].species.localizedDescription}*  - the organic species's localized description
 
-  - *{event.organics[\<index\>].species.name}* 
+  - *{event.organics[\<index\>].species.name}*  - The localized name.
 
   - *{event.organics[\<index\>].species.value}*  - The credit value for this species
 
@@ -50,9 +50,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.organics[\<index\>].variant}*  - Variant details
 
-  - *{event.organics[\<index\>].variant.invariantName}* 
+  - *{event.organics[\<index\>].variant.invariantName}*  - The invariant English name.
 
-  - *{event.organics[\<index\>].variant.name}* 
+  - *{event.organics[\<index\>].variant.name}*  - The localized name.
 
   - *{event.species}*  - A list of the species names included in the data sold
 
@@ -68,53 +68,53 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI organi
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI organic data sold bonus}*  - The bonus for first discoveries
+  - *{DEC:EDDI organic data sold bonus}* - The bonus for first discoveries
 
-  - *{INT:EDDI organic data sold organics}*  - Full object data for the sold biological variants
+  - *{INT:EDDI organic data sold organics}* - Full object data for the sold biological variants
 
-  - *{DEC:EDDI organic data sold organics \<index\> bonus}*  - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
+  - *{DEC:EDDI organic data sold organics \<index\> bonus}* - The bonus credit value, as awarded when selling organic data. The bonus value is assumed to apply when a first footfall has been registered.
 
-  - *{TXT:EDDI organic data sold organics \<index\> genus invariant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> genus invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> genus localized description}* 
+  - *{TXT:EDDI organic data sold organics \<index\> genus localized description}* - the organic genus's localized description
 
-  - *{TXT:EDDI organic data sold organics \<index\> genus name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> genus name}* - The localized name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> invariant name}*  - The invariant name of the organic
+  - *{TXT:EDDI organic data sold organics \<index\> invariant name}* - The invariant name of the organic
 
-  - *{TXT:EDDI organic data sold organics \<index\> localized name}*  - The localized name of the organic
+  - *{TXT:EDDI organic data sold organics \<index\> localized name}* - The localized name of the organic
 
-  - *{INT:EDDI organic data sold organics \<index\> minimum distance meters}*  - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
+  - *{INT:EDDI organic data sold organics \<index\> minimum distance meters}* - The minimum distance that you must travel before you can collect a fresh sample of this genus (if known)
 
-  - *{TXT:EDDI organic data sold organics \<index\> species genus invariant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species genus invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> species genus localized description}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species genus localized description}* - the organic genus's localized description
 
-  - *{TXT:EDDI organic data sold organics \<index\> species genus name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species genus name}* - The localized name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> species invariant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> species localized conditions}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species localized conditions}* - the organic species's localized conditions
 
-  - *{TXT:EDDI organic data sold organics \<index\> species localized description}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species localized description}* - the organic species's localized description
 
-  - *{TXT:EDDI organic data sold organics \<index\> species name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> species name}* - The localized name.
 
-  - *{DEC:EDDI organic data sold organics \<index\> species value}*  - The credit value for this species
+  - *{DEC:EDDI organic data sold organics \<index\> species value}* - The credit value for this species
 
-  - *{DEC:EDDI organic data sold organics \<index\> value}*  - The base credit value, as awarded when selling organic data
+  - *{DEC:EDDI organic data sold organics \<index\> value}* - The base credit value, as awarded when selling organic data
 
-  - *{TXT:EDDI organic data sold organics \<index\> variant invariant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> variant invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI organic data sold organics \<index\> variant name}* 
+  - *{TXT:EDDI organic data sold organics \<index\> variant name}* - The localized name.
 
-  - *{INT:EDDI organic data sold species}*  - A list of the species names included in the data sold
+  - *{INT:EDDI organic data sold species}* - A list of the species names included in the data sold
 
-  - *{TXT:EDDI organic data sold species \<index\>}* 
+  - *{TXT:EDDI organic data sold species \<index\>}*
 
-  - *{DEC:EDDI organic data sold total}*  - The total credits received
+  - *{DEC:EDDI organic data sold total}* - The total credits received
 
-  - *{DEC:EDDI organic data sold value}*  - The base value for selling the exobiology data
+  - *{DEC:EDDI organic data sold value}* - The base value for selling the exobiology data
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

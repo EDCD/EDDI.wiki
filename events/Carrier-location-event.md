@@ -9,9 +9,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
   - *{event.systemAddress}*  - The numeric system address of the star system where your fleet carrier is located
 
@@ -23,17 +23,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI carrier location body id}*  - The numeric body ID of the body your fleet carrier is orbiting
+  - *{DEC:EDDI carrier location body id}* - The numeric body ID of the body your fleet carrier is orbiting
 
-  - *{DEC:EDDI carrier location carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier location carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier location carrier type invariant name}* 
+  - *{TXT:EDDI carrier location carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier location carrier type name}* 
+  - *{TXT:EDDI carrier location carrier type name}* - The localized name.
 
-  - *{DEC:EDDI carrier location system address}*  - The numeric system address of the star system where your fleet carrier is located
+  - *{DEC:EDDI carrier location system address}* - The numeric system address of the star system where your fleet carrier is located
 
-  - *{TXT:EDDI carrier location systemname}*  - The name of the star system where your fleet carrier is located
+  - *{TXT:EDDI carrier location systemname}* - The name of the star system where your fleet carrier is located
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

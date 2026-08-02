@@ -5,47 +5,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module}*  - The module (object) being transferred
 
-  - *{event.module.ammoinclip}* 
+  - *{event.module.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.module.ammoinhopper}* 
+  - *{event.module.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.module.class}* 
+  - *{event.module.class}*  - numeric class of the module
 
-  - *{event.module.clipcapacity}* 
+  - *{event.module.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.module.enabled}* 
+  - *{event.module.enabled}*  - whether the module is enabled
 
-  - *{event.module.engineerlevel}* 
+  - *{event.module.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.module.engineerquality}* 
+  - *{event.module.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.module.grade}* 
+  - *{event.module.grade}*  - letter grade of the module
 
-  - *{event.module.health}* 
+  - *{event.module.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.module.hoppercapacity}* 
+  - *{event.module.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.module.hot}* 
+  - *{event.module.hot}*  - whether the module is legally 'hot'
 
-  - *{event.module.invariantName}* 
+  - *{event.module.invariantName}*  - The invariant English name.
 
-  - *{event.module.modification}* 
+  - *{event.module.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.module.modified}* 
+  - *{event.module.modification}*  - the localized name of the engineering modification
 
-  - *{event.module.mount}* 
+  - *{event.module.modified}*  - whether the module has been modified
 
-  - *{event.module.name}* 
+  - *{event.module.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.module.position}* 
+  - *{event.module.name}*  - The localized name.
 
-  - *{event.module.power}* 
+  - *{event.module.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.module.price}* 
+  - *{event.module.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.module.priority}* 
+  - *{event.module.price}*  - the price paid for the module, in credits
 
-  - *{event.module.value}* 
+  - *{event.module.priority}*  - the power priority of the module
+
+  - *{event.module.value}*  - base value of the module, in credits
 
   - *{event.ship}*  - The ship you were in when you requested the transfer
 
@@ -65,59 +67,61 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI module arrived module ammoinclip}* 
+  - *{INT:EDDI module arrived module ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module arrived module ammoinhopper}* 
+  - *{INT:EDDI module arrived module ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module arrived module class}* 
+  - *{INT:EDDI module arrived module class}* - numeric class of the module
 
-  - *{INT:EDDI module arrived module clipcapacity}* 
+  - *{INT:EDDI module arrived module clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI module arrived module enabled}* 
+  - *{BOOL:EDDI module arrived module enabled}* - whether the module is enabled
 
-  - *{INT:EDDI module arrived module engineerlevel}* 
+  - *{INT:EDDI module arrived module engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI module arrived module engineerquality}* 
+  - *{DEC:EDDI module arrived module engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI module arrived module grade}* 
+  - *{TXT:EDDI module arrived module grade}* - letter grade of the module
 
-  - *{DEC:EDDI module arrived module health}* 
+  - *{DEC:EDDI module arrived module health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI module arrived module hoppercapacity}* 
+  - *{INT:EDDI module arrived module hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI module arrived module hot}* 
+  - *{BOOL:EDDI module arrived module hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module arrived module invariant name}* 
+  - *{TXT:EDDI module arrived module invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI module arrived module modification}* 
+  - *{DEC:EDDI module arrived module merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI module arrived module modified}* 
+  - *{TXT:EDDI module arrived module modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI module arrived module mount}* 
+  - *{BOOL:EDDI module arrived module modified}* - whether the module has been modified
 
-  - *{TXT:EDDI module arrived module name}* 
+  - *{TXT:EDDI module arrived module mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI module arrived module position}* 
+  - *{TXT:EDDI module arrived module name}* - The localized name.
 
-  - *{DEC:EDDI module arrived module power}* 
+  - *{INT:EDDI module arrived module position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI module arrived module price}* 
+  - *{DEC:EDDI module arrived module power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI module arrived module priority}* 
+  - *{DEC:EDDI module arrived module price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI module arrived module value}* 
+  - *{INT:EDDI module arrived module priority}* - the power priority of the module
 
-  - *{TXT:EDDI module arrived ship}*  - The ship you were in when you requested the transfer
+  - *{DEC:EDDI module arrived module value}* - base value of the module, in credits
 
-  - *{INT:EDDI module arrived shipid}*  - The ID of the ship you were in when you requested the transfer
+  - *{TXT:EDDI module arrived ship}* - The ship you were in when you requested the transfer
 
-  - *{TXT:EDDI module arrived station}*  - The station at which the module shall arrive
+  - *{INT:EDDI module arrived shipid}* - The ID of the ship you were in when you requested the transfer
 
-  - *{TXT:EDDI module arrived system}*  - The system at which the module shall arrive
+  - *{TXT:EDDI module arrived station}* - The station at which the module shall arrive
 
-  - *{DEC:EDDI module arrived transfercost}*  - The cost for the module transfer
+  - *{TXT:EDDI module arrived system}* - The system at which the module shall arrive
 
-  - *{DEC:EDDI module arrived transfertime}*  - The time elapsed during the transfer (in seconds)
+  - *{DEC:EDDI module arrived transfercost}* - The cost for the module transfer
+
+  - *{DEC:EDDI module arrived transfertime}* - The time elapsed during the transfer (in seconds)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -18,29 +18,29 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
   - *{event.conflicts}*  - A list of conflict objects describing any conflicts between factions in the system, if any
 
-  - *{event.conflicts[\<index\>].conflictdays}* 
+  - *{event.conflicts[\<index\>].conflictdays}*  - the number of days that the conflict has been ongoing
 
-  - *{event.conflicts[\<index\>].faction1}* 
+  - *{event.conflicts[\<index\>].faction1}*  - the name of the first faction in the conflict
 
-  - *{event.conflicts[\<index\>].faction1dayswon}* 
+  - *{event.conflicts[\<index\>].faction1dayswon}*  - the number of days that the first faction has won
 
-  - *{event.conflicts[\<index\>].faction2}* 
+  - *{event.conflicts[\<index\>].faction2}*  - the name of the second faction in the conflict
 
-  - *{event.conflicts[\<index\>].faction2dayswon}* 
+  - *{event.conflicts[\<index\>].faction2dayswon}*  - the number of days that the second faction has won
 
-  - *{event.conflicts[\<index\>].margin}* 
+  - *{event.conflicts[\<index\>].margin}*  - the difference between the number of days won by one faction vs. the other
 
-  - *{event.conflicts[\<index\>].stake}* 
+  - *{event.conflicts[\<index\>].stake}*  - the system asset at stake in the conflict (if any)
 
-  - *{event.conflicts[\<index\>].state}* 
+  - *{event.conflicts[\<index\>].state}*  - the faction state of the factions in conflict (e.g. war, civil war, or election)
 
-  - *{event.conflicts[\<index\>].status}* 
+  - *{event.conflicts[\<index\>].status}*  - the status of the conflict
 
   - *{event.contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
@@ -48,9 +48,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.contestingpowers[\<index\>]}* 
 
-  - *{event.ContestingPowers[\<index\>].invariantName}* 
+  - *{event.ContestingPowers[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.ContestingPowers[\<index\>].name}* 
+  - *{event.ContestingPowers[\<index\>].name}*  - The localized name.
 
   - *{event.economy}*  - The economy of the system into which the carrier has jumped, if any
 
@@ -62,17 +62,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions[\<index\>].Allegiance}*  - The allegiance of the faction, if known, as an object
 
-  - *{event.factions[\<index\>].Allegiance.invariantName}* 
+  - *{event.factions[\<index\>].Allegiance.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].Allegiance.name}* 
+  - *{event.factions[\<index\>].Allegiance.name}*  - The localized name.
 
   - *{event.factions[\<index\>].government}*  - The localized government of the faction, if known
 
   - *{event.factions[\<index\>].Government}*  - The government of the faction, if known, as an object
 
-  - *{event.factions[\<index\>].Government.invariantName}* 
+  - *{event.factions[\<index\>].Government.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].Government.name}* 
+  - *{event.factions[\<index\>].Government.name}*  - The localized name.
 
   - *{event.factions[\<index\>].myreputation}*  - Your reputation with the faction, out of 100%
 
@@ -82,45 +82,45 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.factions[\<index\>].presences[\<index\>].ActiveStates}*  - (For recently visited systems only) A list of FactionState objects
 
-  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].invariantName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].name}* 
+  - *{event.factions[\<index\>].presences[\<index\>].ActiveStates[\<index\>].name}*  - The localized name.
 
   - *{event.factions[\<index\>].presences[\<index\>].FactionState}*  - The faction's current dominant state in this system, as an object
 
-  - *{event.factions[\<index\>].presences[\<index\>].FactionState.invariantName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].FactionState.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].FactionState.name}* 
+  - *{event.factions[\<index\>].presences[\<index\>].FactionState.name}*  - The localized name.
 
   - *{event.factions[\<index\>].presences[\<index\>].happiness}*  - (For recently visited systems only) The current localized happiness level of the faction within the system
 
   - *{event.factions[\<index\>].presences[\<index\>].Happiness}*  - (For recently visited systems only) The current happiness level of the faction within the system, as an object
 
-  - *{event.factions[\<index\>].presences[\<index\>].Happiness.invariantName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].Happiness.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].Happiness.name}* 
+  - *{event.factions[\<index\>].presences[\<index\>].Happiness.name}*  - The localized name.
 
   - *{event.factions[\<index\>].presences[\<index\>].influence}*  - The faction's influence level within the system, as a percentage
 
   - *{event.factions[\<index\>].presences[\<index\>].PendingStates}*  - (For recently visited systems only) A list of pending FactionState objects and trend values
 
-  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState}* 
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState}*  - The faction state being tracked.
 
-  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.invariantName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.name}* 
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].factionState.name}*  - The localized name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].trend}* 
+  - *{event.factions[\<index\>].presences[\<index\>].PendingStates[\<index\>].trend}*  - The recent trend for the faction state.
 
   - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates}*  - (For recently visited systems only) A list of recent prior FactionState objects and trend values
 
-  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState}* 
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState}*  - The faction state being tracked.
 
-  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.invariantName}* 
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.invariantName}*  - The invariant English name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.name}* 
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].factionState.name}*  - The localized name.
 
-  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].trend}* 
+  - *{event.factions[\<index\>].presences[\<index\>].RecoveringStates[\<index\>].trend}*  - The recent trend for the faction state.
 
   - *{event.factions[\<index\>].presences[\<index\>].squadronhomesystem}*  - (For recently visited systems only) True if the faction is the pilot's current squadron faction
 
@@ -162,9 +162,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.nearbypowers[\<index\>]}* 
 
-  - *{event.NearbyPowers[\<index\>].invariantName}* 
+  - *{event.NearbyPowers[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.NearbyPowers[\<index\>].name}* 
+  - *{event.NearbyPowers[\<index\>].name}*  - The localized name.
 
   - *{event.population}*  - The population of the system into which the carrier has jumped, if any
 
@@ -172,9 +172,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Power}*  - The powerplay power controlling the star system, if any, as an object.
 
-  - *{event.Power.invariantName}* 
+  - *{event.Power.invariantName}*  - The invariant English name.
 
-  - *{event.Power.name}* 
+  - *{event.Power.name}*  - The localized name.
 
   - *{event.powerAcquisitionProgress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
 
@@ -186,9 +186,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.PowerState}*  - The state of powerplay efforts within the star system, as an object
 
-  - *{event.PowerState.invariantName}* 
+  - *{event.PowerState.invariantName}*  - The invariant English name.
 
-  - *{event.PowerState.name}* 
+  - *{event.PowerState.name}*  - The localized name.
 
   - *{event.powerUnderminingControlPoints}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
 
@@ -212,15 +212,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.ThargoidWar.CurrentState}*  - The current phase of the Thargoid war, as a localizable object.
 
-  - *{event.ThargoidWar.CurrentState.invariantName}* 
+  - *{event.ThargoidWar.CurrentState.invariantName}*  - The invariant English name.
 
-  - *{event.ThargoidWar.CurrentState.name}* 
+  - *{event.ThargoidWar.CurrentState.name}*  - The localized name.
 
   - *{event.ThargoidWar.FailureState}*  - The next phase of the Thargoid war, if success is not achieved, as a localizable object.
 
-  - *{event.ThargoidWar.FailureState.invariantName}* 
+  - *{event.ThargoidWar.FailureState.invariantName}*  - The invariant English name.
 
-  - *{event.ThargoidWar.FailureState.name}* 
+  - *{event.ThargoidWar.FailureState.name}*  - The localized name.
 
   - *{event.ThargoidWar.progress}*  - Percent progress in achieving a success state in the current phase of the Thargoid war. Progress can decrease if success is not reached before the weekly 'tick'.
 
@@ -232,9 +232,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.ThargoidWar.SuccessState}*  - The next phase of the Thargoid war, if success is achieved, as a localizable object.
 
-  - *{event.ThargoidWar.SuccessState.invariantName}* 
+  - *{event.ThargoidWar.SuccessState.invariantName}*  - The invariant English name.
 
-  - *{event.ThargoidWar.SuccessState.name}* 
+  - *{event.ThargoidWar.SuccessState.name}*  - The localized name.
 
   - *{event.x}*  - The X co-ordinate of the system into which the carrier has jumped
 
@@ -248,209 +248,209 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI carrier jumped body id}*  - The numeric ID of the body nearest body to the carrier, if any
+  - *{DEC:EDDI carrier jumped body id}* - The numeric ID of the body nearest body to the carrier, if any
 
-  - *{TXT:EDDI carrier jumped bodyname}*  - The nearest body to the carrier, if any
+  - *{TXT:EDDI carrier jumped bodyname}* - The nearest body to the carrier, if any
 
-  - *{TXT:EDDI carrier jumped bodytype}*  - The type of the body nearest to the carrier, if any
+  - *{TXT:EDDI carrier jumped bodytype}* - The type of the body nearest to the carrier, if any
 
-  - *{DEC:EDDI carrier jumped carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier jumped carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier jumped carrier type invariant name}* 
+  - *{TXT:EDDI carrier jumped carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped carrier type name}* 
+  - *{TXT:EDDI carrier jumped carrier type name}* - The localized name.
 
-  - *{TXT:EDDI carrier jumped carriername}*  - The name of the carrier
+  - *{TXT:EDDI carrier jumped carriername}* - The name of the carrier
 
-  - *{INT:EDDI carrier jumped conflicts}*  - A list of conflict objects describing any conflicts between factions in the system, if any
+  - *{INT:EDDI carrier jumped conflicts}* - A list of conflict objects describing any conflicts between factions in the system, if any
 
-  - *{INT:EDDI carrier jumped conflicts \<index\> conflictdays}* 
+  - *{INT:EDDI carrier jumped conflicts \<index\> conflictdays}* - the number of days that the conflict has been ongoing
 
-  - *{TXT:EDDI carrier jumped conflicts \<index\> faction1}* 
+  - *{TXT:EDDI carrier jumped conflicts \<index\> faction1}* - the name of the first faction in the conflict
 
-  - *{INT:EDDI carrier jumped conflicts \<index\> faction1dayswon}* 
+  - *{INT:EDDI carrier jumped conflicts \<index\> faction1dayswon}* - the number of days that the first faction has won
 
-  - *{TXT:EDDI carrier jumped conflicts \<index\> faction2}* 
+  - *{TXT:EDDI carrier jumped conflicts \<index\> faction2}* - the name of the second faction in the conflict
 
-  - *{INT:EDDI carrier jumped conflicts \<index\> faction2dayswon}* 
+  - *{INT:EDDI carrier jumped conflicts \<index\> faction2dayswon}* - the number of days that the second faction has won
 
-  - *{INT:EDDI carrier jumped conflicts \<index\> margin}* 
+  - *{INT:EDDI carrier jumped conflicts \<index\> margin}* - the difference between the number of days won by one faction vs. the other
 
-  - *{TXT:EDDI carrier jumped conflicts \<index\> stake}* 
+  - *{TXT:EDDI carrier jumped conflicts \<index\> stake}* - the system asset at stake in the conflict (if any)
 
-  - *{TXT:EDDI carrier jumped conflicts \<index\> state}* 
+  - *{TXT:EDDI carrier jumped conflicts \<index\> state}* - the faction state of the factions in conflict (e.g. war, civil war, or election)
 
-  - *{TXT:EDDI carrier jumped conflicts \<index\> status}* 
+  - *{TXT:EDDI carrier jumped conflicts \<index\> status}* - the status of the conflict
 
-  - *{INT:EDDI carrier jumped contesting powers}*  - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
+  - *{INT:EDDI carrier jumped contesting powers}* - Powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, as objects, in descending order
 
-  - *{TXT:EDDI carrier jumped contesting powers \<index\> invariant name}* 
+  - *{TXT:EDDI carrier jumped contesting powers \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped contesting powers \<index\> name}* 
+  - *{TXT:EDDI carrier jumped contesting powers \<index\> name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped contestingpowers}*  - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
+  - *{INT:EDDI carrier jumped contestingpowers}* - The localized names of powerplay powers with at least 30% progress towards acquiring control of an uncontrolled star system, if any, in descending order
 
-  - *{TXT:EDDI carrier jumped contestingpowers \<index\>}* 
+  - *{TXT:EDDI carrier jumped contestingpowers \<index\>}*
 
-  - *{TXT:EDDI carrier jumped economy}*  - The economy of the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped economy}* - The economy of the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped economy2}*  - The secondary economy of the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped economy2}* - The secondary economy of the system into which the carrier has jumped, if any
 
-  - *{INT:EDDI carrier jumped factions}*  - A list of faction objects describing the factions in the system, if any
+  - *{INT:EDDI carrier jumped factions}* - A list of faction objects describing the factions in the system, if any
 
-  - *{TXT:EDDI carrier jumped factions \<index\> allegiance}*  - The localized allegiance of the faction, if known
+  - *{TXT:EDDI carrier jumped factions \<index\> allegiance}* - The localized allegiance of the faction, if known
 
-  - *{TXT:EDDI carrier jumped factions \<index\> allegiance invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> allegiance invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> allegiance name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> allegiance name}* - The localized name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> government}*  - The localized government of the faction, if known
+  - *{TXT:EDDI carrier jumped factions \<index\> government}* - The localized government of the faction, if known
 
-  - *{TXT:EDDI carrier jumped factions \<index\> government invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> government invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> government name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> government name}* - The localized name.
 
-  - *{DEC:EDDI carrier jumped factions \<index\> myreputation}*  - Your reputation with the faction, out of 100%
+  - *{DEC:EDDI carrier jumped factions \<index\> myreputation}* - Your reputation with the faction, out of 100%
 
-  - *{TXT:EDDI carrier jumped factions \<index\> name}*  - The name of the faction
+  - *{TXT:EDDI carrier jumped factions \<index\> name}* - The name of the faction
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences}*  - A list of FactionPresence objects. Unless called from the *FactionDetails()* function, only details from the current system will be included here
+  - *{INT:EDDI carrier jumped factions \<index\> presences}* - A list of FactionPresence objects. Unless called from the *FactionDetails()* function, only details from the current system will be included here
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> active states}*  - (For recently visited systems only) A list of FactionState objects
+  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> active states}* - (For recently visited systems only) A list of FactionState objects
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> active states \<index\> invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> active states \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> active states \<index\> name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> active states \<index\> name}* - The localized name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> faction state invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> faction state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> faction state name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> faction state name}* - The localized name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness}*  - (For recently visited systems only) The current localized happiness level of the faction within the system
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness}* - (For recently visited systems only) The current localized happiness level of the faction within the system
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> happiness name}* - The localized name.
 
-  - *{DEC:EDDI carrier jumped factions \<index\> presences \<index\> influence}*  - The faction's influence level within the system, as a percentage
+  - *{DEC:EDDI carrier jumped factions \<index\> presences \<index\> influence}* - The faction's influence level within the system, as a percentage
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> pending states}*  - (For recently visited systems only) A list of pending FactionState objects and trend values
+  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> pending states}* - (For recently visited systems only) A list of pending FactionState objects and trend values
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> faction state invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> faction state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> faction state name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> faction state name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> trend}* 
+  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> pending states \<index\> trend}* - The recent trend for the faction state.
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states}*  - (For recently visited systems only) A list of recent prior FactionState objects and trend values
+  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states}* - (For recently visited systems only) A list of recent prior FactionState objects and trend values
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> faction state invariant name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> faction state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> faction state name}* 
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> faction state name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> trend}* 
+  - *{INT:EDDI carrier jumped factions \<index\> presences \<index\> recovering states \<index\> trend}* - The recent trend for the faction state.
 
-  - *{BOOL:EDDI carrier jumped factions \<index\> presences \<index\> squadronhomesystem}*  - (For recently visited systems only) True if the faction is the pilot's current squadron faction
+  - *{BOOL:EDDI carrier jumped factions \<index\> presences \<index\> squadronhomesystem}* - (For recently visited systems only) True if the faction is the pilot's current squadron faction
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> state}*  - The faction's current (localized) dominant state in this system
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> state}* - The faction's current (localized) dominant state in this system
 
-  - *{DEC:EDDI carrier jumped factions \<index\> presences \<index\> system address}*  - The unique 64 bit system address where this faction has a presence
+  - *{DEC:EDDI carrier jumped factions \<index\> presences \<index\> system address}* - The unique 64 bit system address where this faction has a presence
 
-  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> system name}*  - The system name where this faction hasa presence
+  - *{TXT:EDDI carrier jumped factions \<index\> presences \<index\> system name}* - The system name where this faction hasa presence
 
-  - *{BOOL:EDDI carrier jumped factions \<index\> squadronfaction}*  - True if the faction is the pilot's current squadron faction
+  - *{BOOL:EDDI carrier jumped factions \<index\> squadronfaction}* - True if the faction is the pilot's current squadron faction
 
-  - *{INT:EDDI carrier jumped id64 boxel id}*  - The numeric boxel ID.
+  - *{INT:EDDI carrier jumped id64 boxel id}* - The numeric boxel ID.
 
-  - *{INT:EDDI carrier jumped id64 boxel width ly}*  - Boxel width in light years.
+  - *{INT:EDDI carrier jumped id64 boxel width ly}* - Boxel width in light years.
 
-  - *{INT:EDDI carrier jumped id64 boxel x}*  - Boxel X coordinate.
+  - *{INT:EDDI carrier jumped id64 boxel x}* - Boxel X coordinate.
 
-  - *{INT:EDDI carrier jumped id64 boxel y}*  - Boxel Y coordinate.
+  - *{INT:EDDI carrier jumped id64 boxel y}* - Boxel Y coordinate.
 
-  - *{INT:EDDI carrier jumped id64 boxel z}*  - Boxel Z coordinate.
+  - *{INT:EDDI carrier jumped id64 boxel z}* - Boxel Z coordinate.
 
-  - *{TXT:EDDI carrier jumped id64 mass code}*  - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
+  - *{TXT:EDDI carrier jumped id64 mass code}* - The mass code for the star system (ranging from 'H' to 'A' with 'H' tending to contain high mass star systems and 'A' tending to contain low mass systems).
 
-  - *{INT:EDDI carrier jumped id64 region id}*  - The stellar numeric region ID.
+  - *{INT:EDDI carrier jumped id64 region id}* - The stellar numeric region ID.
 
-  - *{TXT:EDDI carrier jumped id64 region name}*  - The stellar region name.
+  - *{TXT:EDDI carrier jumped id64 region name}* - The stellar region name.
 
-  - *{INT:EDDI carrier jumped id64 size class}*  - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
+  - *{INT:EDDI carrier jumped id64 size class}* - The integer equivalent of the mass code for the star system (ranging from 0 to 7 with 0 tending to contain high mass star systems and 7 tending to contain low mass systems).
 
-  - *{INT:EDDI carrier jumped nearby powers}*  - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
+  - *{INT:EDDI carrier jumped nearby powers}* - Powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any, as objects
 
-  - *{TXT:EDDI carrier jumped nearby powers \<index\> invariant name}* 
+  - *{TXT:EDDI carrier jumped nearby powers \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped nearby powers \<index\> name}* 
+  - *{TXT:EDDI carrier jumped nearby powers \<index\> name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped nearbypowers}*  - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
+  - *{INT:EDDI carrier jumped nearbypowers}* - The localized names of powerplay powers having star systems with acquisition radii which overlap the star system, less the controlling power, if any
 
-  - *{TXT:EDDI carrier jumped nearbypowers \<index\>}* 
+  - *{TXT:EDDI carrier jumped nearbypowers \<index\>}*
 
-  - *{DEC:EDDI carrier jumped population}*  - The population of the system into which the carrier has jumped, if any
+  - *{DEC:EDDI carrier jumped population}* - The population of the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped power}*  - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
+  - *{TXT:EDDI carrier jumped power}* - The localized powerplay power controlling the star system, if any.  If the star system is `Unoccupied` or `Contested` then this will be empty.
 
-  - *{INT:EDDI carrier jumped power acquisition progress}*  - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
+  - *{INT:EDDI carrier jumped power acquisition progress}* - The progress of nearby powerplay powers towards obtaining control of the star system, as a list of objects with keys Power (as an object) and progress (as a percent)
 
-  - *{DEC:EDDI carrier jumped power control progress}*  - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
+  - *{DEC:EDDI carrier jumped power control progress}* - The percent progress of the controlling power, if any, in consolidating control over the star system. Values below 0% indicate a reduction in the control level at the end of the cycle while values above 100% indicate an increase in the control level at the end of the cycle (if the current control state is less than 'Stronghold')
 
-  - *{TXT:EDDI carrier jumped power invariant name}* 
+  - *{TXT:EDDI carrier jumped power invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped power name}* 
+  - *{TXT:EDDI carrier jumped power name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped power reinforcement control points}*  - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
+  - *{INT:EDDI carrier jumped power reinforcement control points}* - The control points accumulated by the controlling power via powerplay reinforcement activities during the current cycle
 
-  - *{TXT:EDDI carrier jumped power state invariant name}* 
+  - *{TXT:EDDI carrier jumped power state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped power state name}* 
+  - *{TXT:EDDI carrier jumped power state name}* - The localized name.
 
-  - *{INT:EDDI carrier jumped power undermining control points}*  - The control points lost by the controlling power via powerplay undermining activities during the current cycle
+  - *{INT:EDDI carrier jumped power undermining control points}* - The control points lost by the controlling power via powerplay undermining activities during the current cycle
 
-  - *{TXT:EDDI carrier jumped powerstate}*  - The localized state of powerplay efforts within the star system
+  - *{TXT:EDDI carrier jumped powerstate}* - The localized state of powerplay efforts within the star system
 
-  - *{TXT:EDDI carrier jumped security}*  - The security of the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped security}* - The security of the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped shortname}*  - The short name of the nearest body, if any
+  - *{TXT:EDDI carrier jumped shortname}* - The short name of the nearest body, if any
 
-  - *{DEC:EDDI carrier jumped system address}*  - The numeric system address of the system into which the carrier has jumped
+  - *{DEC:EDDI carrier jumped system address}* - The numeric system address of the system into which the carrier has jumped
 
-  - *{TXT:EDDI carrier jumped systemallegiance}*  - The allegiance of the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped systemallegiance}* - The allegiance of the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped systemfaction}*  - The faction controlling the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped systemfaction}* - The faction controlling the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped systemgovernment}*  - The government of the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped systemgovernment}* - The government of the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped systemname}*  - The name of the system into which the carrier has jumped
+  - *{TXT:EDDI carrier jumped systemname}* - The name of the system into which the carrier has jumped
 
-  - *{TXT:EDDI carrier jumped systemstate}*  - The state of the faction controlling the system into which the carrier has jumped, if any
+  - *{TXT:EDDI carrier jumped systemstate}* - The state of the faction controlling the system into which the carrier has jumped, if any
 
-  - *{TXT:EDDI carrier jumped thargoid war current state invariant name}* 
+  - *{TXT:EDDI carrier jumped thargoid war current state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped thargoid war current state name}* 
+  - *{TXT:EDDI carrier jumped thargoid war current state name}* - The localized name.
 
-  - *{TXT:EDDI carrier jumped thargoid war failure state invariant name}* 
+  - *{TXT:EDDI carrier jumped thargoid war failure state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped thargoid war failure state name}* 
+  - *{TXT:EDDI carrier jumped thargoid war failure state name}* - The localized name.
 
-  - *{DEC:EDDI carrier jumped thargoid war progress}*  - Percent progress in achieving a success state in the current phase of the Thargoid war. Progress can decrease if success is not reached before the weekly 'tick'.
+  - *{DEC:EDDI carrier jumped thargoid war progress}* - Percent progress in achieving a success state in the current phase of the Thargoid war. Progress can decrease if success is not reached before the weekly 'tick'.
 
-  - *{INT:EDDI carrier jumped thargoid war remaining days}*  - The number of remaining days in the current phase of the Thargoid war.
+  - *{INT:EDDI carrier jumped thargoid war remaining days}* - The number of remaining days in the current phase of the Thargoid war.
 
-  - *{INT:EDDI carrier jumped thargoid war remaining ports}*  - The number of ports which have not yet fallen into Thargoid control.
+  - *{INT:EDDI carrier jumped thargoid war remaining ports}* - The number of ports which have not yet fallen into Thargoid control.
 
-  - *{BOOL:EDDI carrier jumped thargoid war succeeded}*  - True if commanders have achieved a success state in the current phase of the Thargoid war.
+  - *{BOOL:EDDI carrier jumped thargoid war succeeded}* - True if commanders have achieved a success state in the current phase of the Thargoid war.
 
-  - *{TXT:EDDI carrier jumped thargoid war success state invariant name}* 
+  - *{TXT:EDDI carrier jumped thargoid war success state invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier jumped thargoid war success state name}* 
+  - *{TXT:EDDI carrier jumped thargoid war success state name}* - The localized name.
 
-  - *{DEC:EDDI carrier jumped x}*  - The X co-ordinate of the system into which the carrier has jumped
+  - *{DEC:EDDI carrier jumped x}* - The X co-ordinate of the system into which the carrier has jumped
 
-  - *{DEC:EDDI carrier jumped y}*  - The Y co-ordinate of the system into which the carrier has jumped
+  - *{DEC:EDDI carrier jumped y}* - The Y co-ordinate of the system into which the carrier has jumped
 
-  - *{DEC:EDDI carrier jumped z}*  - The Z co-ordinate of the system into which the carrier has jumped
+  - *{DEC:EDDI carrier jumped z}* - The Z co-ordinate of the system into which the carrier has jumped
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -28,21 +28,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI bounty awarded faction}*  - The name of the faction whose asset you destroyed
+  - *{TXT:EDDI bounty awarded faction}* - The name of the faction whose asset you destroyed
 
-  - *{TXT:EDDI bounty awarded pilot}*  - The pilot of the asset you destroyed (if applicable)
+  - *{TXT:EDDI bounty awarded pilot}* - The pilot of the asset you destroyed (if applicable)
 
-  - *{DEC:EDDI bounty awarded reward}*  - The total number of credits obtained for destroying the asset
+  - *{DEC:EDDI bounty awarded reward}* - The total number of credits obtained for destroying the asset
 
-  - *{INT:EDDI bounty awarded rewards}*  - The rewards obtained for destroying the asset
+  - *{INT:EDDI bounty awarded rewards}* - The rewards obtained for destroying the asset
 
-  - *{DEC:EDDI bounty awarded rewards \<index\> amount}* 
+  - *{DEC:EDDI bounty awarded rewards \<index\> amount}*
 
-  - *{TXT:EDDI bounty awarded rewards \<index\> faction}* 
+  - *{TXT:EDDI bounty awarded rewards \<index\> faction}*
 
-  - *{BOOL:EDDI bounty awarded shared}*  - True if the rewards have been shared with wing-mates
+  - *{BOOL:EDDI bounty awarded shared}* - True if the rewards have been shared with wing-mates
 
-  - *{TXT:EDDI bounty awarded target}*  - The name of the asset you destroyed (if applicable)
+  - *{TXT:EDDI bounty awarded target}* - The name of the asset you destroyed (if applicable)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

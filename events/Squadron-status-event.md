@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI squadr
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI squadron status}*  - The squadron status (`applied`, `created`, `disbanded`, `invited`, `joined`, `kicked`, `left`)
+  - *{TXT:EDDI squadron status}* - The squadron status (`applied`, `created`, `disbanded`, `invited`, `joined`, `kicked`, `left`)
 
-  - *{TXT:EDDI squadron status name}*  - The squadron name
+  - *{TXT:EDDI squadron status name}* - The squadron name
 
-  - *{INT:EDDI squadron status squadron id}*  - The squadron's numeric ID
+  - *{INT:EDDI squadron status squadron id}* - The squadron's numeric ID
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI bounty
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI bounty paid allbounties}*  - Whether this payment covers all current bounties (true or false)
+  - *{BOOL:EDDI bounty paid allbounties}* - Whether this payment covers all current bounties (true or false)
 
-  - *{DEC:EDDI bounty paid amount}*  - The amount of the bounty paid
+  - *{DEC:EDDI bounty paid amount}* - The amount of the bounty paid
 
-  - *{DEC:EDDI bounty paid brokerpercentage}*  - Broker percentage (if paid via a Broker)
+  - *{DEC:EDDI bounty paid brokerpercentage}* - Broker percentage (if paid via a Broker)
 
-  - *{TXT:EDDI bounty paid faction}*  - The faction to which the bounty was paid
+  - *{TXT:EDDI bounty paid faction}* - The faction to which the bounty was paid
 
-  - *{INT:EDDI bounty paid shipid}*  - The ship id of the ship associated with the fine (if any)
+  - *{INT:EDDI bounty paid shipid}* - The ship id of the ship associated with the fine (if any)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

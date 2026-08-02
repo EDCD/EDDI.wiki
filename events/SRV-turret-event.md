@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI srv tu
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI srv turret deployed}*  - A boolean value. True if the turret is being deployed and false if it is being retracted
+  - *{BOOL:EDDI srv turret deployed}* - A boolean value. True if the turret is being deployed and false if it is being retracted
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

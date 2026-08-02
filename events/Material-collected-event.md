@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI material collected amount}*  - The amount of the collected material
+  - *{INT:EDDI material collected amount}* - The amount of the collected material
 
-  - *{TXT:EDDI material collected name}*  - The name of the collected material
+  - *{TXT:EDDI material collected name}* - The name of the collected material
 
-  - *{INT:EDDI material collected total}*  - The total amount of the collected material in your inventory
+  - *{INT:EDDI material collected total}* - The total amount of the collected material in your inventory
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

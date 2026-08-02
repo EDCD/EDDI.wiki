@@ -34,7 +34,7 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission.amount}*  - The amount of the commodity or micro-resource required to complete the mission.
 
-  - *{event.Mission.cargodepot}* 
+  - *{event.Mission.cargodepot}*  - true if the mission delivers to a cargo depot
 
   - *{event.Mission.collected}*  - The quantity of mission cargo which has been collected at a cargo depot
 
@@ -44,45 +44,63 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission.CommodityDefinition.avgprice}*  - The latest known average market price for the commodity
 
-  - *{event.Mission.CommodityDefinition.Category}* 
+  - *{event.Mission.CommodityDefinition.category}*  - the category of the commodity (e.g. Foods, Machinery, Technology)
 
-  - *{event.Mission.CommodityDefinition.Category.invariantName}* 
+  - *{event.Mission.CommodityDefinition.Category}*  - the category of the commodity, as an object
 
-  - *{event.Mission.CommodityDefinition.Category.name}* 
+  - *{event.Mission.CommodityDefinition.Category.invariantName}*  - The invariant English name.
+
+  - *{event.Mission.CommodityDefinition.Category.name}*  - The localized name.
 
   - *{event.Mission.CommodityDefinition.corrosive}*  - True if the commodity is known to be corrosive
 
-  - *{event.Mission.CommodityDefinition.invariantName}* 
+  - *{event.Mission.CommodityDefinition.invariantName}*  - The invariant English name.
 
-  - *{event.Mission.CommodityDefinition.name}* 
+  - *{event.Mission.CommodityDefinition.name}*  - The localized name.
 
   - *{event.Mission.CommodityDefinition.rare}*  - True if the commodity is a rare market commodity
 
-  - *{event.Mission.communal}* 
+  - *{event.Mission.communal}*  - true if the mission is a communnity goal
+
+  - *{event.Mission.communalContribution}*  - (for community goals) the amount contributed
+
+  - *{event.Mission.communalPercentileBand}*  - (for community goals) the percentile band for your current contributions
+
+  - *{event.Mission.communalTier}*  - (for community goals) the current award tier
 
   - *{event.Mission.delivered}*  - The quantity of mission cargo which has been delivered to a cargo depot
 
-  - *{event.Mission.destinationstation}* 
+  - *{event.Mission.destinationstation}*  - destination station of the mission (if applicable)
 
-  - *{event.Mission.destinationsystem}* 
+  - *{event.Mission.destinationsystem}*  - destination system of the mission (if applicable)
 
-  - *{event.Mission.destinationsystems}* 
+  - *{event.Mission.destinationsystems}*  - list of destination systems for missions with multiple destinations
 
-  - *{event.Mission.expiry}* 
+  - *{event.Mission.destinationsystems[\<index\>].systemAddress}*  - the unique numeric address of the star system
 
-  - *{event.Mission.expiryseconds}* 
+  - *{event.Mission.destinationsystems[\<index\>].systemName}*  - the name of the star system
 
-  - *{event.Mission.faction}* 
+  - *{event.Mission.destinationsystems[\<index\>].x}*  - the x-coordinate of the star system
 
-  - *{event.Mission.influence}* 
+  - *{event.Mission.destinationsystems[\<index\>].y}*  - the y-coordinate of the star system
 
-  - *{event.Mission.invariantTags}* 
+  - *{event.Mission.destinationsystems[\<index\>].z}*  - the z-coordinate of the star system
+
+  - *{event.Mission.expiry}*  - the date and time when the mission expires, as a DateTime object
+
+  - *{event.Mission.expiryseconds}*  - amount of seconds remaining before mission expiration
+
+  - *{event.Mission.faction}*  - the faction sponsoring the mission
+
+  - *{event.Mission.influence}*  - faction influence gained upon successful completion
+
+  - *{event.Mission.invariantTags}*  - invariant tags (altruism, delivery, massacre, etc) describing the mission, as a list
 
   - *{event.Mission.invariantTags[\<index\>]}* 
 
-  - *{event.Mission.legal}* 
+  - *{event.Mission.legal}*  - true if the mission is legal
 
-  - *{event.Mission.localisedname}* 
+  - *{event.Mission.localisedname}*  - localised name of the mission
 
   - *{event.Mission.microresource}*  - The localized name of the micro-resource required to complete the mission, as applicable
 
@@ -90,53 +108,53 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.Mission.MicroResourceDefinition.category}*  - The localized category name
 
-  - *{event.Mission.MicroResourceDefinition.invariantName}* 
+  - *{event.Mission.MicroResourceDefinition.invariantName}*  - The invariant English name.
 
-  - *{event.Mission.MicroResourceDefinition.name}* 
+  - *{event.Mission.MicroResourceDefinition.name}*  - The localized name.
 
-  - *{event.Mission.missionid}* 
+  - *{event.Mission.missionid}*  - the numeric ID of the mission
 
-  - *{event.Mission.name}* 
+  - *{event.Mission.name}*  - name of mission
 
-  - *{event.Mission.notes}*  - Notes you have recorded about the mission.
+  - *{event.Mission.notes}*  - notes you have recorded about the mission.
 
-  - *{event.Mission.originreturn}* 
+  - *{event.Mission.originreturn}*  - true if the commander must return to origin to complete the mission
 
-  - *{event.Mission.originstation}* 
+  - *{event.Mission.originstation}*  - the station in which the mission was accepted
 
-  - *{event.Mission.originsystem}* 
+  - *{event.Mission.originsystem}*  - the system in which the mission was accepted
 
-  - *{event.Mission.passengertype}* 
+  - *{event.Mission.passengertype}*  - localized type of passengers (celebrity, doctor, etc) in the mission (if applicable)
 
-  - *{event.Mission.passengervips}* 
+  - *{event.Mission.passengervips}*  - true if the passengers are VIPs
 
-  - *{event.Mission.passengerwanted}* 
+  - *{event.Mission.passengerwanted}*  - true if the passengers are wanted
 
-  - *{event.Mission.reputation}* 
+  - *{event.Mission.reputation}*  - faction reputation gained upon successful completion
 
   - *{event.Mission.reward}*  - Credits awarded upon successful completion
 
-  - *{event.Mission.shared}* 
+  - *{event.Mission.shared}*  - true if the mission is shared
 
   - *{event.Mission.sourcebody}*  - The body or station where the mission cargo has been found, as applicable
 
   - *{event.Mission.sourcesystem}*  - The system where the mission cargo has been found, as applicable
 
-  - *{event.Mission.status}* 
+  - *{event.Mission.status}*  - localized status (active, complete, failed) of the mission
 
-  - *{event.Mission.tags}* 
+  - *{event.Mission.tags}*  - localized tags (altruism, delivery, massacre, etc) describing the mission, as a list
 
   - *{event.Mission.tags[\<index\>]}* 
 
-  - *{event.Mission.target}* 
+  - *{event.Mission.target}*  - the target of the mission (if applicable)
 
-  - *{event.Mission.targetfaction}* 
+  - *{event.Mission.targetfaction}*  - name of the faction of the target of the mission (if applicable)
 
-  - *{event.Mission.targettype}* 
+  - *{event.Mission.targettype}*  - localized type of the target (civilian, pirate, etc) of the mission (if applicable)
 
   - *{event.Mission.type}*  - Obsolete: `type` has been deprecated in favor of tags
 
-  - *{event.Mission.wing}* 
+  - *{event.Mission.wing}*  - true if the mission allows wing-mates
 
   - *{event.missionid}*  - The ID of the mission
 
@@ -170,155 +188,173 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI mission accepted amount}*  - The amount of the commodity or micro-resource, passengers, or targets involved in the mission (if applicable)
+  - *{INT:EDDI mission accepted amount}* - The amount of the commodity or micro-resource, passengers, or targets involved in the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted commodity}*  - The commodity involved in the mission (if applicable)
+  - *{TXT:EDDI mission accepted commodity}* - The commodity involved in the mission (if applicable)
 
-  - *{BOOL:EDDI mission accepted communal}*  - True if the mission is a community goal
+  - *{BOOL:EDDI mission accepted communal}* - True if the mission is a community goal
 
-  - *{TXT:EDDI mission accepted destinationstation}*  - The destination station for the mission (if applicable)
+  - *{TXT:EDDI mission accepted destinationstation}* - The destination station for the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted destinationsystem}*  - The destination system for the mission (if applicable)
+  - *{TXT:EDDI mission accepted destinationsystem}* - The destination system for the mission (if applicable)
 
-  - *{DATE:EDDI mission accepted expiry}*  - The expiry date of the mission
+  - *{DATE:EDDI mission accepted expiry}* - The expiry date of the mission
 
-  - *{TXT:EDDI mission accepted faction}*  - The faction issuing the mission
+  - *{TXT:EDDI mission accepted faction}* - The faction issuing the mission
 
-  - *{TXT:EDDI mission accepted influence}*  - The increase in the faction's influence in the system gained when completing this mission, if any
+  - *{TXT:EDDI mission accepted influence}* - The increase in the faction's influence in the system gained when completing this mission, if any
 
-  - *{INT:EDDI mission accepted invariant tags}*  - An unlocalized list of mission tags / attributes
+  - *{INT:EDDI mission accepted invariant tags}* - An unlocalized list of mission tags / attributes
 
-  - *{TXT:EDDI mission accepted invariant tags \<index\>}* 
+  - *{TXT:EDDI mission accepted invariant tags \<index\>}*
 
-  - *{TXT:EDDI mission accepted localisedname}*  - The localised name of the mission
+  - *{TXT:EDDI mission accepted localisedname}* - The localised name of the mission
 
-  - *{TXT:EDDI mission accepted microresource}*  - The micro-resource (on foot item) involved in the mission (if applicable)
+  - *{TXT:EDDI mission accepted microresource}* - The micro-resource (on foot item) involved in the mission (if applicable)
 
-  - *{INT:EDDI mission accepted mission amount}*  - The amount of the commodity or micro-resource required to complete the mission.
+  - *{INT:EDDI mission accepted mission amount}* - The amount of the commodity or micro-resource required to complete the mission.
 
-  - *{BOOL:EDDI mission accepted mission cargodepot}* 
+  - *{BOOL:EDDI mission accepted mission cargodepot}* - true if the mission delivers to a cargo depot
 
-  - *{INT:EDDI mission accepted mission collected}*  - The quantity of mission cargo which has been collected at a cargo depot
+  - *{INT:EDDI mission accepted mission collected}* - The quantity of mission cargo which has been collected at a cargo depot
 
-  - *{TXT:EDDI mission accepted mission commodity}*  - The localized name of the commodity required to complete the mission, as applicable
+  - *{TXT:EDDI mission accepted mission commodity}* - The localized name of the commodity required to complete the mission, as applicable
 
-  - *{DEC:EDDI mission accepted mission commodity definition avgprice}*  - The latest known average market price for the commodity
+  - *{DEC:EDDI mission accepted mission commodity definition avgprice}* - The latest known average market price for the commodity
 
-  - *{TXT:EDDI mission accepted mission commodity definition category invariant name}* 
+  - *{TXT:EDDI mission accepted mission commodity definition category}* - the category of the commodity (e.g. Foods, Machinery, Technology)
 
-  - *{TXT:EDDI mission accepted mission commodity definition category name}* 
+  - *{TXT:EDDI mission accepted mission commodity definition category invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI mission accepted mission commodity definition corrosive}*  - True if the commodity is known to be corrosive
+  - *{TXT:EDDI mission accepted mission commodity definition category name}* - The localized name.
 
-  - *{TXT:EDDI mission accepted mission commodity definition invariant name}* 
+  - *{BOOL:EDDI mission accepted mission commodity definition corrosive}* - True if the commodity is known to be corrosive
 
-  - *{TXT:EDDI mission accepted mission commodity definition name}* 
+  - *{TXT:EDDI mission accepted mission commodity definition invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI mission accepted mission commodity definition rare}*  - True if the commodity is a rare market commodity
+  - *{TXT:EDDI mission accepted mission commodity definition name}* - The localized name.
 
-  - *{BOOL:EDDI mission accepted mission communal}* 
+  - *{BOOL:EDDI mission accepted mission commodity definition rare}* - True if the commodity is a rare market commodity
 
-  - *{INT:EDDI mission accepted mission delivered}*  - The quantity of mission cargo which has been delivered to a cargo depot
+  - *{BOOL:EDDI mission accepted mission communal}* - true if the mission is a communnity goal
 
-  - *{TXT:EDDI mission accepted mission destinationstation}* 
+  - *{DEC:EDDI mission accepted mission communal contribution}* - (for community goals) the amount contributed
 
-  - *{TXT:EDDI mission accepted mission destinationsystem}* 
+  - *{INT:EDDI mission accepted mission communal percentile band}* - (for community goals) the percentile band for your current contributions
 
-  - *{INT:EDDI mission accepted mission destinationsystems}* 
+  - *{INT:EDDI mission accepted mission communal tier}* - (for community goals) the current award tier
 
-  - *{DATE:EDDI mission accepted mission expiry}* 
+  - *{INT:EDDI mission accepted mission delivered}* - The quantity of mission cargo which has been delivered to a cargo depot
 
-  - *{DEC:EDDI mission accepted mission expiryseconds}* 
+  - *{TXT:EDDI mission accepted mission destinationstation}* - destination station of the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted mission faction}* 
+  - *{TXT:EDDI mission accepted mission destinationsystem}* - destination system of the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted mission influence}* 
+  - *{INT:EDDI mission accepted mission destinationsystems}* - list of destination systems for missions with multiple destinations
 
-  - *{INT:EDDI mission accepted mission invariant tags}* 
+  - *{DEC:EDDI mission accepted mission destinationsystems \<index\> system address}* - the unique numeric address of the star system
 
-  - *{TXT:EDDI mission accepted mission invariant tags \<index\>}* 
+  - *{TXT:EDDI mission accepted mission destinationsystems \<index\> system name}* - the name of the star system
 
-  - *{BOOL:EDDI mission accepted mission legal}* 
+  - *{DEC:EDDI mission accepted mission destinationsystems \<index\> x}* - the x-coordinate of the star system
 
-  - *{TXT:EDDI mission accepted mission localisedname}* 
+  - *{DEC:EDDI mission accepted mission destinationsystems \<index\> y}* - the y-coordinate of the star system
 
-  - *{TXT:EDDI mission accepted mission micro resource definition category}*  - The localized category name
+  - *{DEC:EDDI mission accepted mission destinationsystems \<index\> z}* - the z-coordinate of the star system
 
-  - *{TXT:EDDI mission accepted mission micro resource definition invariant name}* 
+  - *{DATE:EDDI mission accepted mission expiry}* - the date and time when the mission expires, as a DateTime object
 
-  - *{TXT:EDDI mission accepted mission micro resource definition name}* 
+  - *{DEC:EDDI mission accepted mission expiryseconds}* - amount of seconds remaining before mission expiration
 
-  - *{TXT:EDDI mission accepted mission microresource}*  - The localized name of the micro-resource required to complete the mission, as applicable
+  - *{TXT:EDDI mission accepted mission faction}* - the faction sponsoring the mission
 
-  - *{DEC:EDDI mission accepted mission missionid}* 
+  - *{TXT:EDDI mission accepted mission influence}* - faction influence gained upon successful completion
 
-  - *{TXT:EDDI mission accepted mission name}* 
+  - *{INT:EDDI mission accepted mission invariant tags}* - invariant tags (altruism, delivery, massacre, etc) describing the mission, as a list
 
-  - *{TXT:EDDI mission accepted mission notes}*  - Notes you have recorded about the mission.
+  - *{TXT:EDDI mission accepted mission invariant tags \<index\>}*
 
-  - *{BOOL:EDDI mission accepted mission originreturn}* 
+  - *{BOOL:EDDI mission accepted mission legal}* - true if the mission is legal
 
-  - *{TXT:EDDI mission accepted mission originstation}* 
+  - *{TXT:EDDI mission accepted mission localisedname}* - localised name of the mission
 
-  - *{TXT:EDDI mission accepted mission originsystem}* 
+  - *{TXT:EDDI mission accepted mission micro resource definition category}* - The localized category name
 
-  - *{TXT:EDDI mission accepted mission passengertype}* 
+  - *{TXT:EDDI mission accepted mission micro resource definition invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI mission accepted mission passengervips}* 
+  - *{TXT:EDDI mission accepted mission micro resource definition name}* - The localized name.
 
-  - *{BOOL:EDDI mission accepted mission passengerwanted}* 
+  - *{TXT:EDDI mission accepted mission microresource}* - The localized name of the micro-resource required to complete the mission, as applicable
 
-  - *{TXT:EDDI mission accepted mission reputation}* 
+  - *{DEC:EDDI mission accepted mission missionid}* - the numeric ID of the mission
 
-  - *{DEC:EDDI mission accepted mission reward}*  - Credits awarded upon successful completion
+  - *{TXT:EDDI mission accepted mission name}* - name of mission
 
-  - *{BOOL:EDDI mission accepted mission shared}* 
+  - *{TXT:EDDI mission accepted mission notes}* - notes you have recorded about the mission.
 
-  - *{TXT:EDDI mission accepted mission sourcebody}*  - The body or station where the mission cargo has been found, as applicable
+  - *{BOOL:EDDI mission accepted mission originreturn}* - true if the commander must return to origin to complete the mission
 
-  - *{TXT:EDDI mission accepted mission sourcesystem}*  - The system where the mission cargo has been found, as applicable
+  - *{TXT:EDDI mission accepted mission originstation}* - the station in which the mission was accepted
 
-  - *{TXT:EDDI mission accepted mission status}* 
+  - *{TXT:EDDI mission accepted mission originsystem}* - the system in which the mission was accepted
 
-  - *{INT:EDDI mission accepted mission tags}* 
+  - *{TXT:EDDI mission accepted mission passengertype}* - localized type of passengers (celebrity, doctor, etc) in the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted mission tags \<index\>}* 
+  - *{BOOL:EDDI mission accepted mission passengervips}* - true if the passengers are VIPs
 
-  - *{TXT:EDDI mission accepted mission target}* 
+  - *{BOOL:EDDI mission accepted mission passengerwanted}* - true if the passengers are wanted
 
-  - *{TXT:EDDI mission accepted mission targetfaction}* 
+  - *{TXT:EDDI mission accepted mission reputation}* - faction reputation gained upon successful completion
 
-  - *{TXT:EDDI mission accepted mission targettype}* 
+  - *{DEC:EDDI mission accepted mission reward}* - Credits awarded upon successful completion
 
-  - *{TXT:EDDI mission accepted mission type}*  - Obsolete: `type` has been deprecated in favor of tags
+  - *{BOOL:EDDI mission accepted mission shared}* - true if the mission is shared
 
-  - *{BOOL:EDDI mission accepted mission wing}* 
+  - *{TXT:EDDI mission accepted mission sourcebody}* - The body or station where the mission cargo has been found, as applicable
 
-  - *{DEC:EDDI mission accepted missionid}*  - The ID of the mission
+  - *{TXT:EDDI mission accepted mission sourcesystem}* - The system where the mission cargo has been found, as applicable
 
-  - *{TXT:EDDI mission accepted name}*  - The name of the mission
+  - *{TXT:EDDI mission accepted mission status}* - localized status (active, complete, failed) of the mission
 
-  - *{TXT:EDDI mission accepted passengertype}*  - The type of passengers in the mission (if applicable)
+  - *{INT:EDDI mission accepted mission tags}* - localized tags (altruism, delivery, massacre, etc) describing the mission, as a list
 
-  - *{BOOL:EDDI mission accepted passengervips}*  - True if the passenger is a VIP (if applicable)
+  - *{TXT:EDDI mission accepted mission tags \<index\>}*
 
-  - *{BOOL:EDDI mission accepted passengerwanted}*  - True if the passengers are wanted (if applicable)
+  - *{TXT:EDDI mission accepted mission target}* - the target of the mission (if applicable)
 
-  - *{TXT:EDDI mission accepted reputation}*  - The increase in the commander's reputation with the faction gained when completing this mission, if any
+  - *{TXT:EDDI mission accepted mission targetfaction}* - name of the faction of the target of the mission (if applicable)
 
-  - *{DEC:EDDI mission accepted reward}*  - The expected cash reward from the mission
+  - *{TXT:EDDI mission accepted mission targettype}* - localized type of the target (civilian, pirate, etc) of the mission (if applicable)
 
-  - *{INT:EDDI mission accepted tags}*  - A localized list of mission tags / attributes
+  - *{TXT:EDDI mission accepted mission type}* - Obsolete: `type` has been deprecated in favor of tags
 
-  - *{TXT:EDDI mission accepted tags \<index\>}* 
+  - *{BOOL:EDDI mission accepted mission wing}* - true if the mission allows wing-mates
 
-  - *{TXT:EDDI mission accepted target}*  - Name of the target of the mission (if applicable)
+  - *{DEC:EDDI mission accepted missionid}* - The ID of the mission
 
-  - *{TXT:EDDI mission accepted targetfaction}*  - Faction of the target of the mission (if applicable)
+  - *{TXT:EDDI mission accepted name}* - The name of the mission
 
-  - *{TXT:EDDI mission accepted targettype}*  - Type of the target of the mission (if applicable)
+  - *{TXT:EDDI mission accepted passengertype}* - The type of passengers in the mission (if applicable)
 
-  - *{BOOL:EDDI mission accepted wing}*  - True if the mission allows wing-mates
+  - *{BOOL:EDDI mission accepted passengervips}* - True if the passenger is a VIP (if applicable)
+
+  - *{BOOL:EDDI mission accepted passengerwanted}* - True if the passengers are wanted (if applicable)
+
+  - *{TXT:EDDI mission accepted reputation}* - The increase in the commander's reputation with the faction gained when completing this mission, if any
+
+  - *{DEC:EDDI mission accepted reward}* - The expected cash reward from the mission
+
+  - *{INT:EDDI mission accepted tags}* - A localized list of mission tags / attributes
+
+  - *{TXT:EDDI mission accepted tags \<index\>}*
+
+  - *{TXT:EDDI mission accepted target}* - Name of the target of the mission (if applicable)
+
+  - *{TXT:EDDI mission accepted targetfaction}* - Faction of the target of the mission (if applicable)
+
+  - *{TXT:EDDI mission accepted targettype}* - Type of the target of the mission (if applicable)
+
+  - *{BOOL:EDDI mission accepted wing}* - True if the mission allows wing-mates
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

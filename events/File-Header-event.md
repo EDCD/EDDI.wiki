@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI file h
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI file header build}*  - The build of the game
+  - *{TXT:EDDI file header build}* - The build of the game
 
-  - *{TXT:EDDI file header version}*  - The version of the game
+  - *{TXT:EDDI file header version}* - The version of the game
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

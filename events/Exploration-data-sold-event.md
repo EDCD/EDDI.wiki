@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI explor
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI exploration data sold bonus}*  - The bonus for first discoveries
+  - *{DEC:EDDI exploration data sold bonus}* - The bonus for first discoveries
 
-  - *{DEC:EDDI exploration data sold reward}*  - The reward for selling the exploration data
+  - *{DEC:EDDI exploration data sold reward}* - The reward for selling the exploration data
 
-  - *{INT:EDDI exploration data sold systems}*  - The systems for which the exploration data was sold
+  - *{INT:EDDI exploration data sold systems}* - The systems for which the exploration data was sold
 
-  - *{TXT:EDDI exploration data sold systems \<index\>}* 
+  - *{TXT:EDDI exploration data sold systems \<index\>}*
 
-  - *{DEC:EDDI exploration data sold total}*  - The total credits received (after any wages paid to crew and including for example the 200% bonus if rank 5 with Li Yong Rui)
+  - *{DEC:EDDI exploration data sold total}* - The total credits received (after any wages paid to crew and including for example the 200% bonus if rank 5 with Li Yong Rui)
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

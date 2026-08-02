@@ -20,13 +20,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship r
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI ship rebooted modules}*  - The localized module names that have been repaired
+  - *{INT:EDDI ship rebooted modules}* - The localized module names that have been repaired
 
-  - *{TXT:EDDI ship rebooted modules \<index\>}* 
+  - *{TXT:EDDI ship rebooted modules \<index\>}*
 
-  - *{INT:EDDI ship rebooted modules invariant}*  - The invariant module names that have been repaired
+  - *{INT:EDDI ship rebooted modules invariant}* - The invariant module names that have been repaired
 
-  - *{TXT:EDDI ship rebooted modules invariant \<index\>}* 
+  - *{TXT:EDDI ship rebooted modules invariant \<index\>}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -28,21 +28,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI micro 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI micro resources purchased price}*  - The total price paid for all micro resources
+  - *{INT:EDDI micro resources purchased price}* - The total price paid for all micro resources
 
-  - *{INT:EDDI micro resources purchased resourceamounts}*  - A list of purchased micro resources with name, category, and amount for each
+  - *{INT:EDDI micro resources purchased resourceamounts}* - A list of purchased micro resources with name, category, and amount for each
 
-  - *{INT:EDDI micro resources purchased resourceamounts \<index\> amount}*  - The amount of the micro resource
+  - *{INT:EDDI micro resources purchased resourceamounts \<index\> amount}* - The amount of the micro resource
 
-  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> category}*  - The localized category of the micro resource
+  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> category}* - The localized category of the micro resource
 
-  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> invariant category}*  - The invariant category of the micro resource
+  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> invariant category}* - The invariant category of the micro resource
 
-  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> invariant name}*  - The invariant name of the micro resource
+  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> invariant name}* - The invariant name of the micro resource
 
-  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> name}*  - The localized name of the micro resource
+  - *{TXT:EDDI micro resources purchased resourceamounts \<index\> name}* - The localized name of the micro resource
 
-  - *{INT:EDDI micro resources purchased totalamount}*  - The total count of micro resources purchased
+  - *{INT:EDDI micro resources purchased totalamount}* - The total count of micro resources purchased
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

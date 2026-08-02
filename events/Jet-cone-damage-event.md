@@ -5,47 +5,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.module}*  - the module that was damaged (this is a module object)
 
-  - *{event.module.ammoinclip}* 
+  - *{event.module.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.module.ammoinhopper}* 
+  - *{event.module.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.module.class}* 
+  - *{event.module.class}*  - numeric class of the module
 
-  - *{event.module.clipcapacity}* 
+  - *{event.module.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.module.enabled}* 
+  - *{event.module.enabled}*  - whether the module is enabled
 
-  - *{event.module.engineerlevel}* 
+  - *{event.module.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.module.engineerquality}* 
+  - *{event.module.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.module.grade}* 
+  - *{event.module.grade}*  - letter grade of the module
 
-  - *{event.module.health}* 
+  - *{event.module.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.module.hoppercapacity}* 
+  - *{event.module.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.module.hot}* 
+  - *{event.module.hot}*  - whether the module is legally 'hot'
 
-  - *{event.module.invariantName}* 
+  - *{event.module.invariantName}*  - The invariant English name.
 
-  - *{event.module.modification}* 
+  - *{event.module.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.module.modified}* 
+  - *{event.module.modification}*  - the localized name of the engineering modification
 
-  - *{event.module.mount}* 
+  - *{event.module.modified}*  - whether the module has been modified
 
-  - *{event.module.name}* 
+  - *{event.module.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.module.position}* 
+  - *{event.module.name}*  - The localized name.
 
-  - *{event.module.power}* 
+  - *{event.module.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.module.price}* 
+  - *{event.module.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.module.priority}* 
+  - *{event.module.price}*  - the price paid for the module, in credits
 
-  - *{event.module.value}* 
+  - *{event.module.priority}*  - the power priority of the module
+
+  - *{event.module.value}*  - base value of the module, in credits
 
   - *{event.modulename}*  - the name of the module that was damaged
 
@@ -55,49 +57,51 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI jet co
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI jet cone damage module ammoinclip}* 
+  - *{INT:EDDI jet cone damage module ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI jet cone damage module ammoinhopper}* 
+  - *{INT:EDDI jet cone damage module ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI jet cone damage module class}* 
+  - *{INT:EDDI jet cone damage module class}* - numeric class of the module
 
-  - *{INT:EDDI jet cone damage module clipcapacity}* 
+  - *{INT:EDDI jet cone damage module clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI jet cone damage module enabled}* 
+  - *{BOOL:EDDI jet cone damage module enabled}* - whether the module is enabled
 
-  - *{INT:EDDI jet cone damage module engineerlevel}* 
+  - *{INT:EDDI jet cone damage module engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI jet cone damage module engineerquality}* 
+  - *{DEC:EDDI jet cone damage module engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI jet cone damage module grade}* 
+  - *{TXT:EDDI jet cone damage module grade}* - letter grade of the module
 
-  - *{DEC:EDDI jet cone damage module health}* 
+  - *{DEC:EDDI jet cone damage module health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI jet cone damage module hoppercapacity}* 
+  - *{INT:EDDI jet cone damage module hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI jet cone damage module hot}* 
+  - *{BOOL:EDDI jet cone damage module hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI jet cone damage module invariant name}* 
+  - *{TXT:EDDI jet cone damage module invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI jet cone damage module modification}* 
+  - *{DEC:EDDI jet cone damage module merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI jet cone damage module modified}* 
+  - *{TXT:EDDI jet cone damage module modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI jet cone damage module mount}* 
+  - *{BOOL:EDDI jet cone damage module modified}* - whether the module has been modified
 
-  - *{TXT:EDDI jet cone damage module name}* 
+  - *{TXT:EDDI jet cone damage module mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI jet cone damage module position}* 
+  - *{TXT:EDDI jet cone damage module name}* - The localized name.
 
-  - *{DEC:EDDI jet cone damage module power}* 
+  - *{INT:EDDI jet cone damage module position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI jet cone damage module price}* 
+  - *{DEC:EDDI jet cone damage module power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI jet cone damage module priority}* 
+  - *{DEC:EDDI jet cone damage module price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI jet cone damage module value}* 
+  - *{INT:EDDI jet cone damage module priority}* - the power priority of the module
 
-  - *{TXT:EDDI jet cone damage modulename}*  - the name of the module that was damaged
+  - *{DEC:EDDI jet cone damage module value}* - base value of the module, in credits
+
+  - *{TXT:EDDI jet cone damage modulename}* - the name of the module that was damaged
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

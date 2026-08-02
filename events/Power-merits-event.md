@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI power merits gained}*  - The merits awarded for completing a powerplay objective
+  - *{INT:EDDI power merits gained}* - The merits awarded for completing a powerplay objective
 
-  - *{TXT:EDDI power merits power}*  - The name of the powerplay power to whom the commander is pledged
+  - *{TXT:EDDI power merits power}* - The name of the powerplay power to whom the commander is pledged
 
-  - *{INT:EDDI power merits total}*  - Your total accumulated merits
+  - *{INT:EDDI power merits total}* - Your total accumulated merits
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

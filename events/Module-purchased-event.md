@@ -3,95 +3,101 @@ Triggered when you purchase a module in outfitting to install on your ship.
 When using this event in the [Speech responder](Speech-Responder) the information about this event is available under the `event` object.  The available variables are as follows:
 
 
+  - *{event.buymercprice}*  - The price of the module being purchased, in merc coin, when applicable
+
   - *{event.buymodule}*  - The module (object) purchased
 
-  - *{event.buymodule.ammoinclip}* 
+  - *{event.buymodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.buymodule.ammoinhopper}* 
+  - *{event.buymodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.buymodule.class}* 
+  - *{event.buymodule.class}*  - numeric class of the module
 
-  - *{event.buymodule.clipcapacity}* 
+  - *{event.buymodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.buymodule.enabled}* 
+  - *{event.buymodule.enabled}*  - whether the module is enabled
 
-  - *{event.buymodule.engineerlevel}* 
+  - *{event.buymodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.buymodule.engineerquality}* 
+  - *{event.buymodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.buymodule.grade}* 
+  - *{event.buymodule.grade}*  - letter grade of the module
 
-  - *{event.buymodule.health}* 
+  - *{event.buymodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.buymodule.hoppercapacity}* 
+  - *{event.buymodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.buymodule.hot}* 
+  - *{event.buymodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.buymodule.invariantName}* 
+  - *{event.buymodule.invariantName}*  - The invariant English name.
 
-  - *{event.buymodule.modification}* 
+  - *{event.buymodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.buymodule.modified}* 
+  - *{event.buymodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.buymodule.mount}* 
+  - *{event.buymodule.modified}*  - whether the module has been modified
 
-  - *{event.buymodule.name}* 
+  - *{event.buymodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.buymodule.position}* 
+  - *{event.buymodule.name}*  - The localized name.
 
-  - *{event.buymodule.power}* 
+  - *{event.buymodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.buymodule.price}* 
+  - *{event.buymodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.buymodule.priority}* 
+  - *{event.buymodule.price}*  - the price paid for the module, in credits
 
-  - *{event.buymodule.value}* 
+  - *{event.buymodule.priority}*  - the power priority of the module
 
-  - *{event.buyprice}*  - The price of the module being purchased
+  - *{event.buymodule.value}*  - base value of the module, in credits
+
+  - *{event.buyprice}*  - The price of the module being purchased, in credits
 
   - *{event.sellmodule}*  - The module (object) being sold (if replacing an existing module)
 
-  - *{event.sellmodule.ammoinclip}* 
+  - *{event.sellmodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.sellmodule.ammoinhopper}* 
+  - *{event.sellmodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.sellmodule.class}* 
+  - *{event.sellmodule.class}*  - numeric class of the module
 
-  - *{event.sellmodule.clipcapacity}* 
+  - *{event.sellmodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.sellmodule.enabled}* 
+  - *{event.sellmodule.enabled}*  - whether the module is enabled
 
-  - *{event.sellmodule.engineerlevel}* 
+  - *{event.sellmodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.sellmodule.engineerquality}* 
+  - *{event.sellmodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.sellmodule.grade}* 
+  - *{event.sellmodule.grade}*  - letter grade of the module
 
-  - *{event.sellmodule.health}* 
+  - *{event.sellmodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.sellmodule.hoppercapacity}* 
+  - *{event.sellmodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.sellmodule.hot}* 
+  - *{event.sellmodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.sellmodule.invariantName}* 
+  - *{event.sellmodule.invariantName}*  - The invariant English name.
 
-  - *{event.sellmodule.modification}* 
+  - *{event.sellmodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.sellmodule.modified}* 
+  - *{event.sellmodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.sellmodule.mount}* 
+  - *{event.sellmodule.modified}*  - whether the module has been modified
 
-  - *{event.sellmodule.name}* 
+  - *{event.sellmodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.sellmodule.position}* 
+  - *{event.sellmodule.name}*  - The localized name.
 
-  - *{event.sellmodule.power}* 
+  - *{event.sellmodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.sellmodule.price}* 
+  - *{event.sellmodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.sellmodule.priority}* 
+  - *{event.sellmodule.price}*  - the price paid for the module, in credits
 
-  - *{event.sellmodule.value}* 
+  - *{event.sellmodule.priority}*  - the power priority of the module
+
+  - *{event.sellmodule.value}*  - base value of the module, in credits
 
   - *{event.sellprice}*  - The price of the sold module (if replacing an existing module)
 
@@ -103,47 +109,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.storedmodule}*  - The module (object) being stored (if existing module stored)
 
-  - *{event.storedmodule.ammoinclip}* 
+  - *{event.storedmodule.ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.storedmodule.ammoinhopper}* 
+  - *{event.storedmodule.ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.storedmodule.class}* 
+  - *{event.storedmodule.class}*  - numeric class of the module
 
-  - *{event.storedmodule.clipcapacity}* 
+  - *{event.storedmodule.clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.storedmodule.enabled}* 
+  - *{event.storedmodule.enabled}*  - whether the module is enabled
 
-  - *{event.storedmodule.engineerlevel}* 
+  - *{event.storedmodule.engineerlevel}*  - the level of the engineering modification
 
-  - *{event.storedmodule.engineerquality}* 
+  - *{event.storedmodule.engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.storedmodule.grade}* 
+  - *{event.storedmodule.grade}*  - letter grade of the module
 
-  - *{event.storedmodule.health}* 
+  - *{event.storedmodule.health}*  - the last reported health of the module, as a percentage
 
-  - *{event.storedmodule.hoppercapacity}* 
+  - *{event.storedmodule.hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.storedmodule.hot}* 
+  - *{event.storedmodule.hot}*  - whether the module is legally 'hot'
 
-  - *{event.storedmodule.invariantName}* 
+  - *{event.storedmodule.invariantName}*  - The invariant English name.
 
-  - *{event.storedmodule.modification}* 
+  - *{event.storedmodule.mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.storedmodule.modified}* 
+  - *{event.storedmodule.modification}*  - the localized name of the engineering modification
 
-  - *{event.storedmodule.mount}* 
+  - *{event.storedmodule.modified}*  - whether the module has been modified
 
-  - *{event.storedmodule.name}* 
+  - *{event.storedmodule.mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.storedmodule.position}* 
+  - *{event.storedmodule.name}*  - The localized name.
 
-  - *{event.storedmodule.power}* 
+  - *{event.storedmodule.position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.storedmodule.price}* 
+  - *{event.storedmodule.power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.storedmodule.priority}* 
+  - *{event.storedmodule.price}*  - the price paid for the module, in credits
 
-  - *{event.storedmodule.value}* 
+  - *{event.storedmodule.priority}*  - the power priority of the module
+
+  - *{event.storedmodule.value}*  - base value of the module, in credits
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI module purchased)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -151,141 +159,149 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI module purchased buymodule ammoinclip}* 
+  - *{DEC:EDDI module purchased buymercprice}* - The price of the module being purchased, in merc coin, when applicable
 
-  - *{INT:EDDI module purchased buymodule ammoinhopper}* 
+  - *{INT:EDDI module purchased buymodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module purchased buymodule class}* 
+  - *{INT:EDDI module purchased buymodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module purchased buymodule clipcapacity}* 
+  - *{INT:EDDI module purchased buymodule class}* - numeric class of the module
 
-  - *{BOOL:EDDI module purchased buymodule enabled}* 
+  - *{INT:EDDI module purchased buymodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{INT:EDDI module purchased buymodule engineerlevel}* 
+  - *{BOOL:EDDI module purchased buymodule enabled}* - whether the module is enabled
 
-  - *{DEC:EDDI module purchased buymodule engineerquality}* 
+  - *{INT:EDDI module purchased buymodule engineerlevel}* - the level of the engineering modification
 
-  - *{TXT:EDDI module purchased buymodule grade}* 
+  - *{DEC:EDDI module purchased buymodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{DEC:EDDI module purchased buymodule health}* 
+  - *{TXT:EDDI module purchased buymodule grade}* - letter grade of the module
 
-  - *{INT:EDDI module purchased buymodule hoppercapacity}* 
+  - *{DEC:EDDI module purchased buymodule health}* - the last reported health of the module, as a percentage
 
-  - *{BOOL:EDDI module purchased buymodule hot}* 
+  - *{INT:EDDI module purchased buymodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{TXT:EDDI module purchased buymodule invariant name}* 
+  - *{BOOL:EDDI module purchased buymodule hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module purchased buymodule modification}* 
+  - *{TXT:EDDI module purchased buymodule invariant name}* - The invariant English name.
 
-  - *{BOOL:EDDI module purchased buymodule modified}* 
+  - *{DEC:EDDI module purchased buymodule merc price}* - the price paid for the module, in merc coins
 
-  - *{TXT:EDDI module purchased buymodule mount}* 
+  - *{TXT:EDDI module purchased buymodule modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI module purchased buymodule name}* 
+  - *{BOOL:EDDI module purchased buymodule modified}* - whether the module has been modified
 
-  - *{INT:EDDI module purchased buymodule position}* 
+  - *{TXT:EDDI module purchased buymodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{DEC:EDDI module purchased buymodule power}* 
+  - *{TXT:EDDI module purchased buymodule name}* - The localized name.
 
-  - *{DEC:EDDI module purchased buymodule price}* 
+  - *{INT:EDDI module purchased buymodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{INT:EDDI module purchased buymodule priority}* 
+  - *{DEC:EDDI module purchased buymodule power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{DEC:EDDI module purchased buymodule value}* 
+  - *{DEC:EDDI module purchased buymodule price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI module purchased buyprice}*  - The price of the module being purchased
+  - *{INT:EDDI module purchased buymodule priority}* - the power priority of the module
 
-  - *{INT:EDDI module purchased sellmodule ammoinclip}* 
+  - *{DEC:EDDI module purchased buymodule value}* - base value of the module, in credits
 
-  - *{INT:EDDI module purchased sellmodule ammoinhopper}* 
+  - *{DEC:EDDI module purchased buyprice}* - The price of the module being purchased, in credits
 
-  - *{INT:EDDI module purchased sellmodule class}* 
+  - *{INT:EDDI module purchased sellmodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI module purchased sellmodule clipcapacity}* 
+  - *{INT:EDDI module purchased sellmodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{BOOL:EDDI module purchased sellmodule enabled}* 
+  - *{INT:EDDI module purchased sellmodule class}* - numeric class of the module
 
-  - *{INT:EDDI module purchased sellmodule engineerlevel}* 
+  - *{INT:EDDI module purchased sellmodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{DEC:EDDI module purchased sellmodule engineerquality}* 
+  - *{BOOL:EDDI module purchased sellmodule enabled}* - whether the module is enabled
 
-  - *{TXT:EDDI module purchased sellmodule grade}* 
+  - *{INT:EDDI module purchased sellmodule engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI module purchased sellmodule health}* 
+  - *{DEC:EDDI module purchased sellmodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{INT:EDDI module purchased sellmodule hoppercapacity}* 
+  - *{TXT:EDDI module purchased sellmodule grade}* - letter grade of the module
 
-  - *{BOOL:EDDI module purchased sellmodule hot}* 
+  - *{DEC:EDDI module purchased sellmodule health}* - the last reported health of the module, as a percentage
 
-  - *{TXT:EDDI module purchased sellmodule invariant name}* 
+  - *{INT:EDDI module purchased sellmodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{TXT:EDDI module purchased sellmodule modification}* 
+  - *{BOOL:EDDI module purchased sellmodule hot}* - whether the module is legally 'hot'
 
-  - *{BOOL:EDDI module purchased sellmodule modified}* 
+  - *{TXT:EDDI module purchased sellmodule invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI module purchased sellmodule mount}* 
+  - *{DEC:EDDI module purchased sellmodule merc price}* - the price paid for the module, in merc coins
 
-  - *{TXT:EDDI module purchased sellmodule name}* 
+  - *{TXT:EDDI module purchased sellmodule modification}* - the localized name of the engineering modification
 
-  - *{INT:EDDI module purchased sellmodule position}* 
+  - *{BOOL:EDDI module purchased sellmodule modified}* - whether the module has been modified
 
-  - *{DEC:EDDI module purchased sellmodule power}* 
+  - *{TXT:EDDI module purchased sellmodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{DEC:EDDI module purchased sellmodule price}* 
+  - *{TXT:EDDI module purchased sellmodule name}* - The localized name.
 
-  - *{INT:EDDI module purchased sellmodule priority}* 
+  - *{INT:EDDI module purchased sellmodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI module purchased sellmodule value}* 
+  - *{DEC:EDDI module purchased sellmodule power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{DEC:EDDI module purchased sellprice}*  - The price of the sold module (if replacing an existing module)
+  - *{DEC:EDDI module purchased sellmodule price}* - the price paid for the module, in credits
 
-  - *{TXT:EDDI module purchased ship}*  - The ship for which the module was purchased
+  - *{INT:EDDI module purchased sellmodule priority}* - the power priority of the module
 
-  - *{INT:EDDI module purchased shipid}*  - The ID of the ship for which the module was purchased
+  - *{DEC:EDDI module purchased sellmodule value}* - base value of the module, in credits
 
-  - *{TXT:EDDI module purchased slot}*  - The outfitting slot
+  - *{DEC:EDDI module purchased sellprice}* - The price of the sold module (if replacing an existing module)
 
-  - *{INT:EDDI module purchased storedmodule ammoinclip}* 
+  - *{TXT:EDDI module purchased ship}* - The ship for which the module was purchased
 
-  - *{INT:EDDI module purchased storedmodule ammoinhopper}* 
+  - *{INT:EDDI module purchased shipid}* - The ID of the ship for which the module was purchased
 
-  - *{INT:EDDI module purchased storedmodule class}* 
+  - *{TXT:EDDI module purchased slot}* - The outfitting slot
 
-  - *{INT:EDDI module purchased storedmodule clipcapacity}* 
+  - *{INT:EDDI module purchased storedmodule ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{BOOL:EDDI module purchased storedmodule enabled}* 
+  - *{INT:EDDI module purchased storedmodule ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI module purchased storedmodule engineerlevel}* 
+  - *{INT:EDDI module purchased storedmodule class}* - numeric class of the module
 
-  - *{DEC:EDDI module purchased storedmodule engineerquality}* 
+  - *{INT:EDDI module purchased storedmodule clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{TXT:EDDI module purchased storedmodule grade}* 
+  - *{BOOL:EDDI module purchased storedmodule enabled}* - whether the module is enabled
 
-  - *{DEC:EDDI module purchased storedmodule health}* 
+  - *{INT:EDDI module purchased storedmodule engineerlevel}* - the level of the engineering modification
 
-  - *{INT:EDDI module purchased storedmodule hoppercapacity}* 
+  - *{DEC:EDDI module purchased storedmodule engineerquality}* - the percent quality of the engineering modification
 
-  - *{BOOL:EDDI module purchased storedmodule hot}* 
+  - *{TXT:EDDI module purchased storedmodule grade}* - letter grade of the module
 
-  - *{TXT:EDDI module purchased storedmodule invariant name}* 
+  - *{DEC:EDDI module purchased storedmodule health}* - the last reported health of the module, as a percentage
 
-  - *{TXT:EDDI module purchased storedmodule modification}* 
+  - *{INT:EDDI module purchased storedmodule hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI module purchased storedmodule modified}* 
+  - *{BOOL:EDDI module purchased storedmodule hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI module purchased storedmodule mount}* 
+  - *{TXT:EDDI module purchased storedmodule invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI module purchased storedmodule name}* 
+  - *{DEC:EDDI module purchased storedmodule merc price}* - the price paid for the module, in merc coins
 
-  - *{INT:EDDI module purchased storedmodule position}* 
+  - *{TXT:EDDI module purchased storedmodule modification}* - the localized name of the engineering modification
 
-  - *{DEC:EDDI module purchased storedmodule power}* 
+  - *{BOOL:EDDI module purchased storedmodule modified}* - whether the module has been modified
 
-  - *{DEC:EDDI module purchased storedmodule price}* 
+  - *{TXT:EDDI module purchased storedmodule mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI module purchased storedmodule priority}* 
+  - *{TXT:EDDI module purchased storedmodule name}* - The localized name.
 
-  - *{DEC:EDDI module purchased storedmodule value}* 
+  - *{INT:EDDI module purchased storedmodule position}* - the position of the module in the `Modules` panel, sorted according to power usage
+
+  - *{DEC:EDDI module purchased storedmodule power}* - the power consumption of the module, measured in MegaWatts (MW)
+
+  - *{DEC:EDDI module purchased storedmodule price}* - the price paid for the module, in credits
+
+  - *{INT:EDDI module purchased storedmodule priority}* - the power priority of the module
+
+  - *{DEC:EDDI module purchased storedmodule value}* - base value of the module, in credits
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

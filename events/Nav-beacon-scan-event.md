@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI nav be
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI nav beacon scan numbodies}*  - The number of bodies included in the scan dump
+  - *{INT:EDDI nav beacon scan numbodies}* - The number of bodies included in the scan dump
 
-  - *{DEC:EDDI nav beacon scan system address}*  - The numeric system address of the star system where the nav beacon is located
+  - *{DEC:EDDI nav beacon scan system address}* - The numeric system address of the star system where the nav beacon is located
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

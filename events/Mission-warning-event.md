@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI missio
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI mission warning missionid}*  - The ID of the mission
+  - *{DEC:EDDI mission warning missionid}* - The ID of the mission
 
-  - *{TXT:EDDI mission warning name}*  - The name of the mission
+  - *{TXT:EDDI mission warning name}* - The name of the mission
 
-  - *{INT:EDDI mission warning remaining}*  - The time remaining (in minutes) to complete the mission
+  - *{INT:EDDI mission warning remaining}* - The time remaining (in minutes) to complete the mission
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

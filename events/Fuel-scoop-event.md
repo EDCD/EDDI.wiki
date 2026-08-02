@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fuel s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI fuel scoop active}*  - A boolean value. True if your fuel scoop is activated.
+  - *{BOOL:EDDI fuel scoop active}* - A boolean value. True if your fuel scoop is activated.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -26,19 +26,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI power micro resources collected resourceamounts}*  - A list of collected micro resources with name, category, and amount for each
+  - *{INT:EDDI power micro resources collected resourceamounts}* - A list of collected micro resources with name, category, and amount for each
 
-  - *{INT:EDDI power micro resources collected resourceamounts \<index\> amount}*  - The amount of the micro resource
+  - *{INT:EDDI power micro resources collected resourceamounts \<index\> amount}* - The amount of the micro resource
 
-  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> category}*  - The localized category of the micro resource
+  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> category}* - The localized category of the micro resource
 
-  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> invariant category}*  - The invariant category of the micro resource
+  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> invariant category}* - The invariant category of the micro resource
 
-  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> invariant name}*  - The invariant name of the micro resource
+  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> invariant name}* - The invariant name of the micro resource
 
-  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> name}*  - The localized name of the micro resource
+  - *{TXT:EDDI power micro resources collected resourceamounts \<index\> name}* - The localized name of the micro resource
 
-  - *{INT:EDDI power micro resources collected totalamount}*  - The total count of micro resources collected
+  - *{INT:EDDI power micro resources collected totalamount}* - The total count of micro resources collected
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -25,21 +25,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI next d
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI next destination body id}*  - The numeric ID of the destination body (if the destination is a body)
+  - *{INT:EDDI next destination body id}* - The numeric ID of the destination body (if the destination is a body)
 
-  - *{BOOL:EDDI next destination is body}*  - If the destination is a body
+  - *{BOOL:EDDI next destination is body}* - If the destination is a body
 
-  - *{BOOL:EDDI next destination is poi}*  - If the destination is a Point of Interest / miscellaneous location
+  - *{BOOL:EDDI next destination is poi}* - If the destination is a Point of Interest / miscellaneous location
 
-  - *{BOOL:EDDI next destination is signal source}*  - If the destination is a signal source
+  - *{BOOL:EDDI next destination is signal source}* - If the destination is a signal source
 
-  - *{BOOL:EDDI next destination is station}*  - If the destination is a station (including megaship or fleet carrier)
+  - *{BOOL:EDDI next destination is station}* - If the destination is a station (including megaship or fleet carrier)
 
-  - *{TXT:EDDI next destination localized name}*  - The localized name of the next in-system destination, if known
+  - *{TXT:EDDI next destination localized name}* - The localized name of the next in-system destination, if known
 
-  - *{TXT:EDDI next destination name}*  - The name of the next in-system destination
+  - *{TXT:EDDI next destination name}* - The name of the next in-system destination
 
-  - *{DEC:EDDI next destination system address}*  - The numeric system address of the star system
+  - *{DEC:EDDI next destination system address}* - The numeric system address of the star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

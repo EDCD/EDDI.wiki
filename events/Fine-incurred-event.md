@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI fine i
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI fine incurred crime}*  - The decription of the crime committed
+  - *{TXT:EDDI fine incurred crime}* - The decription of the crime committed
 
-  - *{TXT:EDDI fine incurred crimetype}*  - The type of crime committed
+  - *{TXT:EDDI fine incurred crimetype}* - The type of crime committed
 
-  - *{TXT:EDDI fine incurred faction}*  - The name of the faction issuing the fine
+  - *{TXT:EDDI fine incurred faction}* - The name of the faction issuing the fine
 
-  - *{DEC:EDDI fine incurred fine}*  - The number of credits issued as the fine
+  - *{DEC:EDDI fine incurred fine}* - The number of credits issued as the fine
 
-  - *{TXT:EDDI fine incurred victim}*  - The name of the victim of the crime
+  - *{TXT:EDDI fine incurred victim}* - The name of the victim of the crime
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

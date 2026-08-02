@@ -9,9 +9,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.carrierType}*  - The carrier type (e.g. Fleet Carrier or Squadron Carrier), as an object with 'localizedName' and 'invariantName' properties
 
-  - *{event.carrierType.invariantName}* 
+  - *{event.carrierType.invariantName}*  - The invariant English name.
 
-  - *{event.carrierType.name}* 
+  - *{event.carrierType.name}*  - The localized name.
 
   - *{event.total}*  - The total tritium fuel in your fleet carrier's fuel tank
 
@@ -21,15 +21,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI carrie
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI carrier fuel deposit amount}*  - The amount of tritium fuel added to your fleet carrier
+  - *{INT:EDDI carrier fuel deposit amount}* - The amount of tritium fuel added to your fleet carrier
 
-  - *{DEC:EDDI carrier fuel deposit carrier id}*  - The carrier's numeric ID
+  - *{DEC:EDDI carrier fuel deposit carrier id}* - The carrier's numeric ID
 
-  - *{TXT:EDDI carrier fuel deposit carrier type invariant name}* 
+  - *{TXT:EDDI carrier fuel deposit carrier type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI carrier fuel deposit carrier type name}* 
+  - *{TXT:EDDI carrier fuel deposit carrier type name}* - The localized name.
 
-  - *{INT:EDDI carrier fuel deposit total}*  - The total tritium fuel in your fleet carrier's fuel tank
+  - *{INT:EDDI carrier fuel deposit total}* - The total tritium fuel in your fleet carrier's fuel tank
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

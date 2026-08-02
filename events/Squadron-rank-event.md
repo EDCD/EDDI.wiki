@@ -7,19 +7,19 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.newrank}*  - Your new squadron rank, as an object with properties 'rankID', 'invariantName', and 'localizedName'
 
-  - *{event.newrank.invariantName}* 
+  - *{event.newrank.invariantName}*  - The invariant name of the squadron rank.
 
-  - *{event.newrank.localizedName}* 
+  - *{event.newrank.localizedName}*  - The localized name of the squadron rank.
 
-  - *{event.newrank.rankID}* 
+  - *{event.newrank.rankID}*  - The numeric squadron rank ID.
 
   - *{event.oldrank}*  - Your old squadron rank, as an object with properties 'rankID', 'invariantName', and 'localizedName'
 
-  - *{event.oldrank.invariantName}* 
+  - *{event.oldrank.invariantName}*  - The invariant name of the squadron rank.
 
-  - *{event.oldrank.localizedName}* 
+  - *{event.oldrank.localizedName}*  - The localized name of the squadron rank.
 
-  - *{event.oldrank.rankID}* 
+  - *{event.oldrank.rankID}*  - The numeric squadron rank ID.
 
   - *{event.squadronID}*  - The squadron's numeric ID
 
@@ -29,21 +29,21 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI squadr
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI squadron rank name}*  - The squadron name
+  - *{TXT:EDDI squadron rank name}* - The squadron name
 
-  - *{INT:EDDI squadron rank newrank id}* 
+  - *{INT:EDDI squadron rank newrank id}* - The numeric squadron rank ID.
 
-  - *{TXT:EDDI squadron rank newrank invariant name}* 
+  - *{TXT:EDDI squadron rank newrank invariant name}* - The invariant name of the squadron rank.
 
-  - *{TXT:EDDI squadron rank newrank localized name}* 
+  - *{TXT:EDDI squadron rank newrank localized name}* - The localized name of the squadron rank.
 
-  - *{INT:EDDI squadron rank oldrank id}* 
+  - *{INT:EDDI squadron rank oldrank id}* - The numeric squadron rank ID.
 
-  - *{TXT:EDDI squadron rank oldrank invariant name}* 
+  - *{TXT:EDDI squadron rank oldrank invariant name}* - The invariant name of the squadron rank.
 
-  - *{TXT:EDDI squadron rank oldrank localized name}* 
+  - *{TXT:EDDI squadron rank oldrank localized name}* - The localized name of the squadron rank.
 
-  - *{INT:EDDI squadron rank squadron id}*  - The squadron's numeric ID
+  - *{INT:EDDI squadron rank squadron id}* - The squadron's numeric ID
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

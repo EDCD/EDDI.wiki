@@ -40,33 +40,33 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI settle
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI settlement approached allegiance}*  - The superpower allegiance of the settlement the commander is approaching, when applicable
+  - *{TXT:EDDI settlement approached allegiance}* - The superpower allegiance of the settlement the commander is approaching, when applicable
 
-  - *{DEC:EDDI settlement approached body id}*  - The numeric ID of the body containing the settlement
+  - *{DEC:EDDI settlement approached body id}* - The numeric ID of the body containing the settlement
 
-  - *{TXT:EDDI settlement approached bodyname}*  - The name of the body containing the settlement
+  - *{TXT:EDDI settlement approached bodyname}* - The name of the body containing the settlement
 
-  - *{TXT:EDDI settlement approached economy}*  - The economy of the settlement the commander is approaching, when applicable
+  - *{TXT:EDDI settlement approached economy}* - The economy of the settlement the commander is approaching, when applicable
 
-  - *{TXT:EDDI settlement approached faction}*  - The faction controlling the settlement the commander is approaching, when applicable
+  - *{TXT:EDDI settlement approached faction}* - The faction controlling the settlement the commander is approaching, when applicable
 
-  - *{TXT:EDDI settlement approached government}*  - The government of the settlement the commander is approaching, when applicable
+  - *{TXT:EDDI settlement approached government}* - The government of the settlement the commander is approaching, when applicable
 
-  - *{DEC:EDDI settlement approached latitude}*  - The latitude coordinate of the settlement (if given)
+  - *{DEC:EDDI settlement approached latitude}* - The latitude coordinate of the settlement (if given)
 
-  - *{DEC:EDDI settlement approached longitude}*  - The longitude coordinate of the settlement (if given)
+  - *{DEC:EDDI settlement approached longitude}* - The longitude coordinate of the settlement (if given)
 
-  - *{DEC:EDDI settlement approached market id}*  - The numeric ID of the station, if the settlement is a station
+  - *{DEC:EDDI settlement approached market id}* - The numeric ID of the station, if the settlement is a station
 
-  - *{TXT:EDDI settlement approached name}*  - The name of the settlement
+  - *{TXT:EDDI settlement approached name}* - The name of the settlement
 
-  - *{TXT:EDDI settlement approached secondeconomy}*  - The secondary economy of the settlement the commander is approaching, when applicable
+  - *{TXT:EDDI settlement approached secondeconomy}* - The secondary economy of the settlement the commander is approaching, when applicable
 
-  - *{INT:EDDI settlement approached stationservices}*  - A list of possible services available at the settlement (when the settlement is a station)
+  - *{INT:EDDI settlement approached stationservices}* - A list of possible services available at the settlement (when the settlement is a station)
 
-  - *{TXT:EDDI settlement approached stationservices \<index\>}* 
+  - *{TXT:EDDI settlement approached stationservices \<index\>}*
 
-  - *{DEC:EDDI settlement approached system address}*  - The numeric system address of the star system
+  - *{DEC:EDDI settlement approached system address}* - The numeric system address of the star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

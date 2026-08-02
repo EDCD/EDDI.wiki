@@ -11,7 +11,7 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI silent
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI silent running silentrunning}*  - A boolean value. True if silent running is active.
+  - *{BOOL:EDDI silent running silentrunning}* - A boolean value. True if silent running is active.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

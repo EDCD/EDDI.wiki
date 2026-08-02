@@ -10,15 +10,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.mods}*  - The weapon's modifications (as objects)
 
-  - *{event.mods[\<index\>].invariantName}* 
+  - *{event.mods[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.mods[\<index\>].name}* 
+  - *{event.mods[\<index\>].name}*  - The localized name.
 
   - *{event.price}*  - The weapon's sell price
 
   - *{event.weapon}*  - The weapon, as an object
 
-  - *{event.weapon.invariantName}* 
+  - *{event.weapon.invariantName}*  - The invariant English name.
 
   - *{event.weapon.manufacturer}*  - The weapon's manufacturer, as an object
 
@@ -26,15 +26,15 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.weapon.manufacturer.phoneticname}*  - The phonetic name of the manufacturer, if it is known
 
-  - *{event.weapon.name}* 
+  - *{event.weapon.name}*  - The localized name.
 
   - *{event.weapon.price}*  - The weapon's standard grade 1 price
 
   - *{event.weapon.type}*  - The weapon's type, as an object
 
-  - *{event.weapon.type.invariantName}* 
+  - *{event.weapon.type.invariantName}*  - The invariant English name.
 
-  - *{event.weapon.type.name}* 
+  - *{event.weapon.type.name}*  - The localized name.
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI hand weapon sold)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -42,29 +42,29 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI hand w
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI hand weapon sold grade}*  - The weapon's grade
+  - *{INT:EDDI hand weapon sold grade}* - The weapon's grade
 
-  - *{INT:EDDI hand weapon sold mods}*  - The weapon's modifications (as objects)
+  - *{INT:EDDI hand weapon sold mods}* - The weapon's modifications (as objects)
 
-  - *{TXT:EDDI hand weapon sold mods \<index\> invariant name}* 
+  - *{TXT:EDDI hand weapon sold mods \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI hand weapon sold mods \<index\> name}* 
+  - *{TXT:EDDI hand weapon sold mods \<index\> name}* - The localized name.
 
-  - *{INT:EDDI hand weapon sold price}*  - The weapon's sell price
+  - *{INT:EDDI hand weapon sold price}* - The weapon's sell price
 
-  - *{TXT:EDDI hand weapon sold weapon invariant name}* 
+  - *{TXT:EDDI hand weapon sold weapon invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI hand weapon sold weapon manufacturer name}*  - The manufacturer name
+  - *{TXT:EDDI hand weapon sold weapon manufacturer name}* - The manufacturer name
 
-  - *{TXT:EDDI hand weapon sold weapon manufacturer phoneticname}*  - The phonetic name of the manufacturer, if it is known
+  - *{TXT:EDDI hand weapon sold weapon manufacturer phoneticname}* - The phonetic name of the manufacturer, if it is known
 
-  - *{TXT:EDDI hand weapon sold weapon name}* 
+  - *{TXT:EDDI hand weapon sold weapon name}* - The localized name.
 
-  - *{INT:EDDI hand weapon sold weapon price}*  - The weapon's standard grade 1 price
+  - *{INT:EDDI hand weapon sold weapon price}* - The weapon's standard grade 1 price
 
-  - *{TXT:EDDI hand weapon sold weapon type invariant name}* 
+  - *{TXT:EDDI hand weapon sold weapon type invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI hand weapon sold weapon type name}* 
+  - *{TXT:EDDI hand weapon sold weapon type name}* - The localized name.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

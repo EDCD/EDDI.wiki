@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI power rank}*  - The new rank you have been awarded
+  - *{INT:EDDI power rank}* - The new rank you have been awarded
 
-  - *{TXT:EDDI power rank power}*  - The name of the powerplay power to whom the commander is pledged
+  - *{TXT:EDDI power rank power}* - The name of the powerplay power to whom the commander is pledged
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

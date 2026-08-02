@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI glide)
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI glide bodyname}*  - The nearest body to the commander
+  - *{TXT:EDDI glide bodyname}* - The nearest body to the commander
 
-  - *{TXT:EDDI glide bodytype}*  - The type of the nearest body to the commander
+  - *{TXT:EDDI glide bodytype}* - The type of the nearest body to the commander
 
-  - *{BOOL:EDDI glide gliding}*  - The glide status (either true or false, true if entering a glide)
+  - *{BOOL:EDDI glide gliding}* - The glide status (either true or false, true if entering a glide)
 
-  - *{DEC:EDDI glide system address}*  - The numeric system address of the star system at which the commander is currently located
+  - *{DEC:EDDI glide system address}* - The numeric system address of the star system at which the commander is currently located
 
-  - *{TXT:EDDI glide systemname}*  - The system at which the commander is currently located
+  - *{TXT:EDDI glide systemname}* - The system at which the commander is currently located
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

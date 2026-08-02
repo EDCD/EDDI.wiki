@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew a
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI crew assigned crewid}*  - The ID of the crewmember being assigned
+  - *{DEC:EDDI crew assigned crewid}* - The ID of the crewmember being assigned
 
-  - *{TXT:EDDI crew assigned name}*  - The name of the crewmember being assigned
+  - *{TXT:EDDI crew assigned name}* - The name of the crewmember being assigned
 
-  - *{TXT:EDDI crew assigned role}*  - The role to which the crewmember is being assigned
+  - *{TXT:EDDI crew assigned role}* - The role to which the crewmember is being assigned
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

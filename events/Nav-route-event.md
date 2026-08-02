@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI nav ro
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI nav route}*  - The plotted route (this is a collection of NavWaypoint objects)
+  - *{INT:EDDI nav route}* - The plotted route (this is a collection of NavWaypoint objects)
 
-  - *{DEC:EDDI nav route directdistance}*  - The direct line distance to the destination starsystem, in light years
+  - *{DEC:EDDI nav route directdistance}* - The direct line distance to the destination starsystem, in light years
 
-  - *{DEC:EDDI nav route distance}*  - The total distance spanned by the plotted route, in light years
+  - *{DEC:EDDI nav route distance}* - The total distance spanned by the plotted route, in light years
 
-  - *{INT:EDDI nav route jumps}*  - The number of jumps in the plotted route
+  - *{INT:EDDI nav route jumps}* - The number of jumps in the plotted route
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

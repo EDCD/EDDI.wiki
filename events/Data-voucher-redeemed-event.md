@@ -22,15 +22,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI data v
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI data voucher redeemed amount}*  - The amount rewarded (after any broker fees)
+  - *{DEC:EDDI data voucher redeemed amount}* - The amount rewarded (after any broker fees)
 
-  - *{DEC:EDDI data voucher redeemed brokerpercentage}*  - Broker precentage fee (if paid via a Broker)
+  - *{DEC:EDDI data voucher redeemed brokerpercentage}* - Broker precentage fee (if paid via a Broker)
 
-  - *{INT:EDDI data voucher redeemed rewards}*  - The rewards obtained broken down by faction
+  - *{INT:EDDI data voucher redeemed rewards}* - The rewards obtained broken down by faction
 
-  - *{DEC:EDDI data voucher redeemed rewards \<index\> amount}* 
+  - *{DEC:EDDI data voucher redeemed rewards \<index\> amount}*
 
-  - *{TXT:EDDI data voucher redeemed rewards \<index\> faction}* 
+  - *{TXT:EDDI data voucher redeemed rewards \<index\> faction}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

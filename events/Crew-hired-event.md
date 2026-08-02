@@ -19,15 +19,15 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew h
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI crew hired combatrating}*  - The combat rating of the crewmember being hired
+  - *{TXT:EDDI crew hired combatrating}* - The combat rating of the crewmember being hired
 
-  - *{DEC:EDDI crew hired crewid}*  - The ID of the crewmember being hired
+  - *{DEC:EDDI crew hired crewid}* - The ID of the crewmember being hired
 
-  - *{TXT:EDDI crew hired faction}*  - The faction of the crewmember being hired
+  - *{TXT:EDDI crew hired faction}* - The faction of the crewmember being hired
 
-  - *{TXT:EDDI crew hired name}*  - The name of the crewmember being hired
+  - *{TXT:EDDI crew hired name}* - The name of the crewmember being hired
 
-  - *{DEC:EDDI crew hired price}*  - The price of the crewmember being hired
+  - *{DEC:EDDI crew hired price}* - The price of the crewmember being hired
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

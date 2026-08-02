@@ -18,11 +18,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI power 
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI power voucher received power}*  - The name of the power against which this commander is turning in the vouchers
+  - *{TXT:EDDI power voucher received power}* - The name of the power against which this commander is turning in the vouchers
 
-  - *{INT:EDDI power voucher received systems}*  - The systems for which the commander is turning in the vouchers
+  - *{INT:EDDI power voucher received systems}* - The systems for which the commander is turning in the vouchers
 
-  - *{TXT:EDDI power voucher received systems \<index\>}* 
+  - *{TXT:EDDI power voucher received systems \<index\>}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

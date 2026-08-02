@@ -56,49 +56,49 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commun
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI community goal cgid}*  - The unique id of the goal
+  - *{DEC:EDDI community goal cgid}* - The unique id of the goal
 
-  - *{DEC:EDDI community goal contribution}*  - The commander's contribution
+  - *{DEC:EDDI community goal contribution}* - The commander's contribution
 
-  - *{INT:EDDI community goal contributors}*  - The number of commanders participating
+  - *{INT:EDDI community goal contributors}* - The number of commanders participating
 
-  - *{DEC:EDDI community goal expiry}*  - The expiration time for the goal in seconds
+  - *{DEC:EDDI community goal expiry}* - The expiration time for the goal in seconds
 
-  - *{BOOL:EDDI community goal iscomplete}*  - The completion status of the goal (true/false)
+  - *{BOOL:EDDI community goal iscomplete}* - The completion status of the goal (true/false)
 
-  - *{TXT:EDDI community goal name}*  - The description of the goal
+  - *{TXT:EDDI community goal name}* - The description of the goal
 
-  - *{INT:EDDI community goal percentileband}*  - the commander's current rewards percentile
+  - *{INT:EDDI community goal percentileband}* - the commander's current rewards percentile
 
-  - *{TXT:EDDI community goal station}*  - The station where the goal is located
+  - *{TXT:EDDI community goal station}* - The station where the goal is located
 
-  - *{TXT:EDDI community goal system}*  - The star system where the goal is located
+  - *{TXT:EDDI community goal system}* - The star system where the goal is located
 
-  - *{INT:EDDI community goal tier}*  - The current tier of the goal (only once the 1st tier is reached)
+  - *{INT:EDDI community goal tier}* - The current tier of the goal (only once the 1st tier is reached)
 
-  - *{DEC:EDDI community goal tierreward}*  - The reward on offer for the current tier
+  - *{DEC:EDDI community goal tierreward}* - The reward on offer for the current tier
 
-  - *{BOOL:EDDI community goal toprank}*  - Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank)
+  - *{BOOL:EDDI community goal toprank}* - Whether the commander is currently in the top rank (true/false) (only for goals with a fixed size top rank)
 
-  - *{INT:EDDI community goal topranksize}*  - The number of commanders in the top rank (only for goals with a fixed size top rank)
+  - *{INT:EDDI community goal topranksize}* - The number of commanders in the top rank (only for goals with a fixed size top rank)
 
-  - *{INT:EDDI community goal toptier}*  - The top tier of the goal
+  - *{INT:EDDI community goal toptier}* - The top tier of the goal
 
-  - *{TXT:EDDI community goal toptierreward}*  - The reward on offer for the top tier
+  - *{TXT:EDDI community goal toptierreward}* - The reward on offer for the top tier
 
-  - *{DEC:EDDI community goal total}*  - The community's current total contributions
+  - *{DEC:EDDI community goal total}* - The community's current total contributions
 
-  - *{INT:EDDI community goal updates}*  - The updates that triggered the event (as objects)
+  - *{INT:EDDI community goal updates}* - The updates that triggered the event (as objects)
 
-  - *{DEC:EDDI community goal updates \<index\> change}*  - The difference between the old and new values
+  - *{DEC:EDDI community goal updates \<index\> change}* - The difference between the old and new values
 
-  - *{TXT:EDDI community goal updates \<index\> direction}*  - Update Direction
+  - *{TXT:EDDI community goal updates \<index\> direction}* - Update Direction
 
-  - *{DEC:EDDI community goal updates \<index\> newvalue}*  - The new value
+  - *{DEC:EDDI community goal updates \<index\> newvalue}* - The new value
 
-  - *{DEC:EDDI community goal updates \<index\> oldvalue}*  - The old value
+  - *{DEC:EDDI community goal updates \<index\> oldvalue}* - The old value
 
-  - *{TXT:EDDI community goal updates \<index\> type}*  - Update Type
+  - *{TXT:EDDI community goal updates \<index\> type}* - Update Type
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

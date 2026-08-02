@@ -14,9 +14,9 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.needs}*  - The commodities and amounts needed to complete construction, ordered from most needed to least
 
-  - *{event.needs[\<index\>].amount}* 
+  - *{event.needs[\<index\>].amount}*  - amount
 
-  - *{event.needs[\<index\>].commodity}* 
+  - *{event.needs[\<index\>].commodity}*  - localized commodity name
 
   - *{event.progress}*  - The percent progress towards completion of the construction location
 
@@ -26,19 +26,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI coloni
 The following VoiceAttack variables are available for this event:
 
 
-  - *{BOOL:EDDI colonisation construction depot is completed}*  - True if construction is completed
+  - *{BOOL:EDDI colonisation construction depot is completed}* - True if construction is completed
 
-  - *{BOOL:EDDI colonisation construction depot is failed}*  - True if construction is failed
+  - *{BOOL:EDDI colonisation construction depot is failed}* - True if construction is failed
 
-  - *{DEC:EDDI colonisation construction depot market id}*  - The numeric market ID of the construction location
+  - *{DEC:EDDI colonisation construction depot market id}* - The numeric market ID of the construction location
 
-  - *{INT:EDDI colonisation construction depot needs}*  - The commodities and amounts needed to complete construction, ordered from most needed to least
+  - *{INT:EDDI colonisation construction depot needs}* - The commodities and amounts needed to complete construction, ordered from most needed to least
 
-  - *{INT:EDDI colonisation construction depot needs \<index\> amount}* 
+  - *{INT:EDDI colonisation construction depot needs \<index\> amount}* - amount
 
-  - *{TXT:EDDI colonisation construction depot needs \<index\> commodity}* 
+  - *{TXT:EDDI colonisation construction depot needs \<index\> commodity}* - localized commodity name
 
-  - *{DEC:EDDI colonisation construction depot progress}*  - The percent progress towards completion of the construction location
+  - *{DEC:EDDI colonisation construction depot progress}* - The percent progress towards completion of the construction location
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

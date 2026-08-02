@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI discov
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI discovery scan nonbodies}*  - the number of non-body signals
+  - *{INT:EDDI discovery scan nonbodies}* - the number of non-body signals
 
-  - *{INT:EDDI discovery scan totalbodies}*  - the total number of discoverable bodies within the system
+  - *{INT:EDDI discovery scan totalbodies}* - the total number of discoverable bodies within the system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

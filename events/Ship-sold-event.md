@@ -17,13 +17,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI ship sold price}*  - The price for which the ship was sold
+  - *{DEC:EDDI ship sold price}* - The price for which the ship was sold
 
-  - *{TXT:EDDI ship sold ship}*  - The ship that was sold
+  - *{TXT:EDDI ship sold ship}* - The ship that was sold
 
-  - *{INT:EDDI ship sold shipid}*  - The ID of the ship that was sold
+  - *{INT:EDDI ship sold shipid}* - The ID of the ship that was sold
 
-  - *{TXT:EDDI ship sold system}*  - The system where the ship was sold
+  - *{TXT:EDDI ship sold system}* - The system where the ship was sold
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

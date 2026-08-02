@@ -8,25 +8,25 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.inventory}*  - The materials in your inventory (as objects)
 
-  - *{event.inventory[\<index\>].amount}* 
+  - *{event.inventory[\<index\>].amount}*  - the amount
 
-  - *{event.inventory[\<index\>].category}* 
+  - *{event.inventory[\<index\>].category}*  - the material's localized category
 
-  - *{event.inventory[\<index\>].desired}* 
+  - *{event.inventory[\<index\>].desired}*  - your desired amount
 
-  - *{event.inventory[\<index\>].material}* 
+  - *{event.inventory[\<index\>].material}*  - the material's localized name
 
-  - *{event.inventory[\<index\>].maximum}* 
+  - *{event.inventory[\<index\>].maximum}*  - your maximum amount
 
-  - *{event.inventory[\<index\>].minimum}* 
+  - *{event.inventory[\<index\>].minimum}*  - your minimum amount
 
-  - *{event.inventory[\<index\>].Rarity}* 
+  - *{event.inventory[\<index\>].Rarity}*  - the material's rarity, as an object
 
-  - *{event.inventory[\<index\>].Rarity.invariantName}* 
+  - *{event.inventory[\<index\>].Rarity.invariantName}*  - The invariant English name.
 
-  - *{event.inventory[\<index\>].Rarity.level}* 
+  - *{event.inventory[\<index\>].Rarity.level}*  - the level of the rarity (0 == Very common, 5 == Very rare)
 
-  - *{event.inventory[\<index\>].Rarity.name}* 
+  - *{event.inventory[\<index\>].Rarity.name}*  - The localized name.
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI material inventory)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -34,25 +34,25 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI materi
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI material inventory}*  - The materials in your inventory (as objects)
+  - *{INT:EDDI material inventory}* - The materials in your inventory (as objects)
 
-  - *{INT:EDDI material inventory \<index\> amount}* 
+  - *{INT:EDDI material inventory \<index\> amount}* - the amount
 
-  - *{TXT:EDDI material inventory \<index\> category}* 
+  - *{TXT:EDDI material inventory \<index\> category}* - the material's localized category
 
-  - *{INT:EDDI material inventory \<index\> desired}* 
+  - *{INT:EDDI material inventory \<index\> desired}* - your desired amount
 
-  - *{TXT:EDDI material inventory \<index\> material}* 
+  - *{TXT:EDDI material inventory \<index\> material}* - the material's localized name
 
-  - *{INT:EDDI material inventory \<index\> maximum}* 
+  - *{INT:EDDI material inventory \<index\> maximum}* - your maximum amount
 
-  - *{INT:EDDI material inventory \<index\> minimum}* 
+  - *{INT:EDDI material inventory \<index\> minimum}* - your minimum amount
 
-  - *{TXT:EDDI material inventory \<index\> rarity invariant name}* 
+  - *{TXT:EDDI material inventory \<index\> rarity invariant name}* - The invariant English name.
 
-  - *{INT:EDDI material inventory \<index\> rarity level}* 
+  - *{INT:EDDI material inventory \<index\> rarity level}* - the level of the rarity (0 == Very common, 5 == Very rare)
 
-  - *{TXT:EDDI material inventory \<index\> rarity name}* 
+  - *{TXT:EDDI material inventory \<index\> rarity name}* - The localized name.
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

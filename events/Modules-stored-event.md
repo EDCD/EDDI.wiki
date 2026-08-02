@@ -8,47 +8,49 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.modules}*  - The stored modules (as objects)
 
-  - *{event.modules[\<index\>].ammoinclip}* 
+  - *{event.modules[\<index\>].ammoinclip}*  - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{event.modules[\<index\>].ammoinhopper}* 
+  - *{event.modules[\<index\>].ammoinhopper}*  - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{event.modules[\<index\>].class}* 
+  - *{event.modules[\<index\>].class}*  - numeric class of the module
 
-  - *{event.modules[\<index\>].clipcapacity}* 
+  - *{event.modules[\<index\>].clipcapacity}*  - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{event.modules[\<index\>].enabled}* 
+  - *{event.modules[\<index\>].enabled}*  - whether the module is enabled
 
-  - *{event.modules[\<index\>].engineerlevel}* 
+  - *{event.modules[\<index\>].engineerlevel}*  - the level of the engineering modification
 
-  - *{event.modules[\<index\>].engineerquality}* 
+  - *{event.modules[\<index\>].engineerquality}*  - the percent quality of the engineering modification
 
-  - *{event.modules[\<index\>].grade}* 
+  - *{event.modules[\<index\>].grade}*  - letter grade of the module
 
-  - *{event.modules[\<index\>].health}* 
+  - *{event.modules[\<index\>].health}*  - the last reported health of the module, as a percentage
 
-  - *{event.modules[\<index\>].hoppercapacity}* 
+  - *{event.modules[\<index\>].hoppercapacity}*  - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{event.modules[\<index\>].hot}* 
+  - *{event.modules[\<index\>].hot}*  - whether the module is legally 'hot'
 
-  - *{event.modules[\<index\>].invariantName}* 
+  - *{event.modules[\<index\>].invariantName}*  - The invariant English name.
 
-  - *{event.modules[\<index\>].modification}* 
+  - *{event.modules[\<index\>].mercPrice}*  - the price paid for the module, in merc coins
 
-  - *{event.modules[\<index\>].modified}* 
+  - *{event.modules[\<index\>].modification}*  - the localized name of the engineering modification
 
-  - *{event.modules[\<index\>].mount}* 
+  - *{event.modules[\<index\>].modified}*  - whether the module has been modified
 
-  - *{event.modules[\<index\>].name}* 
+  - *{event.modules[\<index\>].mount}*  - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{event.modules[\<index\>].position}* 
+  - *{event.modules[\<index\>].name}*  - The localized name.
 
-  - *{event.modules[\<index\>].power}* 
+  - *{event.modules[\<index\>].position}*  - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{event.modules[\<index\>].price}* 
+  - *{event.modules[\<index\>].power}*  - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{event.modules[\<index\>].priority}* 
+  - *{event.modules[\<index\>].price}*  - the price paid for the module, in credits
 
-  - *{event.modules[\<index\>].value}* 
+  - *{event.modules[\<index\>].priority}*  - the power priority of the module
+
+  - *{event.modules[\<index\>].value}*  - base value of the module, in credits
 
   - *{event.ship}*  - The ship from which the modules were stored
 
@@ -64,57 +66,59 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI module
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI modules stored modules}*  - The stored modules (as objects)
+  - *{INT:EDDI modules stored modules}* - The stored modules (as objects)
 
-  - *{INT:EDDI modules stored modules \<index\> ammoinclip}* 
+  - *{INT:EDDI modules stored modules \<index\> ammoinclip}* - only for weapons, this defines the amount of ammunition present in the clip during the last `Loadout` event
 
-  - *{INT:EDDI modules stored modules \<index\> ammoinhopper}* 
+  - *{INT:EDDI modules stored modules \<index\> ammoinhopper}* - only for weapons, this defines the amount of ammunition present in the hopper during the last `Loadout` event
 
-  - *{INT:EDDI modules stored modules \<index\> class}* 
+  - *{INT:EDDI modules stored modules \<index\> class}* - numeric class of the module
 
-  - *{INT:EDDI modules stored modules \<index\> clipcapacity}* 
+  - *{INT:EDDI modules stored modules \<index\> clipcapacity}* - only for weapons, this defines the maximum amount of ammunition the clip can hold
 
-  - *{BOOL:EDDI modules stored modules \<index\> enabled}* 
+  - *{BOOL:EDDI modules stored modules \<index\> enabled}* - whether the module is enabled
 
-  - *{INT:EDDI modules stored modules \<index\> engineerlevel}* 
+  - *{INT:EDDI modules stored modules \<index\> engineerlevel}* - the level of the engineering modification
 
-  - *{DEC:EDDI modules stored modules \<index\> engineerquality}* 
+  - *{DEC:EDDI modules stored modules \<index\> engineerquality}* - the percent quality of the engineering modification
 
-  - *{TXT:EDDI modules stored modules \<index\> grade}* 
+  - *{TXT:EDDI modules stored modules \<index\> grade}* - letter grade of the module
 
-  - *{DEC:EDDI modules stored modules \<index\> health}* 
+  - *{DEC:EDDI modules stored modules \<index\> health}* - the last reported health of the module, as a percentage
 
-  - *{INT:EDDI modules stored modules \<index\> hoppercapacity}* 
+  - *{INT:EDDI modules stored modules \<index\> hoppercapacity}* - only for weapons, this defines the maximum amount of ammunition the hopper can store
 
-  - *{BOOL:EDDI modules stored modules \<index\> hot}* 
+  - *{BOOL:EDDI modules stored modules \<index\> hot}* - whether the module is legally 'hot'
 
-  - *{TXT:EDDI modules stored modules \<index\> invariant name}* 
+  - *{TXT:EDDI modules stored modules \<index\> invariant name}* - The invariant English name.
 
-  - *{TXT:EDDI modules stored modules \<index\> modification}* 
+  - *{DEC:EDDI modules stored modules \<index\> merc price}* - the price paid for the module, in merc coins
 
-  - *{BOOL:EDDI modules stored modules \<index\> modified}* 
+  - *{TXT:EDDI modules stored modules \<index\> modification}* - the localized name of the engineering modification
 
-  - *{TXT:EDDI modules stored modules \<index\> mount}* 
+  - *{BOOL:EDDI modules stored modules \<index\> modified}* - whether the module has been modified
 
-  - *{TXT:EDDI modules stored modules \<index\> name}* 
+  - *{TXT:EDDI modules stored modules \<index\> mount}* - only for weapons, this defines the type of mount (fixed, gimballed, turreted)
 
-  - *{INT:EDDI modules stored modules \<index\> position}* 
+  - *{TXT:EDDI modules stored modules \<index\> name}* - The localized name.
 
-  - *{DEC:EDDI modules stored modules \<index\> power}* 
+  - *{INT:EDDI modules stored modules \<index\> position}* - the position of the module in the `Modules` panel, sorted according to power usage
 
-  - *{DEC:EDDI modules stored modules \<index\> price}* 
+  - *{DEC:EDDI modules stored modules \<index\> power}* - the power consumption of the module, measured in MegaWatts (MW)
 
-  - *{INT:EDDI modules stored modules \<index\> priority}* 
+  - *{DEC:EDDI modules stored modules \<index\> price}* - the price paid for the module, in credits
 
-  - *{DEC:EDDI modules stored modules \<index\> value}* 
+  - *{INT:EDDI modules stored modules \<index\> priority}* - the power priority of the module
 
-  - *{TXT:EDDI modules stored ship}*  - The ship from which the modules were stored
+  - *{DEC:EDDI modules stored modules \<index\> value}* - base value of the module, in credits
 
-  - *{INT:EDDI modules stored shipid}*  - The ID of the ship from which the module were stored
+  - *{TXT:EDDI modules stored ship}* - The ship from which the modules were stored
 
-  - *{INT:EDDI modules stored slots}*  - The outfitting slots
+  - *{INT:EDDI modules stored shipid}* - The ID of the ship from which the module were stored
 
-  - *{TXT:EDDI modules stored slots \<index\>}* 
+  - *{INT:EDDI modules stored slots}* - The outfitting slots
+
+  - *{TXT:EDDI modules stored slots \<index\>}*
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

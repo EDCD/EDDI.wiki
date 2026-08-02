@@ -15,11 +15,11 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI commod
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI commodity collected commodity}*  - The name of the commodity collected
+  - *{TXT:EDDI commodity collected commodity}* - The name of the commodity collected
 
-  - *{DEC:EDDI commodity collected missionid}*  - ID of the mission-related commodity, if applicable
+  - *{DEC:EDDI commodity collected missionid}* - ID of the mission-related commodity, if applicable
 
-  - *{BOOL:EDDI commodity collected stolen}*  - If the commodity is stolen
+  - *{BOOL:EDDI commodity collected stolen}* - If the commodity is stolen
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

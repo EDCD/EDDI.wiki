@@ -8,17 +8,17 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.items}*  - The published news items (as objects)
 
-  - *{event.items[\<index\>].category}* 
+  - *{event.items[\<index\>].category}*  - the news item's category
 
-  - *{event.items[\<index\>].content}* 
+  - *{event.items[\<index\>].content}*  - the news item's content
 
-  - *{event.items[\<index\>].id}* 
+  - *{event.items[\<index\>].id}*  - the news item's unique identifier
 
-  - *{event.items[\<index\>].published}* 
+  - *{event.items[\<index\>].published}*  - the date and time the news item was published, as a DateTime object
 
-  - *{event.items[\<index\>].read}* 
+  - *{event.items[\<index\>].read}*  - whether the news item has been read
 
-  - *{event.items[\<index\>].title}* 
+  - *{event.items[\<index\>].title}*  - the news item's title
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI galnet news published)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -26,19 +26,19 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI galnet
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI galnet news published items}*  - The published news items (as objects)
+  - *{INT:EDDI galnet news published items}* - The published news items (as objects)
 
-  - *{TXT:EDDI galnet news published items \<index\> category}* 
+  - *{TXT:EDDI galnet news published items \<index\> category}* - the news item's category
 
-  - *{TXT:EDDI galnet news published items \<index\> content}* 
+  - *{TXT:EDDI galnet news published items \<index\> content}* - the news item's content
 
-  - *{TXT:EDDI galnet news published items \<index\> id}* 
+  - *{TXT:EDDI galnet news published items \<index\> id}* - the news item's unique identifier
 
-  - *{DATE:EDDI galnet news published items \<index\> published}* 
+  - *{DATE:EDDI galnet news published items \<index\> published}* - the date and time the news item was published, as a DateTime object
 
-  - *{BOOL:EDDI galnet news published items \<index\> read}* 
+  - *{BOOL:EDDI galnet news published items \<index\> read}* - whether the news item has been read
 
-  - *{TXT:EDDI galnet news published items \<index\> title}* 
+  - *{TXT:EDDI galnet news published items \<index\> title}* - the news item's title
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

@@ -21,17 +21,17 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI ship s
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI ship swapped ship}*  - The ship that was swapped
+  - *{TXT:EDDI ship swapped ship}* - The ship that was swapped
 
-  - *{INT:EDDI ship swapped shipid}*  - The ID of the ship that was swapped
+  - *{INT:EDDI ship swapped shipid}* - The ID of the ship that was swapped
 
-  - *{TXT:EDDI ship swapped soldship}*  - The ship that was sold as part of the swap
+  - *{TXT:EDDI ship swapped soldship}* - The ship that was sold as part of the swap
 
-  - *{INT:EDDI ship swapped soldshipid}*  - The ID of the ship that was sold as part of the swap
+  - *{INT:EDDI ship swapped soldshipid}* - The ID of the ship that was sold as part of the swap
 
-  - *{TXT:EDDI ship swapped storedship}*  - The ship that was stored as part of the swap
+  - *{TXT:EDDI ship swapped storedship}* - The ship that was stored as part of the swap
 
-  - *{INT:EDDI ship swapped storedshipid}*  - The ID of the ship that was stored as part of the swap
+  - *{INT:EDDI ship swapped storedshipid}* - The ID of the ship that was stored as part of the swap
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

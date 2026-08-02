@@ -13,9 +13,9 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI crew f
 The following VoiceAttack variables are available for this event:
 
 
-  - *{DEC:EDDI crew fired crewid}*  - The ID of the crewmember being assigned
+  - *{DEC:EDDI crew fired crewid}* - The ID of the crewmember being assigned
 
-  - *{TXT:EDDI crew fired name}*  - The name of the crewmember being fired
+  - *{TXT:EDDI crew fired name}* - The name of the crewmember being fired
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

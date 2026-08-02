@@ -8,11 +8,11 @@ When using this event in the [Speech responder](Speech-Responder) the informatio
 
   - *{event.killers}*  - A list of objects describing your killers
 
-  - *{event.killers[\<index\>].equipment}* 
+  - *{event.killers[\<index\>].equipment}*  - the killer's equipment
 
-  - *{event.killers[\<index\>].name}* 
+  - *{event.killers[\<index\>].name}*  - the killer's name
 
-  - *{event.killers[\<index\>].rating}* 
+  - *{event.killers[\<index\>].rating}*  - the killer's localized combat rating
 
 
 To respond to this event in VoiceAttack, create a command entitled ((EDDI died)). VoiceAttack variables will be generated to allow you to access the event information.
@@ -20,13 +20,13 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI died))
 The following VoiceAttack variables are available for this event:
 
 
-  - *{INT:EDDI died killers}*  - A list of objects describing your killers
+  - *{INT:EDDI died killers}* - A list of objects describing your killers
 
-  - *{TXT:EDDI died killers \<index\> equipment}* 
+  - *{TXT:EDDI died killers \<index\> equipment}* - the killer's equipment
 
-  - *{TXT:EDDI died killers \<index\> name}* 
+  - *{TXT:EDDI died killers \<index\> name}* - the killer's name
 
-  - *{TXT:EDDI died killers \<index\> rating}* 
+  - *{TXT:EDDI died killers \<index\> rating}* - the killer's localized combat rating
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.

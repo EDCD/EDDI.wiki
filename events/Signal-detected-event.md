@@ -29,25 +29,25 @@ To respond to this event in VoiceAttack, create a command entitled ((EDDI signal
 The following VoiceAttack variables are available for this event:
 
 
-  - *{TXT:EDDI signal detected faction}*  - The faction originating the signal source, if any
+  - *{TXT:EDDI signal detected faction}* - The faction originating the signal source, if any
 
-  - *{TXT:EDDI signal detected factionstate}*  - The faction state that triggered the signal source, if any
+  - *{TXT:EDDI signal detected factionstate}* - The faction state that triggered the signal source, if any
 
-  - *{TXT:EDDI signal detected opposingpower}*  - The powerplay power opposing the originating power, if any
+  - *{TXT:EDDI signal detected opposingpower}* - The powerplay power opposing the originating power, if any
 
-  - *{TXT:EDDI signal detected power}*  - The powerplay power originating the signal source, if any
+  - *{TXT:EDDI signal detected power}* - The powerplay power originating the signal source, if any
 
-  - *{DEC:EDDI signal detected secondsremaining}*  - The time before the signal expires, in seconds
+  - *{DEC:EDDI signal detected secondsremaining}* - The time before the signal expires, in seconds
 
-  - *{TXT:EDDI signal detected signaltype}*  - The signal type
+  - *{TXT:EDDI signal detected signaltype}* - The signal type
 
-  - *{TXT:EDDI signal detected source}*  - The signal source
+  - *{TXT:EDDI signal detected source}* - The signal source
 
-  - *{BOOL:EDDI signal detected stationsignal}*  - True if the signal source is a station
+  - *{BOOL:EDDI signal detected stationsignal}* - True if the signal source is a station
 
-  - *{INT:EDDI signal detected threatlevel}*  - The risk posed by the signal source. Higher numbers are more dangerous.
+  - *{INT:EDDI signal detected threatlevel}* - The risk posed by the signal source. Higher numbers are more dangerous.
 
-  - *{BOOL:EDDI signal detected unique}*  - True if this is the first signal of this type detected within the star system
+  - *{BOOL:EDDI signal detected unique}* - True if this is the first signal of this type detected within the star system
 
 
 For more details on VoiceAttack integration, see https://github.com/EDCD/EDDI/wiki/VoiceAttack-Integration.
