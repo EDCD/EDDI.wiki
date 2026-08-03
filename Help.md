@@ -24,6 +24,16 @@ EDDI uses the idea of context to attempt to keep track of what it is talking abo
 
 In addition to the basic Cottle features EDDI has a number of features that provide added functionality and specific information for Elite: Dangerous.  Details of these functions are as follows:
 
+### Approximate()
+
+This function will turn its argument into a more human number, for example turning 31245 in to \"just over thirty thousand\".
+
+Approximate() takes one mandatory argument: the number to approximate. It returns a result generated using the editable `Approximate` script. The input is passed to that script as `args.number`.
+
+Common usage of this is to provide human-sounding numbers when speaking rather than saying every digit, for example:
+
+    You have {Approximate(cmdr.credits)} credits.
+
 ### BlueprintDetails()
 
 This function will provide full information for a blueprint, given its name and grade.
@@ -159,15 +169,7 @@ Common usage of this is to provide further information about your rating, for ex
 
 ### F()
 
-This function is used inside a script to invoke another script.
-
-F() takes a single parameter that is the name of the script to invoke.
-
-One example of its use is in the script for the event `Trade Promotion`:
-
-    You have been recognised for your trading ability, {F(\"Honorific\")}.
-
-Here the call to script `Honorific` will generate the right title for the player, according to their allegiance.
+Legacy/deprecated alias for `InvokeScript()`. This name is retained for compatibility with existing scripts, but `InvokeScript()` is preferred for new scripts.
 
 ### FactionDetails()
 
@@ -261,13 +263,7 @@ At current this does not have a lot of use as the government object only contain
 
 ### Humanise()
 
-This function will turn its argument into a more human number, for example turning 31245 in to \"just over thirty thousand\".
-
-Humanise() takes one argument: the number to humanise.
-
-Common usage of this is to provide human-sounding numbers when speaking rather than saying every digit, for example:
-
-    You have {Humanise(cmdr.credits)} credits.
+Legacy/deprecated alias for `Approximate()`. This name is retained for compatibility with existing scripts, but `Approximate()` is preferred for new scripts.
 
 ### ICAO()
 
@@ -286,6 +282,18 @@ This function will provide records from https://inara.cz for commanders with pro
 InaraDetails() takes one argument: the name of the commander to look up on Inara.cz.
 
 Common usage of this is to provide details about other commanders. See the 'inaracmdr' object for variable details.
+
+### InvokeScript()
+
+This function is used inside a script to invoke another script.
+
+InvokeScript() takes one mandatory parameter that is the name of the script to invoke, and an optional second parameter containing a map of named argument values. The invoked script can read these as properties of a local `args` object.
+
+One example of its use is in the script for the event `Trade Promotion`:
+
+    You have been recognised for your trading ability, {InvokeScript(\"Honorific\")}.
+
+Here the call to script `Honorific` will generate the right title for the player, according to their allegiance.
 
 ### JumpDetails()
 
@@ -364,6 +372,19 @@ Common usage of this is to provide detailed information about a previously accep
 
     {set mission to MissionDetails(event.missionid)}
 
+### NumberDetails()
+
+This function will decompose a number into values that scripts can use to render human-sounding speech.
+
+NumberDetails() takes one mandatory argument: the number to decompose.
+
+It returns `rawvalue`, `absolutevalue`, `isnegative`, `number`, `nextdigit`, `quantity`, `format`, `magnitudename`, `invariantmagnitudename`, and `ordermultiplier`.
+
+Common usage of this is to customize number grammar in scripts, for example:
+
+    {set details to NumberDetails(cmdr.credits)}
+    {details.quantity} {details.magnitudename}
+
 ### Occasionally()
 
 This function will take its argument 1/*n*th of the time, the rest of time discarding it.
@@ -402,17 +423,7 @@ Common usage of this is to provide the velocity in meters per second required to
 
 ### P()
 
-This function will attempt to provide phonetic pronunciation for the supplied text. This function uses SSML tags.
-
-P() takes one mandatory and one optional argument. The first argument is the string to be pronounced. The second optional argument describes which set of pronunciation overrides should be applied. Recognized values are: "power", "planettype", "shipmodel", "shipmanufacturer", "body", "starsystem", "station", or "faction".
-
-Common usage of this is to wrap the names of planets, powers, ships etc., for example:
-
-    You are in the {P(system.name)} system.
-
-or
-
-    You are in the {P(system.name, "starsystem")} system.
+Legacy/deprecated alias for `PronounceForContext()`. This name is retained for compatibility with existing scripts, but `PronounceForContext()` is preferred for new scripts.
 
 ### Pause()
 
@@ -445,6 +456,20 @@ After escaping separators, essentially:
 - A relative path starting with .\\ indicates to construct a path relative to the current working directory` and is equivalent to a path without a leading .\\
 - A relative path starting with ..\\ indicates to construct a path relative to the parent of the current working directory
 - A relative path starting with ..\\..\\ indicates to construct a path relative to the grandparent of the current working directory
+
+### PronounceForContext()
+
+This function will attempt to provide phonetic pronunciation for the supplied text. This function uses SSML tags.
+
+PronounceForContext() takes one mandatory and one optional argument. The first argument is the string to be pronounced. The second optional argument describes which set of pronunciation overrides should be applied. Recognized values are: "power", "planettype", "shipmodel", "shipmanufacturer", "body", "starsystem", "station", or "faction".
+
+Common usage of this is to wrap the names of planets, powers, ships etc., for example:
+
+    You are in the {PronounceForContext(system.name)} system.
+
+or
+
+    You are in the {PronounceForContext(system.name, "starsystem")} system.
 
 ### RouteDetails()
 
@@ -557,13 +582,7 @@ If you have not set up a name for your ship it will just return "your ship".
 
 ### Spacialise()
 
-This function will allow letters and numbers in a string to be pronounced individually. If SSML is enabled, this function will render the text using SSML. If not, it will add spaces between letters in a string & convert to uppercase to assist the voice with achieving the proper pronunciation. 
-
-Spacialise() takes one argument: the string of characters to Spacialise.
-
-Common usage of this is to provide a more human-sounding reading of a string of letters that are not a part of known word:
-
-    Star luminosity class: {Spacialise(event.luminosityclass)}.
+Legacy/deprecated alias for `SpellOut()`. This name is retained for compatibility with existing scripts, but `SpellOut()` is preferred for new scripts.
 
 ### SpeechPitch()
 
@@ -601,6 +620,16 @@ Common usage of this is to provide a more human-sounding reading of text with va
 
     {SpeechVolume('The quick brown fox', 'loud')}
     {SpeechVolume('jumped over the lazy dog', 'x-soft')}.
+
+### SpellOut()
+
+This function will allow letters and numbers in a string to be pronounced individually. If SSML is enabled, this function will render the text using SSML. If not, it will add spaces between letters in a string & convert to uppercase to assist the voice with achieving the proper pronunciation. 
+
+SpellOut() takes one argument: the string of characters to spell out.
+
+Common usage of this is to provide a more human-sounding reading of a string of letters that are not a part of known word:
+
+    Star luminosity class: {SpellOut(event.luminosityclass)}.
 
 ### StartsWithVowel()
 
